@@ -62,6 +62,7 @@
       </div>
 
       <div id="spinWrap">
+        <div id="spinHint" aria-hidden="true">👇🏻</div>
         <button id="spinBtn">
           <span class="glit g1">✨</span><span class="glit g2">⭐</span><span class="glit g3">✨</span>
           <span class="glit g4">⭐</span><span class="glit g5">✨</span><span class="glit g6">✨</span>
@@ -72,6 +73,26 @@
 
     <!-- sounds + words left, one line -->
     <div id="infoLine"></div>
+
+    <!-- Progress bars + team scoreboards (bars are as wide as the two team boxes) -->
+    <div id="scoreArea">
+
+    <div id="bars">
+      <div class="bar" id="bar-t1">
+        <div class="bar-run" id="run-t1">
+          <div class="bar-fill"></div>
+          <div class="medal" id="medal-t1">🥇</div>
+        </div>
+        <span class="bar-name" id="barname-t1">Red Team</span>
+      </div>
+      <div class="bar" id="bar-t2">
+        <div class="bar-run" id="run-t2">
+          <div class="bar-fill"></div>
+          <div class="medal" id="medal-t2">🥇</div>
+        </div>
+        <span class="bar-name" id="barname-t2">Blue Team</span>
+      </div>
+    </div>
 
     <!-- Team scoreboards, side by side -->
     <div id="teams">
@@ -87,6 +108,8 @@
         <div class="team-words" id="words-t2"></div>
       </section>
     </div>
+
+    </div><!-- /scoreArea -->
 
   </main>
 

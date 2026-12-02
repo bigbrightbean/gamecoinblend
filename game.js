@@ -499,13 +499,14 @@ function stepWord(dir) {
 function applyColors() {
   ["t1", "t2"].forEach((t, n) => {
     const [c, d, txt] = teamColors[teamColor[t]];
-    [$("team-" + t), $("pick" + (n + 1))].forEach(el => {
+    [$("team-" + t), $("pick" + (n + 1)), $("bar-" + t)].forEach(el => {
       el.style.setProperty("--team", c);
       el.style.setProperty("--team-dark", d);
       el.style.setProperty("--team-text", txt);
     });
     $("name-" + t).textContent = teamName(t);
   });
+  if (scores) updateBars();
 }
 
 function fillDropdowns() {
@@ -524,6 +525,87 @@ function updateTeams() {
     $("team-" + t).classList.toggle("active", t === currentTeam);
     $("score-" + t).textContent = scores[t];
   });
+  updateBars();
+}
+
+// 📊 progress bars: who is winning?  (the leader gets a shiny medal)
+let lastLeader = null;   // leader right now (null = tie / nobody yet)
+let lastLead = null;     // the last team that was ahead (to spot an overtake)
+function updateBars() {
+  if (!scores) return;
+  const a = scores.t1, b = scores.t2;
+  const scale = Math.max(25, Math.max(a, b) * 1.15);   // bar never overflows, leader stays inside
+  ["t1", "t2"].forEach(t => {
+    const pct = scores[t] > 0 ? Math.max(8, Math.min(100, scores[t] / scale * 100)) : 0;
+    $("run-" + t).style.width = pct + "%";
+    $("barname-" + t).textContent = teamName(t) + " · " + scores[t];
+  });
+  const leader = a === b ? null : (a > b ? "t1" : "t2");
+  $("medal-t1").classList.toggle("show", leader === "t1");
+  $("medal-t2").classList.toggle("show", leader === "t2");
+  if (leader && leader !== lastLeader) {
+    if (lastLead && leader !== lastLead) setTimeout(() => overtakeFx(leader), 500);  // 🔥 overtook the other team!
+    else setTimeout(() => medalPop(leader, false), 450);                             // first lead / got it back
+  }
+  lastLeader = leader;
+  if (leader) lastLead = leader;
+}
+
+// 👑 medal does a big spinning pop
+function medalPop(t, big) {
+  const medal = $("medal-" + t);
+  medal.classList.remove("pop");
+  void medal.offsetWidth;
+  medal.classList.add("pop");
+  setTimeout(() => medal.classList.remove("pop"), 1400);
+  const c = centerOf(medal);
+  const bits = ["✨", "⭐", "🌟", "💫"];
+  const n = big ? 22 : 12;
+  for (let i = 0; i < n; i++) {
+    const ang = (Math.PI * 2 * i) / n;
+    const dist = (big ? 70 : 45) + Math.random() * (big ? 90 : 40);
+    particle("sparkle", bits[i % bits.length], c.x, c.y, Math.cos(ang) * dist, Math.sin(ang) * dist, 0.05 + Math.random() * 0.1);
+  }
+  sSparkle();
+}
+
+// ✨ the WHOLE bar glitters + the medal pops: "your team is winning now!"
+function overtakeFx(t) {
+  const bar = $("bar-" + t);
+  bar.classList.remove("glitter");
+  void bar.offsetWidth;
+  bar.classList.add("glitter");
+  setTimeout(() => bar.classList.remove("glitter"), 2500);
+
+  // glitter raining all along the bar
+  const bits = ["✨", "⭐", "🌟", "💫", "✨"];
+  let rounds = 0;
+  const timer = setInterval(() => {
+    const r = bar.getBoundingClientRect();
+    for (let i = 0; i < 9; i++) {
+      const x = r.left + Math.random() * r.width;
+      const y = r.top + Math.random() * r.height;
+      particle("sparkle", bits[i % bits.length], x, y, (Math.random() - 0.5) * 50, -30 - Math.random() * 60, Math.random() * 0.15);
+    }
+    if (++rounds >= 8) clearInterval(timer);
+  }, 280);
+
+  // medal pop
+  medalPop(t, true);
+
+  // "takes the lead!" tag
+  const r = bar.getBoundingClientRect();
+  const tag = document.createElement("div");
+  tag.className = "lead-callout";
+  tag.textContent = "👑 " + teamName(t) + " is winning! 👑";
+  tag.style.left = (r.left + r.width / 2) + "px";
+  tag.style.top = (r.top + r.height / 2) + "px";
+  tag.style.setProperty("--team", teamColors[teamColor[t]][0]);
+  tag.style.setProperty("--team-dark", teamColors[teamColor[t]][1]);
+  $("fxLayer").appendChild(tag);
+  setTimeout(() => tag.remove(), 2600);
+
+  [784, 988, 1175, 1568].forEach((f, i) => tone(f, 0.18, "triangle", 0.12, i * 0.08));
 }
 
 function updateInfo() {
@@ -535,6 +617,7 @@ function updateInfo() {
 function setSpinReady(on) {
   spinReady = on;
   spinWrap.classList.toggle("off", !on);
+  $("spinHint").classList.toggle("show", on);   // 👇🏻 hovers over SPIN when it's their turn
 }
 
 function switchTeam() {
@@ -628,7 +711,112 @@ wordBox.addEventListener("pointerdown", () => {
 ["pointerup", "pointerleave", "pointercancel"].forEach(ev =>
   wordBox.addEventListener(ev, () => wordBox.classList.remove("pressing")));
 
-wordBox.addEventListener("click", () => {
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+// 🎊 a 2-second celebration, different for 4, 5 and 6
+function bigRollFx(n) {
+  const cfg = {
+    4: { text: "😎 NICE! 😎" },
+    5: { text: "🤩 AWESOME! 🤩" },
+    6: { text: "🔥 AMAZING!! 🔥" }
+  }[n];
+  wordBox.classList.remove("bob", "land", "shake", "pressing");
+  wordBox.classList.add("fx" + n);
+
+  const c = centerOf(wordBox);
+  const banner = document.createElement("div");
+  banner.className = "roll-banner r" + n;
+  banner.textContent = cfg.text;
+  banner.style.left = c.x + "px";
+  banner.style.top = (c.y - c.h * 0.5) + "px";
+  $("fxLayer").appendChild(banner);
+  setTimeout(() => banner.remove(), 2100);
+
+  if (n === 4) {
+    // 😎 emoji rain
+    dropConfetti(26);
+    setTimeout(() => dropConfetti(22), 500);
+    setTimeout(() => dropConfetti(18), 1000);
+    [523, 659, 784].forEach((f, i) => tone(f, 0.2, "triangle", 0.13, i * 0.12));
+  } else if (n === 5) {
+    // 🤩 fireworks in waves
+    const fx = theme.confetti;
+    for (let wave = 0; wave < 5; wave++) {
+      setTimeout(() => {
+        const x = window.innerWidth * (0.15 + Math.random() * 0.7);
+        const y = window.innerHeight * (0.12 + Math.random() * 0.45);
+        for (let i = 0; i < 18; i++) {
+          const ang = (Math.PI * 2 * i) / 18;
+          const dist = 90 + Math.random() * 110;
+          particle("star", fx[i % fx.length], x, y, Math.cos(ang) * dist, Math.sin(ang) * dist, Math.random() * 0.08);
+        }
+        tone(500 + wave * 140, 0.22, "triangle", 0.1);
+      }, wave * 380);
+    }
+    [659, 784, 988, 1175].forEach((f, i) => tone(f, 0.2, "triangle", 0.13, i * 0.1));
+  } else {
+    // 🔥 the biggest: flash, screen shake, fountains from the box
+    const flash = document.createElement("div");
+    flash.className = "flash";
+    $("fxLayer").appendChild(flash);
+    setTimeout(() => flash.remove(), 700);
+    $("game-area").classList.add("screenshake");
+    for (let wave = 0; wave < 6; wave++) {
+      setTimeout(() => {
+        const fx = theme.superFx;
+        const cc = centerOf(wordBox);
+        for (let i = 0; i < 16; i++) {
+          const spread = (i / 15 - 0.5) * 2;                 // -1 … 1
+          particle("star", fx[(i + wave) % fx.length], cc.x + spread * cc.w * 0.4, cc.y + cc.h * 0.35,
+                   spread * 230, -190 - Math.random() * 190, Math.random() * 0.1);
+        }
+        tone(300 + wave * 120, 0.18, "sawtooth", 0.06);
+      }, wave * 330);
+    }
+    [523, 659, 784, 1047, 1319, 1568].forEach((f, i) => tone(f, 0.22, "triangle", 0.14, i * 0.09));
+  }
+}
+function clearRollFx() {
+  wordBox.classList.remove("fx4", "fx5", "fx6");
+  $("game-area").classList.remove("screenshake");
+}
+let rollToken = 0;   // bumps on restart so an old dice roll can't touch a new game
+
+// 🎲 big numbers rolling 1…6 (7 for a super word) with the emoji beside them
+function layoutDice() {
+  wordInner.style.fontSize = Math.max(40, baseSize() * 0.95) + "px";
+}
+async function rollDice(coins, special, token) {
+  wordInner.className = "dice";
+  layoutDice();
+  wordInner.innerHTML =
+    `<span class="dice-cap">🎲 Rolling the dice… 🎲</span>` +
+    `<span class="dice-row"><span class="dnum">?</span><span class="demoji">${theme.item}</span></span>`;
+  const numEl = wordInner.querySelector(".dnum");
+  const max = special ? 7 : 6;
+  const ticks = special ? 22 : 18;
+  const slow = special ? 0.5 : 0.65;
+  let prev = 0;
+  for (let t = 0; t < ticks; t++) {
+    if (token !== rollToken) return false;
+    let n;
+    do { n = 1 + Math.floor(Math.random() * max); }
+    while (n === prev || (t === ticks - 1 && n === coins));
+    prev = n;
+    numEl.textContent = n;
+    restart(numEl, "dtick");
+    tone(380 + t * 40, 0.05, "square", 0.06);
+    await wait(55 + t * t * slow);
+  }
+  if (token !== rollToken) return false;
+  // 🎯 landing on the final number
+  numEl.textContent = coins;
+  wordInner.classList.add("dland");
+  wordInner.querySelector(".dice-cap").textContent = "🎉 It landed on… 🎉";
+  return true;
+}
+
+wordBox.addEventListener("click", async () => {
   wordBox.classList.remove("pressing");
   if (spinning || idx < 0) return;
   const w = deck[idx];
@@ -638,40 +826,59 @@ wordBox.addEventListener("click", () => {
   const color = pick(theme.done);
   completed.set(w.text, { coins, color });
   const team = currentTeam;
-
   const special = coins === 7;
+  const token = rollToken;
+  spinning = true;            // locks Shuffle / Next / Prev / Skip until the points are added
+  updateInfo();
 
-  // bob down + release + shake, yellow star burst, then show the coins
+  // bob down + release + shake, yellow star burst
   restart(wordBox, "bob");
   burstStars();
-  special ? sFanfare() : sWin();
-  setTimeout(() => {
-    wordBox.style.setProperty("--done", color);
-    wordBox.classList.add("done");
-    $("superTag").classList.remove("show");
-    if (special) wordBox.classList.add("super");
-    renderReward(w, coins);
-  }, 220);
-  if (special) superCelebration();
+  sSparkle();
+  await wait(220);
+  if (token !== rollToken) return;
+  wordBox.style.setProperty("--done", color);
+  wordBox.classList.add("done");
+  $("superTag").classList.remove("show");
+
+  // 🎲 roll the dice first…
+  const ok = await rollDice(coins, special, token);
+  if (!ok) return;
+  special ? sFanfare() : (sLand(), coins < 4 && sWin());
+  burstStars();
+  if (special) {
+    wordBox.classList.add("super"); superCelebration();
+    await wait(1300);
+  } else if (coins >= 4) {
+    bigRollFx(coins);            // 🎊 4, 5 or 6: a different 2-second celebration
+    await wait(2000);
+    clearRollFx();
+  } else {
+    await wait(800);
+  }
+  if (token !== rollToken) return;
+
+  // …then "You got n coins!"
+  renderReward(w, coins);
+  await wait(special ? 1500 : 900);
+  if (token !== rollToken) return;
 
   // money bags fly to the scoreboard, then score updates
-  setTimeout(() => {
-    flyBags(coins, team, () => {
-      scores[team] += coins;
-      updateTeams();
-      restart($("score-" + team), "pop");
+  flyBags(coins, team, () => {
+    if (token !== rollToken) return;
+    scores[team] += coins;
+    updateTeams();
+    restart($("score-" + team), "pop");
 
-      const chip = document.createElement("span");
-      chip.textContent = w.text;
-      $("words-" + team).prepend(chip);
+    const chip = document.createElement("span");
+    chip.textContent = w.text;
+    $("words-" + team).prepend(chip);
 
-      // next team, and only now the spin button wakes up
-      switchTeam();
-      setSpinReady(true);
-    });
-  }, special ? 1800 : 900);
-
-  updateInfo();
+    // next team, and only now the spin button wakes up
+    spinning = false;
+    switchTeam();
+    setSpinReady(true);
+  });
 });
 
 // 🌈 7-coin SUPER WORD: flash, rainbow box, spinning rays, firework waves
@@ -896,6 +1103,10 @@ $("closePopupBtn").addEventListener("click", () => { stopConfetti(); $("endPopup
 // START
 // =====================================================
 function startGame() {
+  rollToken++;
+  clearRollFx();
+  lastLeader = null;
+  lastLead = null;
   resetState();
   ["t1", "t2"].forEach(t => $("words-" + t).innerHTML = "");
   wordBox.classList.remove("done", "super");
@@ -908,6 +1119,7 @@ function startGame() {
 
 window.addEventListener("resize", () => {
   if (wordInner.classList.contains("placeholder")) renderPlaceholder(wordInner.textContent);
+  else if (wordInner.classList.contains("dice")) layoutDice();
   else if (wordInner.classList.contains("reward") && idx >= 0) renderReward(deck[idx], completed.get(deck[idx].text).coins);
   else if (idx >= 0) fitWord();
 });
