@@ -1458,3 +1458,1243 @@ body[data-theme="pig"] .team-score .bag { animation: goofy 1.2s ease-in-out infi
   85%  { transform: translate(-50%, -62%) scale(1); opacity: 1; }
   100% { transform: translate(-50%, -80%) scale(1); opacity: 0; }
 }
+
+
+/* =========================================================
+   🎨 15 MORE THEMES — each has its own colours, spin button,
+   background and a special bouncy/wiggly animation for the emoji
+   ========================================================= */
+
+/* ---------- 🚀 ROCKET ---------- */
+body[data-theme="rocket"] {
+  --bg: #eef0ff;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(92, 107, 255, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(255, 213, 79, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #5c6bff;   --hb-d: #2a2f8f;
+  --ring1: #dde1ff; --ring2: #ffd54f; --ring3: #5c6bff;
+  --glow: rgba(92, 107, 255, 0.7); --glow2: rgba(221, 225, 255, 0.5);
+  --s1: #dde1ff; --s2: #96a0ff; --s3: #5c6bff; --s-deep: #2a2f8f;
+  --s-border: #ffffff; --s-text: #2a2f8f; --s-text-shadow: #a9b2ff; --s-shadow: #2a2f8f;
+  --item-glow: #dde1ff; --item-glow2: rgba(255, 213, 79, 0.9);
+  --act: #ffd54f; --act2: #5c6bff; --act-glow: rgba(255, 213, 79, 0.75);
+  --item-anim: rocketLaunch 0.9s ease-in-out infinite;
+}
+body[data-theme="rocket"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 20% 22%, #fff 0 2%, transparent 3%), radial-gradient(circle at 78% 18%, #ffd54f 0 2.4%, transparent 3.4%), radial-gradient(circle at 68% 76%, #fff 0 2%, transparent 3%), radial-gradient(circle at 26% 80%, #ffd54f 0 2.2%, transparent 3.2%), radial-gradient(circle at 90% 52%, #fff 0 1.6%, transparent 2.6%), radial-gradient(circle at 10% 52%, #fff 0 1.6%, transparent 2.6%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #8f9bff 0%, #5c6bff 55%, #3a43b8 100%);
+}
+@keyframes rocketLaunch {
+  0%, 100% { transform: translate(0, 4px) scale(1, 0.92); }
+  15% { transform: translate(-3px, 4px) scale(1, 0.92) rotate(-3deg); }
+  30% { transform: translate(3px, 4px) scale(1, 0.92) rotate(3deg); }
+  60% { transform: translate(0, -16px) scale(0.94, 1.14); }
+  80% { transform: translate(0, -6px) scale(1, 1); }
+}
+
+/* ---------- 🦄 UNICORN ---------- */
+body[data-theme="unicorn"] {
+  --bg: #fff2fb;
+  --bg-img: repeating-linear-gradient(45deg, rgba(215, 124, 255, 0.08) 0 14px, transparent 14px 28px, rgba(126, 232, 255, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #d77cff;   --hb-d: #8e3fc4;
+  --ring1: #ffe3f7; --ring2: #7ee8ff; --ring3: #d77cff;
+  --glow: rgba(215, 124, 255, 0.7); --glow2: rgba(255, 227, 247, 0.5);
+  --s1: #ffe3f7; --s2: #e9aafb; --s3: #d77cff; --s-deep: #8e3fc4;
+  --s-border: #ffffff; --s-text: #8e3fc4; --s-text-shadow: #efbafa; --s-shadow: #8e3fc4;
+  --item-glow: #ffe3f7; --item-glow2: rgba(126, 232, 255, 0.9);
+  --act: #7ee8ff; --act2: #d77cff; --act-glow: rgba(126, 232, 255, 0.75);
+  --item-anim: unicornPrance 1.1s ease-in-out infinite;
+}
+body[data-theme="unicorn"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(135deg, rgba(255,255,255,0) 28%, rgba(126,232,255,0.5) 42%, rgba(255,227,247,0.55) 55%, rgba(255,214,102,0.4) 68%, rgba(255,255,255,0) 80%), radial-gradient(circle at 16% 76%, #fff 0 2.4%, transparent 3.4%), radial-gradient(circle at 84% 24%, #fff 0 2.4%, transparent 3.4%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes unicornPrance {
+  0%, 100% { transform: rotate(-7deg) translateY(0); }
+  25% { transform: rotate(7deg) translateY(-14px); }
+  50% { transform: rotate(-7deg) translateY(0); }
+  75% { transform: rotate(7deg) translateY(-9px) scale(1.1); }
+}
+
+/* ---------- 🐶 PUPPY ---------- */
+body[data-theme="puppy"] {
+  --bg: #fff6ec;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(201, 139, 90, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(139, 195, 74, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #c98b5a;   --hb-d: #7a4a26;
+  --ring1: #ffe9d2; --ring2: #8bc34a; --ring3: #c98b5a;
+  --glow: rgba(201, 139, 90, 0.7); --glow2: rgba(255, 233, 210, 0.5);
+  --s1: #ffe9d2; --s2: #e1b590; --s3: #c98b5a; --s-deep: #7a4a26;
+  --s-border: #ffffff; --s-text: #7a4a26; --s-text-shadow: #e9c3a2; --s-shadow: #7a4a26;
+  --item-glow: #ffe9d2; --item-glow2: rgba(139, 195, 74, 0.9);
+  --act: #8bc34a; --act2: #c98b5a; --act-glow: rgba(139, 195, 74, 0.75);
+  --item-anim: puppyWag 0.55s ease-in-out infinite;
+}
+body[data-theme="puppy"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 14% 32% at 6% 32%, #7a4a26 98%, transparent), radial-gradient(ellipse 14% 32% at 94% 32%, #7a4a26 98%, transparent), radial-gradient(ellipse 9% 6% at 50% 90%, #3b2a20 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes puppyWag {
+  0%, 100% { transform: rotate(-16deg) translateY(0); transform-origin: 50% 90%; }
+  25% { transform: rotate(0deg) translateY(-8px); transform-origin: 50% 90%; }
+  50% { transform: rotate(16deg) translateY(0); transform-origin: 50% 90%; }
+  75% { transform: rotate(0deg) translateY(-8px); transform-origin: 50% 90%; }
+}
+
+/* ---------- 🐱 KITTY ---------- */
+body[data-theme="kitty"] {
+  --bg: #f4f6fa;
+  --bg-img: linear-gradient(rgba(154, 165, 184, 0.14) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(154, 165, 184, 0.14) 1px, transparent 1px);
+  --bg-size: 34px 34px;
+  --hb: #9aa5b8;   --hb-d: #5a6578;
+  --ring1: #eef1f6; --ring2: #ff8fb0; --ring3: #9aa5b8;
+  --glow: rgba(154, 165, 184, 0.7); --glow2: rgba(238, 241, 246, 0.5);
+  --s1: #eef1f6; --s2: #c0c7d4; --s3: #9aa5b8; --s-deep: #5a6578;
+  --s-border: #ffffff; --s-text: #5a6578; --s-text-shadow: #ccd3dd; --s-shadow: #5a6578;
+  --item-glow: #eef1f6; --item-glow2: rgba(255, 143, 176, 0.9);
+  --act: #ff8fb0; --act2: #9aa5b8; --act-glow: rgba(255, 143, 176, 0.75);
+  --item-anim: kittyPounce 1.2s ease-in-out infinite;
+}
+body[data-theme="kitty"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(#5a6578, #5a6578) 1% 60% / 24% 2% no-repeat, linear-gradient(#5a6578, #5a6578) 1% 70% / 24% 2% no-repeat, linear-gradient(#5a6578, #5a6578) 3% 80% / 22% 2% no-repeat, linear-gradient(#5a6578, #5a6578) 99% 60% / 24% 2% no-repeat, linear-gradient(#5a6578, #5a6578) 99% 70% / 24% 2% no-repeat, linear-gradient(#5a6578, #5a6578) 97% 80% / 22% 2% no-repeat, radial-gradient(ellipse 5% 4% at 50% 90%, #ff8fb0 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes kittyPounce {
+  0%, 100% { transform: translate(0, 0) scale(1, 1); }
+  25% { transform: translate(0, 5px) scale(1.12, 0.84); }
+  50% { transform: translate(12px, -20px) rotate(16deg) scale(0.95, 1.1); }
+  75% { transform: translate(0, 2px) scale(1.08, 0.92); }
+}
+
+/* ---------- 🦖 DINO ---------- */
+body[data-theme="dino"] {
+  --bg: #eefaea;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(76, 175, 80, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(255, 179, 0, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #4caf50;   --hb-d: #276b2b;
+  --ring1: #dcf5d6; --ring2: #ffb300; --ring3: #4caf50;
+  --glow: rgba(76, 175, 80, 0.7); --glow2: rgba(220, 245, 214, 0.5);
+  --s1: #dcf5d6; --s2: #8dce8c; --s3: #4caf50; --s-deep: #276b2b;
+  --s-border: #ffffff; --s-text: #276b2b; --s-text-shadow: #a2d9a0; --s-shadow: #276b2b;
+  --item-glow: #dcf5d6; --item-glow2: rgba(255, 179, 0, 0.9);
+  --act: #ffb300; --act2: #4caf50; --act-glow: rgba(255, 179, 0, 0.75);
+  --item-anim: dinoStomp 1s ease-in-out infinite;
+}
+body[data-theme="dino"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 100%, transparent 0 46%, rgba(39, 107, 43, 0.3) 47% 57%, transparent 58%) 0 0 / 26px 16px, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes dinoStomp {
+  0%, 100% { transform: translateY(0) scale(1, 1) rotate(0); }
+  20% { transform: translateY(-10px) rotate(-8deg); }
+  35% { transform: translateY(4px) scale(1.2, 0.8) rotate(0); }
+  50% { transform: translateY(0) scale(1, 1); }
+  60% { transform: translateY(-6px) rotate(6deg); }
+  75% { transform: translateY(3px) scale(1.15, 0.85) rotate(0); }
+}
+
+/* ---------- 🐠 FISH ---------- */
+body[data-theme="fish"] {
+  --bg: #e6f7ff;
+  --bg-img: radial-gradient(circle at 50% 100%, transparent 0 46%, rgba(11, 106, 153, 0.1) 47% 56%, transparent 57%);
+  --bg-size: 30px 18px;
+  --hb: #26a8e0;   --hb-d: #0b6a99;
+  --ring1: #d6f3ff; --ring2: #ff8a65; --ring3: #26a8e0;
+  --glow: rgba(38, 168, 224, 0.7); --glow2: rgba(214, 243, 255, 0.5);
+  --s1: #d6f3ff; --s2: #75caee; --s3: #26a8e0; --s-deep: #0b6a99;
+  --s-border: #ffffff; --s-text: #0b6a99; --s-text-shadow: #90d5f3; --s-shadow: #0b6a99;
+  --item-glow: #d6f3ff; --item-glow2: rgba(255, 138, 101, 0.9);
+  --act: #ff8a65; --act2: #26a8e0; --act-glow: rgba(255, 138, 101, 0.75);
+  --item-anim: fishSwim 1.6s ease-in-out infinite;
+}
+body[data-theme="fish"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 20% 72%, rgba(255,255,255,0.7) 0 3.5%, transparent 4.5%), radial-gradient(circle at 80% 60%, rgba(255,255,255,0.7) 0 2.5%, transparent 3.5%), radial-gradient(circle at 50% 100%, transparent 0 46%, rgba(11, 106, 153, 0.28) 47% 57%, transparent 58%) 0 0 / 24px 14px, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes fishSwim {
+  0%   { transform: translateX(-14px) scaleX(1) rotate(-6deg); }
+  45%  { transform: translateX(14px) scaleX(1) rotate(6deg); }
+  50%  { transform: translateX(14px) scaleX(-1) rotate(6deg); }
+  95%  { transform: translateX(-14px) scaleX(-1) rotate(-6deg); }
+  100% { transform: translateX(-14px) scaleX(1) rotate(-6deg); }
+}
+
+/* ---------- 🍕 PIZZA ---------- */
+body[data-theme="pizza"] {
+  --bg: #fff6dc;
+  --bg-img: conic-gradient(rgba(232, 69, 44, 0.08) 25%, transparent 0 50%, rgba(232, 69, 44, 0.08) 0 75%, transparent 0);
+  --bg-size: 64px 64px;
+  --hb: #e8452c;   --hb-d: #a42312;
+  --ring1: #ffe7a8; --ring2: #ffc928; --ring3: #e8452c;
+  --glow: rgba(232, 69, 44, 0.7); --glow2: rgba(255, 231, 168, 0.5);
+  --s1: #ffe7a8; --s2: #f28e64; --s3: #e8452c; --s-deep: #a42312;
+  --s-border: #ffffff; --s-text: #a42312; --s-text-shadow: #f6a676; --s-shadow: #a42312;
+  --item-glow: #ffe7a8; --item-glow2: rgba(255, 201, 40, 0.9);
+  --act: #ffc928; --act2: #e8452c; --act-glow: rgba(255, 201, 40, 0.75);
+  --item-anim: pizzaSpin 1.5s ease-in-out infinite;
+}
+body[data-theme="pizza"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 24% 28%, #c0392b 0 8%, transparent 9%), radial-gradient(circle at 70% 22%, #c0392b 0 7%, transparent 8%), radial-gradient(circle at 46% 62%, #c0392b 0 8%, transparent 9%), radial-gradient(circle at 82% 66%, #c0392b 0 7%, transparent 8%), radial-gradient(circle at 16% 78%, #c0392b 0 6%, transparent 7%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fff1b8 0%, #ffd45c 55%, #f0a830 100%);
+}
+@keyframes pizzaSpin {
+  0%   { transform: rotate(0) scale(1); }
+  50%  { transform: rotate(180deg) scale(1.15) translateY(-8px); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+/* ---------- 🍦 ICECREAM ---------- */
+body[data-theme="icecream"] {
+  --bg: #fff5fa;
+  --bg-img: repeating-linear-gradient(45deg, rgba(255, 158, 203, 0.08) 0 14px, transparent 14px 28px, rgba(127, 220, 255, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #ff9ecb;   --hb-d: #d35a98;
+  --ring1: #fff0f7; --ring2: #7fdcff; --ring3: #ff9ecb;
+  --glow: rgba(255, 158, 203, 0.7); --glow2: rgba(255, 240, 247, 0.5);
+  --s1: #fff0f7; --s2: #ffc3df; --s3: #ff9ecb; --s-deep: #d35a98;
+  --s-border: #ffffff; --s-text: #d35a98; --s-text-shadow: #ffcfe5; --s-shadow: #d35a98;
+  --item-glow: #fff0f7; --item-glow2: rgba(127, 220, 255, 0.9);
+  --act: #7fdcff; --act2: #ff9ecb; --act-glow: rgba(127, 220, 255, 0.75);
+  --item-anim: iceWobble 1.2s ease-in-out infinite;
+}
+body[data-theme="icecream"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(#ff5252, #ff5252) 16% 18% / 9% 5% no-repeat, linear-gradient(#4dabf7, #4dabf7) 70% 14% / 9% 5% no-repeat, linear-gradient(#ffd43b, #ffd43b) 40% 30% / 9% 5% no-repeat, linear-gradient(#69db7c, #69db7c) 82% 48% / 9% 5% no-repeat, linear-gradient(#b197fc, #b197fc) 12% 56% / 9% 5% no-repeat, linear-gradient(#ff5252, #ff5252) 58% 70% / 9% 5% no-repeat, linear-gradient(#4dabf7, #4dabf7) 28% 82% / 9% 5% no-repeat, linear-gradient(#ffd43b, #ffd43b) 86% 80% / 9% 5% no-repeat, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes iceWobble {
+  0%, 100% { transform: rotate(-10deg) scale(1, 1); transform-origin: 50% 95%; }
+  35% { transform: rotate(10deg) scale(1.05, 0.95); transform-origin: 50% 95%; }
+  50% { transform: rotate(10deg) scale(0.95, 1.1) translateY(-6px); transform-origin: 50% 95%; }
+  75% { transform: rotate(-6deg) scale(1.04, 0.96); transform-origin: 50% 95%; }
+}
+
+/* ---------- 🍓 STRAWBERRY ---------- */
+body[data-theme="strawberry"] {
+  --bg: #fff2f4;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(255, 77, 106, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(108, 207, 91, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #ff4d6a;   --hb-d: #b0183a;
+  --ring1: #ffe0e6; --ring2: #6ccf5b; --ring3: #ff4d6a;
+  --glow: rgba(255, 77, 106, 0.7); --glow2: rgba(255, 224, 230, 0.5);
+  --s1: #ffe0e6; --s2: #ff8fa2; --s3: #ff4d6a; --s-deep: #b0183a;
+  --s-border: #ffffff; --s-text: #b0183a; --s-text-shadow: #ffa5b4; --s-shadow: #b0183a;
+  --item-glow: #ffe0e6; --item-glow2: rgba(108, 207, 91, 0.9);
+  --act: #6ccf5b; --act2: #ff4d6a; --act-glow: rgba(108, 207, 91, 0.75);
+  --item-anim: berryBounce 0.9s ease-in-out infinite;
+}
+body[data-theme="strawberry"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 30% 13% at 50% 0%, #6ccf5b 98%, transparent), radial-gradient(ellipse 16% 24% at 50% 50%, rgba(255, 238, 130, 0.95) 98%, transparent) 0 0 / 27px 25px, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ff8fa3 0%, #ff4d6a 55%, #d62850 100%);
+}
+@keyframes berryBounce {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  20% { transform: translateY(0) scale(1.18, 0.82); }
+  45% { transform: translateY(-16px) scale(0.9, 1.15); }
+  70% { transform: translateY(0) scale(1.1, 0.9); }
+  85% { transform: translateY(-4px) scale(0.97, 1.04); }
+}
+
+/* ---------- ⚽ SOCCER ---------- */
+body[data-theme="soccer"] {
+  --bg: #eef9f0;
+  --bg-img: conic-gradient(rgba(46, 170, 76, 0.08) 25%, transparent 0 50%, rgba(46, 170, 76, 0.08) 0 75%, transparent 0);
+  --bg-size: 64px 64px;
+  --hb: #2eaa4c;   --hb-d: #17692c;
+  --ring1: #e0f7e4; --ring2: #263238; --ring3: #2eaa4c;
+  --glow: rgba(46, 170, 76, 0.7); --glow2: rgba(224, 247, 228, 0.5);
+  --s1: #e0f7e4; --s2: #7ecd90; --s3: #2eaa4c; --s-deep: #17692c;
+  --s-border: #ffffff; --s-text: #17692c; --s-text-shadow: #99d8a7; --s-shadow: #17692c;
+  --item-glow: #e0f7e4; --item-glow2: rgba(38, 50, 56, 0.9);
+  --act: #263238; --act2: #2eaa4c; --act-glow: rgba(38, 50, 56, 0.75);
+  --item-anim: ballBounce 0.8s cubic-bezier(.3,.6,.4,1) infinite;
+}
+body[data-theme="soccer"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 50%, #263238 0 12%, transparent 13%), radial-gradient(circle at 18% 26%, #263238 0 7%, transparent 8%), radial-gradient(circle at 82% 26%, #263238 0 7%, transparent 8%), radial-gradient(circle at 18% 78%, #263238 0 7%, transparent 8%), radial-gradient(circle at 82% 78%, #263238 0 7%, transparent 8%), linear-gradient(180deg, #ffffff 0%, #f1f5f1 55%, #d4ddd4 100%);
+}
+@keyframes ballBounce {
+  0%, 100% { transform: translateY(0) scale(1.15, 0.85) rotate(0); }
+  50% { transform: translateY(-24px) scale(0.95, 1.05) rotate(180deg); }
+}
+
+/* ---------- 🎈 BALLOON ---------- */
+body[data-theme="balloon"] {
+  --bg: #f3faff;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(255, 107, 138, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(77, 195, 255, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #ff6b8a;   --hb-d: #c2315a;
+  --ring1: #ffe3ea; --ring2: #4dc3ff; --ring3: #ff6b8a;
+  --glow: rgba(255, 107, 138, 0.7); --glow2: rgba(255, 227, 234, 0.5);
+  --s1: #ffe3ea; --s2: #ffa1b5; --s3: #ff6b8a; --s-deep: #c2315a;
+  --s-border: #ffffff; --s-text: #c2315a; --s-text-shadow: #ffb3c4; --s-shadow: #c2315a;
+  --item-glow: #ffe3ea; --item-glow2: rgba(77, 195, 255, 0.9);
+  --act: #4dc3ff; --act2: #ff6b8a; --act-glow: rgba(77, 195, 255, 0.75);
+  --item-anim: balloonFloat 2s ease-in-out infinite;
+}
+body[data-theme="balloon"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 16% 24% at 24% 28%, rgba(255,255,255,0.9), transparent 75%), radial-gradient(ellipse 5% 5% at 50% 98%, #c2315a 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), radial-gradient(circle at 50% 120%, rgba(194,49,90,0.5), transparent 60%), linear-gradient(180deg, #ff9fb3 0%, #ff6b8a 55%, #e04570 100%);
+}
+@keyframes balloonFloat {
+  0%, 100% { transform: translateY(0) rotate(-7deg); transform-origin: 50% 100%; }
+  50% { transform: translateY(-16px) rotate(7deg) scale(1.06); transform-origin: 50% 100%; }
+}
+
+/* ---------- ⭐ STAR ---------- */
+body[data-theme="star"] {
+  --bg: #fffdf0;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(255, 202, 40, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(126, 87, 194, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #ffca28;   --hb-d: #a87400;
+  --ring1: #fff6c7; --ring2: #7e57c2; --ring3: #ffca28;
+  --glow: rgba(255, 202, 40, 0.7); --glow2: rgba(255, 246, 199, 0.5);
+  --s1: #fff6c7; --s2: #ffde70; --s3: #ffca28; --s-deep: #a87400;
+  --s-border: #ffffff; --s-text: #a87400; --s-text-shadow: #ffe487; --s-shadow: #a87400;
+  --item-glow: #fff6c7; --item-glow2: rgba(126, 87, 194, 0.9);
+  --act: #7e57c2; --act2: #ffca28; --act-glow: rgba(126, 87, 194, 0.75);
+  --item-anim: starTwinkle2 1.2s ease-in-out infinite;
+}
+body[data-theme="star"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,0.45) 0 7deg, rgba(255,255,255,0) 7deg 22deg), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes starTwinkle2 {
+  0%, 100% { transform: scale(1) rotate(0); filter: brightness(1); }
+  50% { transform: scale(1.28) rotate(72deg); filter: brightness(1.35); }
+}
+
+/* ---------- 🐝 BEE ---------- */
+body[data-theme="bee"] {
+  --bg: #fffae0;
+  --bg-img: repeating-linear-gradient(45deg, rgba(255, 193, 7, 0.08) 0 14px, transparent 14px 28px, rgba(62, 39, 35, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #ffc107;   --hb-d: #8a6100;
+  --ring1: #fff3c4; --ring2: #3e2723; --ring3: #ffc107;
+  --glow: rgba(255, 193, 7, 0.7); --glow2: rgba(255, 243, 196, 0.5);
+  --s1: #fff3c4; --s2: #ffd85c; --s3: #ffc107; --s-deep: #8a6100;
+  --s-border: #ffffff; --s-text: #8a6100; --s-text-shadow: #ffdf78; --s-shadow: #8a6100;
+  --item-glow: #fff3c4; --item-glow2: rgba(62, 39, 35, 0.9);
+  --act: #3e2723; --act2: #ffc107; --act-glow: rgba(62, 39, 35, 0.75);
+  --item-anim: beeBuzz 0.5s linear infinite;
+}
+body[data-theme="bee"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 12% 22% at 24% 4%, rgba(255,255,255,0.95) 98%, transparent), radial-gradient(ellipse 12% 22% at 76% 4%, rgba(255,255,255,0.95) 98%, transparent), repeating-linear-gradient(90deg, rgba(62,39,35,0) 0 12%, rgba(62,39,35,0.5) 12% 22%, rgba(62,39,35,0) 22% 36%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes beeBuzz {
+  0%   { transform: translate(0, 0) rotate(0); }
+  12%  { transform: translate(5px, -6px) rotate(10deg); }
+  25%  { transform: translate(-4px, -3px) rotate(-8deg); }
+  37%  { transform: translate(6px, 4px) rotate(12deg); }
+  50%  { transform: translate(-5px, -7px) rotate(-10deg); }
+  62%  { transform: translate(4px, 3px) rotate(8deg); }
+  75%  { transform: translate(-6px, 2px) rotate(-12deg); }
+  87%  { transform: translate(3px, -4px) rotate(6deg); }
+  100% { transform: translate(0, 0) rotate(0); }
+}
+
+/* ---------- 🦋 BUTTERFLY ---------- */
+body[data-theme="butterfly"] {
+  --bg: #f8f1ff;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(179, 136, 255, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(255, 128, 171, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #b388ff;   --hb-d: #6a3fc9;
+  --ring1: #f1e6ff; --ring2: #ff80ab; --ring3: #b388ff;
+  --glow: rgba(179, 136, 255, 0.7); --glow2: rgba(241, 230, 255, 0.5);
+  --s1: #f1e6ff; --s2: #cfb2ff; --s3: #b388ff; --s-deep: #6a3fc9;
+  --s-border: #ffffff; --s-text: #6a3fc9; --s-text-shadow: #d8c0ff; --s-shadow: #6a3fc9;
+  --item-glow: #f1e6ff; --item-glow2: rgba(255, 128, 171, 0.9);
+  --act: #ff80ab; --act2: #b388ff; --act-glow: rgba(255, 128, 171, 0.75);
+  --item-anim: butterflyFlap 0.7s ease-in-out infinite;
+}
+body[data-theme="butterfly"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 18% 34%, rgba(255,128,171,0.75) 0 17%, transparent 18%), radial-gradient(circle at 82% 34%, rgba(255,128,171,0.75) 0 17%, transparent 18%), radial-gradient(circle at 24% 74%, rgba(126,200,255,0.7) 0 12%, transparent 13%), radial-gradient(circle at 76% 74%, rgba(126,200,255,0.7) 0 12%, transparent 13%), linear-gradient(90deg, transparent 48.5%, #4a2c7a 48.5% 51.5%, transparent 51.5%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes butterflyFlap {
+  0%, 100% { transform: scaleX(1) translateY(0) rotate(-5deg); }
+  25% { transform: scaleX(0.35) translateY(-8px) rotate(0deg); }
+  50% { transform: scaleX(1) translateY(-14px) rotate(5deg); }
+  75% { transform: scaleX(0.35) translateY(-6px) rotate(0deg); }
+}
+
+/* ---------- ❄️ SNOW ---------- */
+body[data-theme="snow"] {
+  --bg: #eaf6ff;
+  --bg-img: radial-gradient(circle at 14px 14px, rgba(255,255,255,0.95) 4px, transparent 5px),
+            radial-gradient(circle at 44px 40px, rgba(110, 198, 255, 0.2) 3px, transparent 4px);
+  --bg-size: 56px 56px;
+  --hb: #6ec6ff;   --hb-d: #2a7fb8;
+  --ring1: #eaf8ff; --ring2: #b39ddb; --ring3: #6ec6ff;
+  --glow: rgba(110, 198, 255, 0.7); --glow2: rgba(234, 248, 255, 0.5);
+  --s1: #eaf8ff; --s2: #a6dcff; --s3: #6ec6ff; --s-deep: #2a7fb8;
+  --s-border: #ffffff; --s-text: #2a7fb8; --s-text-shadow: #b8e4ff; --s-shadow: #2a7fb8;
+  --item-glow: #eaf8ff; --item-glow2: rgba(179, 157, 219, 0.9);
+  --act: #b39ddb; --act2: #6ec6ff; --act-glow: rgba(179, 157, 219, 0.75);
+  --item-anim: snowSpin 3s ease-in-out infinite;
+}
+body[data-theme="snow"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 16% 28%, #fff 0 3%, transparent 4%), radial-gradient(circle at 70% 18%, #fff 0 2.4%, transparent 3.4%), radial-gradient(circle at 44% 52%, #fff 0 3.2%, transparent 4.2%), radial-gradient(circle at 86% 62%, #fff 0 2.6%, transparent 3.6%), radial-gradient(circle at 24% 82%, #fff 0 2.4%, transparent 3.4%), radial-gradient(circle at 62% 90%, #fff 0 3%, transparent 4%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes snowSpin {
+  0%   { transform: rotate(0) translateY(0) scale(1); }
+  50%  { transform: rotate(180deg) translateY(-10px) scale(1.12); }
+  100% { transform: rotate(360deg) translateY(0) scale(1); }
+}
+
+/* the score item does its own dance in every new theme */
+body[data-theme="rocket"] .team-score .bag,
+body[data-theme="unicorn"] .team-score .bag,
+body[data-theme="puppy"] .team-score .bag,
+body[data-theme="kitty"] .team-score .bag,
+body[data-theme="dino"] .team-score .bag,
+body[data-theme="fish"] .team-score .bag,
+body[data-theme="pizza"] .team-score .bag,
+body[data-theme="icecream"] .team-score .bag,
+body[data-theme="strawberry"] .team-score .bag,
+body[data-theme="soccer"] .team-score .bag,
+body[data-theme="balloon"] .team-score .bag,
+body[data-theme="star"] .team-score .bag,
+body[data-theme="bee"] .team-score .bag,
+body[data-theme="butterfly"] .team-score .bag,
+body[data-theme="snow"] .team-score .bag { animation: var(--item-anim); }
+
+
+/* 💬 small message at the top */
+.toast {
+  position: absolute;
+  left: 50%;
+  top: 12%;
+  transform: translateX(-50%);
+  padding: 8px 22px;
+  border-radius: 24px;
+  background: #fff;
+  border: 4px solid var(--hb);
+  box-shadow: 0 5px var(--hb-d), 0 0 20px rgba(0, 0, 0, 0.15);
+  color: #333;
+  font-weight: bold;
+  font-size: clamp(1em, 2vw, 1.6em);
+  white-space: nowrap;
+  animation: toastIn 3s ease forwards;
+}
+@keyframes toastIn {
+  0%   { opacity: 0; transform: translate(-50%, -20px) scale(0.8); }
+  10%  { opacity: 1; transform: translate(-50%, 0) scale(1.05); }
+  16%  { transform: translate(-50%, 0) scale(1); }
+  85%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -10px); }
+}
+
+.team.shake { animation: shake 0.35s cubic-bezier(.36,.07,.19,.97); }
+
+
+/* =========================================================
+   🎨 15 EVEN MORE THEMES — each has its own colours, spin button,
+   background and a special bouncy/wiggly animation for the emoji
+   ========================================================= */
+
+/* ---------- 🐼 PANDA ---------- */
+body[data-theme="panda"] {
+  --bg: #f2f7f4;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(96, 125, 139, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(102, 187, 106, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #607d8b;   --hb-d: #2f3e46;
+  --ring1: #f5f7f8; --ring2: #66bb6a; --ring3: #607d8b;
+  --glow: rgba(96, 125, 139, 0.7); --glow2: rgba(245, 247, 248, 0.5);
+  --s1: #f5f7f8; --s2: #a3b4bc; --s3: #607d8b; --s-deep: #2f3e46;
+  --s-border: #ffffff; --s-text: #2f3e46; --s-text-shadow: #b9c6cc; --s-shadow: #2f3e46;
+  --item-glow: #f5f7f8; --item-glow2: rgba(102, 187, 106, 0.9);
+  --act: #66bb6a; --act2: #607d8b; --act-glow: rgba(102, 187, 106, 0.75);
+  --item-anim: pandaRoll 1.6s ease-in-out infinite;
+}
+body[data-theme="panda"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 12% 10%, #263238 0 11%, transparent 12%), radial-gradient(circle at 88% 10%, #263238 0 11%, transparent 12%), radial-gradient(ellipse 11% 17% at 30% 40%, #263238 98%, transparent), radial-gradient(ellipse 11% 17% at 70% 40%, #263238 98%, transparent), radial-gradient(ellipse 8% 5% at 50% 76%, #263238 98%, transparent), linear-gradient(180deg, #ffffff 0%, #eceff1 55%, #cfd8dc 100%);
+}
+@keyframes pandaRoll {
+  0%, 100% { transform: rotate(0) translateX(0); }
+  40% { transform: rotate(-20deg) translateX(-6px); }
+  70% { transform: rotate(360deg) translateX(6px) scale(1.1); }
+}
+
+/* ---------- 🐸 FROG ---------- */
+body[data-theme="frog"] {
+  --bg: #f0faea;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(102, 187, 106, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(255, 235, 59, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #66bb6a;   --hb-d: #2e7d32;
+  --ring1: #e0f7d8; --ring2: #ffeb3b; --ring3: #66bb6a;
+  --glow: rgba(102, 187, 106, 0.7); --glow2: rgba(224, 247, 216, 0.5);
+  --s1: #e0f7d8; --s2: #9dd69c; --s3: #66bb6a; --s-deep: #2e7d32;
+  --s-border: #ffffff; --s-text: #2e7d32; --s-text-shadow: #afdfac; --s-shadow: #2e7d32;
+  --item-glow: #e0f7d8; --item-glow2: rgba(255, 235, 59, 0.9);
+  --act: #ffeb3b; --act2: #66bb6a; --act-glow: rgba(255, 235, 59, 0.75);
+  --item-anim: frogHop 1s ease-in-out infinite;
+}
+body[data-theme="frog"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 24% 9%, #222 0 3.5%, transparent 4.5%), radial-gradient(circle at 76% 9%, #222 0 3.5%, transparent 4.5%), radial-gradient(circle at 24% 9%, #fff 0 9%, transparent 10%), radial-gradient(circle at 76% 9%, #fff 0 9%, transparent 10%), radial-gradient(circle at 16% 62%, rgba(46,125,50,0.35) 0 6%, transparent 7%), radial-gradient(circle at 84% 70%, rgba(46,125,50,0.35) 0 7%, transparent 8%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #a5e8a0 0%, #66bb6a 55%, #3f9a45 100%);
+}
+@keyframes frogHop {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  15% { transform: translateY(2px) scale(1.2, 0.8); }
+  40% { transform: translateY(-20px) scale(0.88, 1.18); }
+  65% { transform: translateY(0) scale(1.15, 0.85); }
+  80% { transform: translateY(-4px) scale(0.97, 1.03); }
+}
+
+/* ---------- 🦁 LION ---------- */
+body[data-theme="lion"] {
+  --bg: #fff8e6;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(249, 168, 37, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(230, 81, 0, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #f9a825;   --hb-d: #8d5a00;
+  --ring1: #fff1c9; --ring2: #e65100; --ring3: #f9a825;
+  --glow: rgba(249, 168, 37, 0.7); --glow2: rgba(255, 241, 201, 0.5);
+  --s1: #fff1c9; --s2: #fcc96f; --s3: #f9a825; --s-deep: #8d5a00;
+  --s-border: #ffffff; --s-text: #8d5a00; --s-text-shadow: #fdd487; --s-shadow: #8d5a00;
+  --item-glow: #fff1c9; --item-glow2: rgba(230, 81, 0, 0.9);
+  --act: #e65100; --act2: #f9a825; --act-glow: rgba(230, 81, 0, 0.75);
+  --item-anim: lionRoar 1.1s ease-in-out infinite;
+}
+body[data-theme="lion"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 50%, transparent 0 50%, rgba(230,81,0,0.5) 52% 72%, transparent 74%), radial-gradient(ellipse 9% 6% at 50% 66%, #6d4c41 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, var(--s1) 0%, var(--s2) 55%, var(--s3) 100%);
+}
+@keyframes lionRoar {
+  0%, 100% { transform: scale(1) rotate(0); }
+  30% { transform: scale(1.3) rotate(-3deg); }
+  40% { transform: scale(1.3) rotate(3deg); }
+  50% { transform: scale(1.3) rotate(-3deg); }
+  60% { transform: scale(1.3) rotate(3deg); }
+  75% { transform: scale(1.05) rotate(0); }
+}
+
+/* ---------- 🐧 PENGUIN ---------- */
+body[data-theme="penguin"] {
+  --bg: #eaf7ff;
+  --bg-img: radial-gradient(circle at 14px 14px, rgba(255,255,255,0.95) 4px, transparent 5px),
+            radial-gradient(circle at 44px 40px, rgba(41, 182, 246, 0.2) 3px, transparent 4px);
+  --bg-size: 56px 56px;
+  --hb: #29b6f6;   --hb-d: #01579b;
+  --ring1: #e1f5fe; --ring2: #ff9800; --ring3: #29b6f6;
+  --glow: rgba(41, 182, 246, 0.7); --glow2: rgba(225, 245, 254, 0.5);
+  --s1: #e1f5fe; --s2: #7cd2fa; --s3: #29b6f6; --s-deep: #01579b;
+  --s-border: #ffffff; --s-text: #01579b; --s-text-shadow: #97dcfb; --s-shadow: #01579b;
+  --item-glow: #e1f5fe; --item-glow2: rgba(255, 152, 0, 0.9);
+  --act: #ff9800; --act2: #29b6f6; --act-glow: rgba(255, 152, 0, 0.75);
+  --item-anim: penguinWaddle 0.9s ease-in-out infinite;
+}
+body[data-theme="penguin"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 8% 5% at 50% 38%, #ff9800 98%, transparent), radial-gradient(circle at 36% 26%, #fff 0 4%, transparent 5%), radial-gradient(circle at 64% 26%, #fff 0 4%, transparent 5%), radial-gradient(ellipse 36% 52% at 50% 70%, #ffffff 98%, transparent), linear-gradient(180deg, #4dabf7 0%, #1976d2 55%, #0d47a1 100%);
+}
+@keyframes penguinWaddle {
+  0%, 100% { transform: rotate(-12deg) translateY(0); transform-origin: 50% 95%; }
+  25% { transform: rotate(0deg) translateY(-6px); transform-origin: 50% 95%; }
+  50% { transform: rotate(12deg) translateY(0); transform-origin: 50% 95%; }
+  75% { transform: rotate(0deg) translateY(-6px); transform-origin: 50% 95%; }
+}
+
+/* ---------- 🐙 OCTOPUS ---------- */
+body[data-theme="octopus"] {
+  --bg: #fbf0fd;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(171, 71, 188, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(255, 112, 67, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #ab47bc;   --hb-d: #6a1b9a;
+  --ring1: #f6e1fa; --ring2: #ff7043; --ring3: #ab47bc;
+  --glow: rgba(171, 71, 188, 0.7); --glow2: rgba(246, 225, 250, 0.5);
+  --s1: #f6e1fa; --s2: #cd8cd8; --s3: #ab47bc; --s-deep: #6a1b9a;
+  --s-border: #ffffff; --s-text: #6a1b9a; --s-text-shadow: #d8a3e1; --s-shadow: #6a1b9a;
+  --item-glow: #f6e1fa; --item-glow2: rgba(255, 112, 67, 0.9);
+  --act: #ff7043; --act2: #ab47bc; --act-glow: rgba(255, 112, 67, 0.75);
+  --item-anim: octoWiggle 1.1s ease-in-out infinite;
+}
+body[data-theme="octopus"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 34% 32%, #222 0 3%, transparent 4%), radial-gradient(circle at 66% 32%, #222 0 3%, transparent 4%), radial-gradient(circle at 34% 32%, #fff 0 8%, transparent 9%), radial-gradient(circle at 66% 32%, #fff 0 8%, transparent 9%), radial-gradient(circle, rgba(255,255,255,0.5) 0 3px, transparent 4px) 0 0 / 22px 22px, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #d58be0 0%, #ab47bc 55%, #7b1fa2 100%);
+}
+@keyframes octoWiggle {
+  0%, 100% { transform: rotate(0) skewX(0) scale(1); }
+  20% { transform: rotate(-8deg) skewX(10deg) scale(1.05, 0.95); }
+  40% { transform: rotate(8deg) skewX(-10deg) scale(0.95, 1.08); }
+  60% { transform: rotate(-6deg) skewX(8deg) scale(1.06, 0.94); }
+  80% { transform: rotate(5deg) skewX(-6deg) scale(1); }
+}
+
+/* ---------- 🐰 BUNNY ---------- */
+body[data-theme="bunny"] {
+  --bg: #fff5f8;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(248, 187, 208, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(129, 212, 250, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #f8bbd0;   --hb-d: #c2185b;
+  --ring1: #fff0f5; --ring2: #81d4fa; --ring3: #f8bbd0;
+  --glow: rgba(248, 187, 208, 0.7); --glow2: rgba(255, 240, 245, 0.5);
+  --s1: #fff0f5; --s2: #fbd3e1; --s3: #f8bbd0; --s-deep: #c2185b;
+  --s-border: #ffffff; --s-text: #c2185b; --s-text-shadow: #fcdbe6; --s-shadow: #c2185b;
+  --item-glow: #fff0f5; --item-glow2: rgba(129, 212, 250, 0.9);
+  --act: #81d4fa; --act2: #f8bbd0; --act-glow: rgba(129, 212, 250, 0.75);
+  --item-anim: bunnyHop 1.2s ease-in-out infinite;
+}
+body[data-theme="bunny"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 8% 28% at 28% 0%, #f48fb1 98%, transparent), radial-gradient(ellipse 8% 28% at 72% 0%, #f48fb1 98%, transparent), radial-gradient(circle at 18% 66%, rgba(255,128,171,0.55) 0 7%, transparent 8%), radial-gradient(circle at 82% 66%, rgba(255,128,171,0.55) 0 7%, transparent 8%), radial-gradient(ellipse 5% 4% at 50% 84%, #ec407a 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffffff 0%, #ffe3ee 55%, #f8bbd0 100%);
+}
+@keyframes bunnyHop {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  12% { transform: translateY(0) scale(1.12, 0.88); }
+  28% { transform: translateY(-14px) scale(0.94, 1.1) rotate(-6deg); }
+  44% { transform: translateY(0) scale(1.08, 0.92); }
+  58% { transform: translateY(0) scale(1.1, 0.9); }
+  74% { transform: translateY(-14px) scale(0.94, 1.1) rotate(6deg); }
+  90% { transform: translateY(0) scale(1.05, 0.95); }
+}
+
+/* ---------- 🍩 DONUT ---------- */
+body[data-theme="donut"] {
+  --bg: #fff1f6;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(240, 98, 146, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(255, 213, 79, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #f06292;   --hb-d: #ad1457;
+  --ring1: #fce4ec; --ring2: #ffd54f; --ring3: #f06292;
+  --glow: rgba(240, 98, 146, 0.7); --glow2: rgba(252, 228, 236, 0.5);
+  --s1: #fce4ec; --s2: #f59cba; --s3: #f06292; --s-deep: #ad1457;
+  --s-border: #ffffff; --s-text: #ad1457; --s-text-shadow: #f7b0c8; --s-shadow: #ad1457;
+  --item-glow: #fce4ec; --item-glow2: rgba(255, 213, 79, 0.9);
+  --act: #ffd54f; --act2: #f06292; --act-glow: rgba(255, 213, 79, 0.75);
+  --item-anim: donutFlip 1.4s ease-in-out infinite;
+}
+body[data-theme="donut"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(#4dabf7, #4dabf7) 14% 22% / 9% 5% no-repeat, linear-gradient(#ffd43b, #ffd43b) 74% 18% / 9% 5% no-repeat, linear-gradient(#69db7c, #69db7c) 30% 78% / 9% 5% no-repeat, linear-gradient(#ffffff, #ffffff) 84% 66% / 9% 5% no-repeat, linear-gradient(#b197fc, #b197fc) 8% 60% / 9% 5% no-repeat, linear-gradient(#ffd43b, #ffd43b) 60% 84% / 9% 5% no-repeat, radial-gradient(circle at 50% 50%, #fff3e6 0 9%, rgba(173,20,87,0.3) 10% 12%, transparent 13%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffb3cf 0%, #f06292 55%, #d63a76 100%);
+}
+@keyframes donutFlip {
+  0%   { transform: perspective(300px) rotateY(0) translateY(0); }
+  50%  { transform: perspective(300px) rotateY(180deg) translateY(-10px) scale(1.1); }
+  100% { transform: perspective(300px) rotateY(360deg) translateY(0); }
+}
+
+/* ---------- 🧁 CUPCAKE ---------- */
+body[data-theme="cupcake"] {
+  --bg: #f0fcfd;
+  --bg-img: repeating-linear-gradient(45deg, rgba(38, 198, 218, 0.08) 0 14px, transparent 14px 28px, rgba(255, 138, 128, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #26c6da;   --hb-d: #00838f;
+  --ring1: #e0f7fa; --ring2: #ff8a80; --ring3: #26c6da;
+  --glow: rgba(38, 198, 218, 0.7); --glow2: rgba(224, 247, 250, 0.5);
+  --s1: #e0f7fa; --s2: #7adce8; --s3: #26c6da; --s-deep: #00838f;
+  --s-border: #ffffff; --s-text: #00838f; --s-text-shadow: #96e3ed; --s-shadow: #00838f;
+  --item-glow: #e0f7fa; --item-glow2: rgba(255, 138, 128, 0.9);
+  --act: #ff8a80; --act2: #26c6da; --act-glow: rgba(255, 138, 128, 0.75);
+  --item-anim: cupcakeWobble 1.2s ease-in-out infinite;
+}
+body[data-theme="cupcake"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 6%, #e53935 0 7%, transparent 8%), linear-gradient(#ff5252, #ff5252) 22% 26% / 8% 5% no-repeat, linear-gradient(#ffd43b, #ffd43b) 70% 22% / 8% 5% no-repeat, linear-gradient(#ffffff, #ffffff) 82% 50% / 8% 5% no-repeat, linear-gradient(#b197fc, #b197fc) 12% 50% / 8% 5% no-repeat, repeating-linear-gradient(90deg, rgba(255,171,64,0.85) 0 7%, rgba(255,204,128,0.85) 7% 14%) 0 100% / 100% 26% no-repeat, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #a8eef7 0%, #26c6da 55%, #0097a7 100%);
+}
+@keyframes cupcakeWobble {
+  0%, 100% { transform: scale(1, 1) rotate(0); transform-origin: 50% 100%; }
+  20% { transform: scale(1.1, 0.9) rotate(-6deg); transform-origin: 50% 100%; }
+  45% { transform: scale(0.92, 1.12) rotate(5deg) translateY(-8px); transform-origin: 50% 100%; }
+  70% { transform: scale(1.06, 0.94) rotate(-3deg); transform-origin: 50% 100%; }
+}
+
+/* ---------- 🍉 WATERMELON ---------- */
+body[data-theme="watermelon"] {
+  --bg: #fff0f0;
+  --bg-img: repeating-linear-gradient(45deg, rgba(239, 83, 80, 0.08) 0 14px, transparent 14px 28px, rgba(102, 187, 106, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #ef5350;   --hb-d: #b71c1c;
+  --ring1: #ffe0e0; --ring2: #66bb6a; --ring3: #ef5350;
+  --glow: rgba(239, 83, 80, 0.7); --glow2: rgba(255, 224, 224, 0.5);
+  --s1: #ffe0e0; --s2: #f69291; --s3: #ef5350; --s-deep: #b71c1c;
+  --s-border: #ffffff; --s-text: #b71c1c; --s-text-shadow: #f9a8a6; --s-shadow: #b71c1c;
+  --item-glow: #ffe0e0; --item-glow2: rgba(102, 187, 106, 0.9);
+  --act: #66bb6a; --act2: #ef5350; --act-glow: rgba(102, 187, 106, 0.75);
+  --item-anim: melonWobble 1.1s ease-in-out infinite;
+}
+body[data-theme="watermelon"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(#43a047, #43a047) 0% 100% / 100% 12% no-repeat, linear-gradient(#c8e6c9, #c8e6c9) 0% 88% / 100% 3% no-repeat, radial-gradient(ellipse 3% 6% at 24% 30%, #222 98%, transparent), radial-gradient(ellipse 3% 6% at 50% 22%, #222 98%, transparent), radial-gradient(ellipse 3% 6% at 76% 30%, #222 98%, transparent), radial-gradient(ellipse 3% 6% at 36% 58%, #222 98%, transparent), radial-gradient(ellipse 3% 6% at 64% 58%, #222 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ff8a80 0%, #ef5350 55%, #d32f2f 100%);
+}
+@keyframes melonWobble {
+  0%, 100% { transform: rotate(-18deg) translateX(-4px); }
+  50% { transform: rotate(18deg) translateX(4px) scale(1.12, 0.92); }
+}
+
+/* ---------- 🍭 CANDY ---------- */
+body[data-theme="candy"] {
+  --bg: #fff6f0;
+  --bg-img: repeating-linear-gradient(45deg, rgba(255, 112, 67, 0.08) 0 14px, transparent 14px 28px, rgba(0, 188, 212, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #ff7043;   --hb-d: #bf360c;
+  --ring1: #fff0e6; --ring2: #00bcd4; --ring3: #ff7043;
+  --glow: rgba(255, 112, 67, 0.7); --glow2: rgba(255, 240, 230, 0.5);
+  --s1: #fff0e6; --s2: #ffaa8c; --s3: #ff7043; --s-deep: #bf360c;
+  --s-border: #ffffff; --s-text: #bf360c; --s-text-shadow: #ffbda5; --s-shadow: #bf360c;
+  --item-glow: #fff0e6; --item-glow2: rgba(0, 188, 212, 0.9);
+  --act: #00bcd4; --act2: #ff7043; --act-glow: rgba(0, 188, 212, 0.75);
+  --item-anim: candyTwirl 1.2s ease-in-out infinite;
+}
+body[data-theme="candy"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,112,67,0.9) 0 18deg, rgba(255,255,255,0.95) 18deg 36deg);
+}
+@keyframes candyTwirl {
+  0%   { transform: rotate(0) scale(1); }
+  50%  { transform: rotate(180deg) scale(1.25); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+/* ---------- 🏀 BASKETBALL ---------- */
+body[data-theme="basketball"] {
+  --bg: #fff4e0;
+  --bg-img: linear-gradient(rgba(255, 143, 0, 0.14) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 143, 0, 0.14) 1px, transparent 1px);
+  --bg-size: 34px 34px;
+  --hb: #ff8f00;   --hb-d: #8a4b00;
+  --ring1: #ffe8c2; --ring2: #263238; --ring3: #ff8f00;
+  --glow: rgba(255, 143, 0, 0.7); --glow2: rgba(255, 232, 194, 0.5);
+  --s1: #ffe8c2; --s2: #ffb757; --s3: #ff8f00; --s-deep: #8a4b00;
+  --s-border: #ffffff; --s-text: #8a4b00; --s-text-shadow: #ffc474; --s-shadow: #8a4b00;
+  --item-glow: #ffe8c2; --item-glow2: rgba(38, 50, 56, 0.9);
+  --act: #263238; --act2: #ff8f00; --act-glow: rgba(38, 50, 56, 0.75);
+  --item-anim: hoopShot 1s ease-in-out infinite;
+}
+body[data-theme="basketball"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(90deg, transparent 48.5%, #3e2723 48.5% 51.5%, transparent 51.5%), linear-gradient(0deg, transparent 48.5%, #3e2723 48.5% 51.5%, transparent 51.5%), radial-gradient(circle at 0% 50%, transparent 0 30%, #3e2723 31% 33%, transparent 34%), radial-gradient(circle at 100% 50%, transparent 0 30%, #3e2723 31% 33%, transparent 34%), linear-gradient(180deg, #ffb74d 0%, #ff8f00 55%, #e65100 100%);
+}
+@keyframes hoopShot {
+  0%   { transform: translate(-10px, 6px) rotate(0); }
+  50%  { transform: translate(0, -22px) rotate(180deg) scale(1.1); }
+  80%  { transform: translate(10px, 4px) rotate(330deg) scale(0.95, 1.08); }
+  100% { transform: translate(10px, 6px) rotate(360deg) scale(1.1, 0.88); }
+}
+
+/* ---------- 🚗 RACECAR ---------- */
+body[data-theme="racecar"] {
+  --bg: #f6f6f6;
+  --bg-img: conic-gradient(rgba(229, 57, 53, 0.08) 25%, transparent 0 50%, rgba(229, 57, 53, 0.08) 0 75%, transparent 0);
+  --bg-size: 64px 64px;
+  --hb: #e53935;   --hb-d: #8e0000;
+  --ring1: #ffe5e3; --ring2: #212121; --ring3: #e53935;
+  --glow: rgba(229, 57, 53, 0.7); --glow2: rgba(255, 229, 227, 0.5);
+  --s1: #ffe5e3; --s2: #f18683; --s3: #e53935; --s-deep: #8e0000;
+  --s-border: #ffffff; --s-text: #8e0000; --s-text-shadow: #f5a09d; --s-shadow: #8e0000;
+  --item-glow: #ffe5e3; --item-glow2: rgba(33, 33, 33, 0.9);
+  --act: #212121; --act2: #e53935; --act-glow: rgba(33, 33, 33, 0.75);
+  --item-anim: carZoom 0.8s ease-in-out infinite;
+}
+body[data-theme="racecar"] #spinWrap:not(.off) #spinBtn {
+  background: conic-gradient(#222 25%, #fff 0 50%, #222 0 75%, #fff 0) 0 100% / 28px 14px repeat-x, linear-gradient(90deg, transparent 40%, rgba(255,255,255,0.9) 40% 45%, transparent 45% 55%, rgba(255,255,255,0.9) 55% 60%, transparent 60%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ff8a80 0%, #e53935 55%, #b71c1c 100%);
+}
+@keyframes carZoom {
+  0%   { transform: translateX(-16px) skewX(-12deg); }
+  45%  { transform: translateX(16px) skewX(-12deg); }
+  50%  { transform: translateX(16px) skewX(12deg) scaleX(-1); }
+  95%  { transform: translateX(-16px) skewX(12deg) scaleX(-1); }
+  100% { transform: translateX(-16px) skewX(-12deg); }
+}
+
+/* ---------- 🌻 SUNFLOWER ---------- */
+body[data-theme="sunflower"] {
+  --bg: #fffbe6;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(251, 192, 45, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(93, 64, 55, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #fbc02d;   --hb-d: #6d4c00;
+  --ring1: #fff8c9; --ring2: #5d4037; --ring3: #fbc02d;
+  --glow: rgba(251, 192, 45, 0.7); --glow2: rgba(255, 248, 201, 0.5);
+  --s1: #fff8c9; --s2: #fdd973; --s3: #fbc02d; --s-deep: #6d4c00;
+  --s-border: #ffffff; --s-text: #6d4c00; --s-text-shadow: #fde28b; --s-shadow: #6d4c00;
+  --item-glow: #fff8c9; --item-glow2: rgba(93, 64, 55, 0.9);
+  --act: #5d4037; --act2: #fbc02d; --act-glow: rgba(93, 64, 55, 0.75);
+  --item-anim: sunSway 2s ease-in-out infinite;
+}
+body[data-theme="sunflower"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 50%, #5d4037 0 22%, transparent 23%), repeating-conic-gradient(from 0deg at 50% 50%, #ffeb3b 0 15deg, #ffc107 15deg 30deg);
+}
+@keyframes sunSway {
+  0%, 100% { transform: rotate(-12deg) scale(1); transform-origin: 50% 100%; }
+  50% { transform: rotate(12deg) scale(1.15); transform-origin: 50% 100%; }
+}
+
+/* ---------- 👑 CROWN ---------- */
+body[data-theme="crown"] {
+  --bg: #f6f2ff;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(126, 87, 194, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(255, 213, 79, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #7e57c2;   --hb-d: #4527a0;
+  --ring1: #ede7f6; --ring2: #ffd54f; --ring3: #7e57c2;
+  --glow: rgba(126, 87, 194, 0.7); --glow2: rgba(237, 231, 246, 0.5);
+  --s1: #ede7f6; --s2: #b098d9; --s3: #7e57c2; --s-deep: #4527a0;
+  --s-border: #ffffff; --s-text: #4527a0; --s-text-shadow: #c1ade1; --s-shadow: #4527a0;
+  --item-glow: #ede7f6; --item-glow2: rgba(255, 213, 79, 0.9);
+  --act: #ffd54f; --act2: #7e57c2; --act-glow: rgba(255, 213, 79, 0.75);
+  --item-anim: crownShine 1.3s ease-in-out infinite;
+}
+body[data-theme="crown"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 20% 78%, #e53935 0 6%, transparent 7%), radial-gradient(circle at 50% 84%, #29b6f6 0 6%, transparent 7%), radial-gradient(circle at 80% 78%, #66bb6a 0 6%, transparent 7%), radial-gradient(circle at 12% 12%, #fff 0 2.4%, transparent 3.4%), radial-gradient(circle at 88% 16%, #fff 0 2.4%, transparent 3.4%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fff3a8 0%, #ffc928 55%, #f0a800 100%);
+}
+@keyframes crownShine {
+  0%, 100% { transform: scale(1) rotate(-4deg); filter: brightness(1); }
+  50% { transform: scale(1.22) rotate(4deg) translateY(-6px); filter: brightness(1.4); }
+}
+
+/* ---------- 🎸 GUITAR ---------- */
+body[data-theme="guitar"] {
+  --bg: #f5f6f7;
+  --bg-img: repeating-linear-gradient(45deg, rgba(84, 110, 122, 0.08) 0 14px, transparent 14px 28px, rgba(255, 23, 68, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #546e7a;   --hb-d: #212121;
+  --ring1: #eceff1; --ring2: #ff1744; --ring3: #546e7a;
+  --glow: rgba(84, 110, 122, 0.7); --glow2: rgba(236, 239, 241, 0.5);
+  --s1: #eceff1; --s2: #98a8b0; --s3: #546e7a; --s-deep: #212121;
+  --s-border: #ffffff; --s-text: #212121; --s-text-shadow: #afbbc1; --s-shadow: #212121;
+  --item-glow: #eceff1; --item-glow2: rgba(255, 23, 68, 0.9);
+  --act: #ff1744; --act2: #546e7a; --act-glow: rgba(255, 23, 68, 0.75);
+  --item-anim: guitarRock 0.6s ease-in-out infinite;
+}
+body[data-theme="guitar"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(#ffd54f, #ffd54f) 0% 20% / 100% 2% no-repeat, linear-gradient(#ffd54f, #ffd54f) 0% 32% / 100% 2% no-repeat, linear-gradient(#ffd54f, #ffd54f) 0% 44% / 100% 2% no-repeat, linear-gradient(#ffd54f, #ffd54f) 0% 56% / 100% 2% no-repeat, linear-gradient(#ffd54f, #ffd54f) 0% 68% / 100% 2% no-repeat, linear-gradient(#ffd54f, #ffd54f) 0% 80% / 100% 2% no-repeat, radial-gradient(ellipse 12% 80% at 90% 50%, rgba(255,23,68,0.5), transparent 70%), linear-gradient(180deg, #78909c 0%, #455a64 55%, #263238 100%);
+}
+@keyframes guitarRock {
+  0%, 100% { transform: rotate(-16deg) scale(1); }
+  50% { transform: rotate(16deg) scale(1.15); }
+}
+
+/* the score item does its own dance in every new theme */
+body[data-theme="panda"] .team-score .bag,
+body[data-theme="frog"] .team-score .bag,
+body[data-theme="lion"] .team-score .bag,
+body[data-theme="penguin"] .team-score .bag,
+body[data-theme="octopus"] .team-score .bag,
+body[data-theme="bunny"] .team-score .bag,
+body[data-theme="donut"] .team-score .bag,
+body[data-theme="cupcake"] .team-score .bag,
+body[data-theme="watermelon"] .team-score .bag,
+body[data-theme="candy"] .team-score .bag,
+body[data-theme="basketball"] .team-score .bag,
+body[data-theme="racecar"] .team-score .bag,
+body[data-theme="sunflower"] .team-score .bag,
+body[data-theme="crown"] .team-score .bag,
+body[data-theme="guitar"] .team-score .bag { animation: var(--item-anim); }
+
+
+/* =========================================================
+   👇🏻 WORD HINT — hand over the word box after 6 seconds
+   ========================================================= */
+.word-hint {
+  position: absolute;
+  z-index: 8;
+  font-size: clamp(60px, 6.5vw, 120px);
+  line-height: 1;
+  transform: translate(-50%, -70%);
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px #fff) drop-shadow(0 5px 6px rgba(0, 0, 0, 0.35));
+  animation: hintHover 0.8s ease-in-out infinite;
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .word-hint { font-size: 44px; }
+}
+
+/* =========================================================
+   🥇 medal in the points box (next to the points + emoji)
+   ========================================================= */
+.team-score .score-medal {
+  width: 0;
+  margin-left: 0;
+  overflow: hidden;
+  vertical-align: middle;
+  font-size: 0.85em;
+  opacity: 0;
+  scale: 0;
+  transition: width 0.35s ease, margin 0.35s ease, opacity 0.3s, scale 0.5s cubic-bezier(.34, 1.56, .64, 1);
+  filter: drop-shadow(0 0 5px #fff) drop-shadow(0 0 10px #ffd400);
+}
+.team-score .score-medal.show {
+  width: 1.2em;
+  margin-left: 0.1em;
+  opacity: 1;
+  scale: 1;
+  animation: scoreMedalShine 1.6s ease-in-out infinite;
+}
+@keyframes scoreMedalShine {
+  0%, 100% { rotate: -10deg; scale: 1;    filter: drop-shadow(0 0 4px #fff) drop-shadow(0 0 8px #ffd400); }
+  50%      { rotate: 10deg;  scale: 1.15; filter: drop-shadow(0 0 8px #fff) drop-shadow(0 0 20px #ffb300); }
+}
+
+
+/* =========================================================
+   🎨 15 FOOD THEMES — each has its own colours, spin button,
+   background and a special bouncy/wiggly animation for the emoji
+   ========================================================= */
+
+/* ---------- 🌮 TACO ---------- */
+body[data-theme="taco"] {
+  --bg: #fff7e8;
+  --bg-img: repeating-linear-gradient(45deg, rgba(244, 169, 54, 0.08) 0 14px, transparent 14px 28px, rgba(76, 175, 80, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #f4a936;   --hb-d: #8d5b11;
+  --ring1: #ffecc2; --ring2: #4caf50; --ring3: #f4a936;
+  --glow: rgba(244, 169, 54, 0.7); --glow2: rgba(255, 236, 194, 0.5);
+  --s1: #ffecc2; --s2: #f9c775; --s3: #f4a936; --s-deep: #8d5b11;
+  --s-border: #ffffff; --s-text: #8d5b11; --s-text-shadow: #fbd18a; --s-shadow: #8d5b11;
+  --item-glow: #ffecc2; --item-glow2: rgba(76, 175, 80, 0.9);
+  --act: #4caf50; --act2: #f4a936; --act-glow: rgba(76, 175, 80, 0.75);
+  --item-anim: tacoFlip 1.1s ease-in-out infinite;
+}
+body[data-theme="taco"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 18% 14%, #7cb342 0 8%, transparent 9%), radial-gradient(circle at 38% 8%, #7cb342 0 8%, transparent 9%), radial-gradient(circle at 60% 12%, #7cb342 0 8%, transparent 9%), radial-gradient(circle at 82% 8%, #7cb342 0 8%, transparent 9%), radial-gradient(circle at 28% 24%, #e53935 0 5%, transparent 6%), radial-gradient(circle at 70% 22%, #e53935 0 5%, transparent 6%), radial-gradient(ellipse 80% 60% at 50% 100%, transparent 0 60%, rgba(141,91,17,0.35) 61% 69%, transparent 70%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffe08a 0%, #f4a936 55%, #d8841a 100%);
+}
+@keyframes tacoFlip {
+  0%, 100% { transform: rotate(0) scaleX(1); }
+  30% { transform: rotate(-16deg) scaleX(0.88) translateY(-8px); }
+  60% { transform: rotate(16deg) scaleX(0.88) translateY(-8px); }
+  80% { transform: rotate(0) scaleX(1.1) translateY(2px); }
+}
+
+/* ---------- 🍣 SUSHI ---------- */
+body[data-theme="sushi"] {
+  --bg: #f6fbfa;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(255, 138, 101, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(38, 50, 56, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #ff8a65;   --hb-d: #bf3b17;
+  --ring1: #fff5ee; --ring2: #263238; --ring3: #ff8a65;
+  --glow: rgba(255, 138, 101, 0.7); --glow2: rgba(255, 245, 238, 0.5);
+  --s1: #fff5ee; --s2: #ffbaa3; --s3: #ff8a65; --s-deep: #bf3b17;
+  --s-border: #ffffff; --s-text: #bf3b17; --s-text-shadow: #ffcab7; --s-shadow: #bf3b17;
+  --item-glow: #fff5ee; --item-glow2: rgba(38, 50, 56, 0.9);
+  --act: #263238; --act2: #ff8a65; --act-glow: rgba(38, 50, 56, 0.75);
+  --item-anim: sushiRoll 1.4s ease-in-out infinite;
+}
+body[data-theme="sushi"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 50%, #ff8a65 0 12%, #fffaf5 13% 27%, #2b2b2b 28% 36%, transparent 37%), radial-gradient(circle, rgba(0,0,0,0.12) 0 1px, transparent 2px) 0 0 / 10px 9px, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffffff 0%, #f6f1e8 55%, #e3dac8 100%);
+}
+@keyframes sushiRoll {
+  0%   { transform: rotate(0) scale(1); }
+  50%  { transform: rotate(180deg) scale(1.18) translateY(-8px); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+/* ---------- 🍜 RAMEN ---------- */
+body[data-theme="ramen"] {
+  --bg: #fff8ee;
+  --bg-img: repeating-linear-gradient(45deg, rgba(255, 183, 77, 0.08) 0 14px, transparent 14px 28px, rgba(229, 57, 53, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #ffb74d;   --hb-d: #a65f00;
+  --ring1: #fff3dc; --ring2: #e53935; --ring3: #ffb74d;
+  --glow: rgba(255, 183, 77, 0.7); --glow2: rgba(255, 243, 220, 0.5);
+  --s1: #fff3dc; --s2: #ffd28d; --s3: #ffb74d; --s-deep: #a65f00;
+  --s-border: #ffffff; --s-text: #a65f00; --s-text-shadow: #ffdba3; --s-shadow: #a65f00;
+  --item-glow: #fff3dc; --item-glow2: rgba(229, 57, 53, 0.9);
+  --act: #e53935; --act2: #ffb74d; --act-glow: rgba(229, 57, 53, 0.75);
+  --item-anim: noodleSlurp 1.2s ease-in-out infinite;
+}
+body[data-theme="ramen"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 13% 10% at 72% 26%, #fff 0 58%, #ffb300 60% 100%), radial-gradient(ellipse 8% 8% at 26% 26%, #ff80ab 98%, transparent), repeating-linear-gradient(0deg, transparent 0 9%, rgba(255,224,130,0.85) 9% 13%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffd9a0 0%, #ffb74d 55%, #e08a2b 100%);
+}
+@keyframes noodleSlurp {
+  0%, 100% { transform: scale(1, 1) skewX(0); transform-origin: 50% 100%; }
+  30% { transform: scale(0.85, 1.3) skewX(6deg) translateY(-8px); transform-origin: 50% 100%; }
+  55% { transform: scale(1.12, 0.88) skewX(-6deg); transform-origin: 50% 100%; }
+  80% { transform: scale(0.96, 1.08) skewX(3deg); transform-origin: 50% 100%; }
+}
+
+/* ---------- 🍎 APPLE ---------- */
+body[data-theme="apple"] {
+  --bg: #fff1f1;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(229, 57, 53, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(124, 179, 66, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #e53935;   --hb-d: #8e0000;
+  --ring1: #ffe0e0; --ring2: #7cb342; --ring3: #e53935;
+  --glow: rgba(229, 57, 53, 0.7); --glow2: rgba(255, 224, 224, 0.5);
+  --s1: #ffe0e0; --s2: #f18482; --s3: #e53935; --s-deep: #8e0000;
+  --s-border: #ffffff; --s-text: #8e0000; --s-text-shadow: #f59d9c; --s-shadow: #8e0000;
+  --item-glow: #ffe0e0; --item-glow2: rgba(124, 179, 66, 0.9);
+  --act: #7cb342; --act2: #e53935; --act-glow: rgba(124, 179, 66, 0.75);
+  --item-anim: appleDrop 1.2s cubic-bezier(.3,.6,.4,1) infinite;
+}
+body[data-theme="apple"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 12% 7% at 58% 4%, #7cb342 98%, transparent), linear-gradient(#6d4c41, #6d4c41) 49% 2% / 3% 9% no-repeat, radial-gradient(ellipse 14% 22% at 22% 32%, rgba(255,255,255,0.7), transparent 75%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ff8a80 0%, #e53935 55%, #b71c1c 100%);
+}
+@keyframes appleDrop {
+  0%   { transform: translateY(-22px) rotate(-8deg) scale(1, 1); }
+  40%  { transform: translateY(0) rotate(0) scale(1.18, 0.82); }
+  60%  { transform: translateY(-9px) rotate(6deg) scale(0.95, 1.06); }
+  80%  { transform: translateY(0) rotate(0) scale(1.08, 0.92); }
+  100% { transform: translateY(-22px) rotate(-8deg) scale(1, 1); }
+}
+
+/* ---------- 🥑 AVOCADO ---------- */
+body[data-theme="avocado"] {
+  --bg: #f3f9e8;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(124, 179, 66, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(141, 110, 99, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #7cb342;   --hb-d: #33691e;
+  --ring1: #e6f4d0; --ring2: #8d6e63; --ring3: #7cb342;
+  --glow: rgba(124, 179, 66, 0.7); --glow2: rgba(230, 244, 208, 0.5);
+  --s1: #e6f4d0; --s2: #acd082; --s3: #7cb342; --s-deep: #33691e;
+  --s-border: #ffffff; --s-text: #33691e; --s-text-shadow: #bcda97; --s-shadow: #33691e;
+  --item-glow: #e6f4d0; --item-glow2: rgba(141, 110, 99, 0.9);
+  --act: #8d6e63; --act2: #7cb342; --act-glow: rgba(141, 110, 99, 0.75);
+  --item-anim: avocadoWobble 1.1s ease-in-out infinite;
+}
+body[data-theme="avocado"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 62%, #6d4c41 0 15%, transparent 16%), radial-gradient(ellipse 58% 60% at 50% 60%, #eaf6a8 0 97%, transparent 99%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #9ccc65 0%, #558b2f 55%, #33691e 100%);
+}
+@keyframes avocadoWobble {
+  0%, 100% { transform: rotate(-14deg) scale(1); transform-origin: 50% 100%; }
+  50% { transform: rotate(14deg) scale(1.1, 0.94); transform-origin: 50% 100%; }
+}
+
+/* ---------- 🌽 CORN ---------- */
+body[data-theme="corn"] {
+  --bg: #fffde7;
+  --bg-img: linear-gradient(rgba(253, 216, 53, 0.14) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(253, 216, 53, 0.14) 1px, transparent 1px);
+  --bg-size: 34px 34px;
+  --hb: #fdd835;   --hb-d: #8a6d00;
+  --ring1: #fff9c4; --ring2: #7cb342; --ring3: #fdd835;
+  --glow: rgba(253, 216, 53, 0.7); --glow2: rgba(255, 249, 196, 0.5);
+  --s1: #fff9c4; --s2: #fee775; --s3: #fdd835; --s-deep: #8a6d00;
+  --s-border: #ffffff; --s-text: #8a6d00; --s-text-shadow: #feec8b; --s-shadow: #8a6d00;
+  --item-glow: #fff9c4; --item-glow2: rgba(124, 179, 66, 0.9);
+  --act: #7cb342; --act2: #fdd835; --act-glow: rgba(124, 179, 66, 0.75);
+  --item-anim: cornPop 1s ease-in-out infinite;
+}
+body[data-theme="corn"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(#7cb342, #7cb342) 0% 50% / 13% 100% no-repeat, linear-gradient(#7cb342, #7cb342) 100% 50% / 13% 100% no-repeat, radial-gradient(ellipse 30% 38% at 50% 50%, rgba(255,255,255,0.55) 0 60%, transparent 62%) 0 0 / 18px 16px, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fff176 0%, #fdd835 55%, #f9a825 100%);
+}
+@keyframes cornPop {
+  0%, 100% { transform: rotate(-20deg) translateY(0) scale(1); }
+  50% { transform: rotate(-20deg) translateY(-14px) scale(1.15, 0.95); }
+}
+
+/* ---------- 🍇 GRAPES ---------- */
+body[data-theme="grapes"] {
+  --bg: #f8f0fb;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(142, 36, 170, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(124, 179, 66, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #8e24aa;   --hb-d: #4a148c;
+  --ring1: #f3e1f7; --ring2: #7cb342; --ring3: #8e24aa;
+  --glow: rgba(142, 36, 170, 0.7); --glow2: rgba(243, 225, 247, 0.5);
+  --s1: #f3e1f7; --s2: #bb79cd; --s3: #8e24aa; --s-deep: #4a148c;
+  --s-border: #ffffff; --s-text: #4a148c; --s-text-shadow: #cb95d8; --s-shadow: #4a148c;
+  --item-glow: #f3e1f7; --item-glow2: rgba(124, 179, 66, 0.9);
+  --act: #7cb342; --act2: #8e24aa; --act-glow: rgba(124, 179, 66, 0.75);
+  --item-anim: grapeJiggle 0.9s ease-in-out infinite;
+}
+body[data-theme="grapes"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 16% 8% at 62% 2%, #7cb342 98%, transparent), radial-gradient(circle at 50% 50%, rgba(255,255,255,0.45) 0 12%, transparent 13%) 0 0 / 26px 26px, radial-gradient(circle at 13px 13px, rgba(74,20,140,0.3) 0 11px, transparent 12px) 0 0 / 26px 26px, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #c58bd9 0%, #8e24aa 55%, #6a1b9a 100%);
+}
+@keyframes grapeJiggle {
+  0%, 100% { transform: scale(1, 1) rotate(0); }
+  20% { transform: scale(1.12, 0.9) rotate(-6deg); }
+  40% { transform: scale(0.92, 1.12) rotate(6deg); }
+  60% { transform: scale(1.08, 0.94) rotate(-4deg); }
+  80% { transform: scale(0.97, 1.04) rotate(3deg); }
+}
+
+/* ---------- 🍊 ORANGE ---------- */
+body[data-theme="orange"] {
+  --bg: #fff6e5;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(251, 140, 0, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(124, 179, 66, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #fb8c00;   --hb-d: #a65100;
+  --ring1: #ffecc4; --ring2: #7cb342; --ring3: #fb8c00;
+  --glow: rgba(251, 140, 0, 0.7); --glow2: rgba(255, 236, 196, 0.5);
+  --s1: #ffecc4; --s2: #fdb758; --s3: #fb8c00; --s-deep: #a65100;
+  --s-border: #ffffff; --s-text: #a65100; --s-text-shadow: #fdc676; --s-shadow: #a65100;
+  --item-glow: #ffecc4; --item-glow2: rgba(124, 179, 66, 0.9);
+  --act: #7cb342; --act2: #fb8c00; --act-glow: rgba(124, 179, 66, 0.75);
+  --item-anim: orangeRoll 1.3s ease-in-out infinite;
+}
+body[data-theme="orange"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 12% 7% at 60% 3%, #7cb342 98%, transparent), repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,0.4) 0 4deg, rgba(255,255,255,0) 4deg 30deg), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffb74d 0%, #fb8c00 55%, #e65100 100%);
+}
+@keyframes orangeRoll {
+  0%, 100% { transform: translateX(-14px) rotate(-180deg); }
+  50% { transform: translateX(14px) rotate(180deg) scale(1.1); }
+}
+
+/* ---------- 🍒 CHERRY ---------- */
+body[data-theme="cherry"] {
+  --bg: #fff0f5;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(216, 27, 96, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(124, 179, 66, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #d81b60;   --hb-d: #7f0035;
+  --ring1: #ffe0ec; --ring2: #7cb342; --ring3: #d81b60;
+  --glow: rgba(216, 27, 96, 0.7); --glow2: rgba(255, 224, 236, 0.5);
+  --s1: #ffe0ec; --s2: #ea749f; --s3: #d81b60; --s-deep: #7f0035;
+  --s-border: #ffffff; --s-text: #7f0035; --s-text-shadow: #ef91b4; --s-shadow: #7f0035;
+  --item-glow: #ffe0ec; --item-glow2: rgba(124, 179, 66, 0.9);
+  --act: #7cb342; --act2: #d81b60; --act-glow: rgba(124, 179, 66, 0.75);
+  --item-anim: cherrySwing 1s ease-in-out infinite;
+}
+body[data-theme="cherry"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 28% 74%, #a0002f 0 17%, transparent 18%), radial-gradient(circle at 72% 74%, #a0002f 0 17%, transparent 18%), radial-gradient(circle at 22% 66%, rgba(255,255,255,0.7) 0 4%, transparent 5%), radial-gradient(circle at 66% 66%, rgba(255,255,255,0.7) 0 4%, transparent 5%), linear-gradient(160deg, transparent 47%, #5d8a2a 47% 50%, transparent 50%) 14% 4% / 24% 56% no-repeat, linear-gradient(200deg, transparent 47%, #5d8a2a 47% 50%, transparent 50%) 62% 4% / 24% 56% no-repeat, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #f06292 0%, #d81b60 55%, #ad1457 100%);
+}
+@keyframes cherrySwing {
+  0%, 100% { transform: rotate(-20deg); transform-origin: 50% 0%; }
+  50% { transform: rotate(20deg) translateY(-4px); transform-origin: 50% 0%; }
+}
+
+/* ---------- 🍿 POPCORN ---------- */
+body[data-theme="popcorn"] {
+  --bg: #fffaf0;
+  --bg-img: repeating-linear-gradient(45deg, rgba(239, 83, 80, 0.08) 0 14px, transparent 14px 28px, rgba(255, 213, 79, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #ef5350;   --hb-d: #9b1c1c;
+  --ring1: #fffaf0; --ring2: #ffd54f; --ring3: #ef5350;
+  --glow: rgba(239, 83, 80, 0.7); --glow2: rgba(255, 250, 240, 0.5);
+  --s1: #fffaf0; --s2: #f69e98; --s3: #ef5350; --s-deep: #9b1c1c;
+  --s-border: #ffffff; --s-text: #9b1c1c; --s-text-shadow: #f9b7b0; --s-shadow: #9b1c1c;
+  --item-glow: #fffaf0; --item-glow2: rgba(255, 213, 79, 0.9);
+  --act: #ffd54f; --act2: #ef5350; --act-glow: rgba(255, 213, 79, 0.75);
+  --item-anim: popcornPop 0.9s ease-in-out infinite;
+}
+body[data-theme="popcorn"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 18% 10%, #fff8dc 0 8%, transparent 9%), radial-gradient(circle at 40% 6%, #fff2b8 0 8%, transparent 9%), radial-gradient(circle at 62% 10%, #fff8dc 0 8%, transparent 9%), radial-gradient(circle at 84% 8%, #fff2b8 0 8%, transparent 9%), repeating-linear-gradient(90deg, rgba(229,57,53,0.92) 0 12.5%, rgba(255,255,255,0.95) 12.5% 25%);
+}
+@keyframes popcornPop {
+  0%, 100% { transform: translateY(0) scale(1, 1) rotate(0); }
+  20% { transform: translateY(0) scale(0.85, 1.15); }
+  40% { transform: translateY(-26px) rotate(25deg) scale(1.2); }
+  60% { transform: translateY(-6px) rotate(-15deg) scale(1); }
+  80% { transform: translateY(0) scale(1.1, 0.9) rotate(0); }
+}
+
+/* ---------- 🥞 PANCAKES ---------- */
+body[data-theme="pancakes"] {
+  --bg: #fff7ec;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(215, 168, 110, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(251, 192, 45, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #d7a86e;   --hb-d: #7a4d1d;
+  --ring1: #fff1dc; --ring2: #fbc02d; --ring3: #d7a86e;
+  --glow: rgba(215, 168, 110, 0.7); --glow2: rgba(255, 241, 220, 0.5);
+  --s1: #fff1dc; --s2: #e9c9a0; --s3: #d7a86e; --s-deep: #7a4d1d;
+  --s-border: #ffffff; --s-text: #7a4d1d; --s-text-shadow: #efd4b0; --s-shadow: #7a4d1d;
+  --item-glow: #fff1dc; --item-glow2: rgba(251, 192, 45, 0.9);
+  --act: #fbc02d; --act2: #d7a86e; --act-glow: rgba(251, 192, 45, 0.75);
+  --item-anim: pancakeFlip 1.2s ease-in-out infinite;
+}
+body[data-theme="pancakes"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(#ffe082, #ffe082) 42% 40% / 16% 10% no-repeat, radial-gradient(ellipse 18% 12% at 14% 8%, #8d4b12 98%, transparent), radial-gradient(ellipse 14% 16% at 40% 10%, #8d4b12 98%, transparent), radial-gradient(ellipse 18% 12% at 70% 8%, #8d4b12 98%, transparent), radial-gradient(ellipse 12% 14% at 90% 10%, #8d4b12 98%, transparent), linear-gradient(#8d4b12, #8d4b12) 0% 0% / 100% 9% no-repeat, radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #f0cc96 0%, #d7a86e 55%, #b57f3d 100%);
+}
+@keyframes pancakeFlip {
+  0%, 100% { transform: perspective(300px) rotateX(0) translateY(0); }
+  50% { transform: perspective(300px) rotateX(360deg) translateY(-24px) scale(1.1); }
+}
+
+/* ---------- 🍫 CHOCOLATE ---------- */
+body[data-theme="chocolate"] {
+  --bg: #faf3ef;
+  --bg-img: linear-gradient(rgba(141, 110, 99, 0.14) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(141, 110, 99, 0.14) 1px, transparent 1px);
+  --bg-size: 34px 34px;
+  --hb: #8d6e63;   --hb-d: #3e2723;
+  --ring1: #efe2dc; --ring2: #ffca28; --ring3: #8d6e63;
+  --glow: rgba(141, 110, 99, 0.7); --glow2: rgba(239, 226, 220, 0.5);
+  --s1: #efe2dc; --s2: #b9a299; --s3: #8d6e63; --s-deep: #3e2723;
+  --s-border: #ffffff; --s-text: #3e2723; --s-text-shadow: #c8b4ac; --s-shadow: #3e2723;
+  --item-glow: #efe2dc; --item-glow2: rgba(255, 202, 40, 0.9);
+  --act: #ffca28; --act2: #8d6e63; --act-glow: rgba(255, 202, 40, 0.75);
+  --item-anim: chocoMelt 1.3s ease-in-out infinite;
+}
+body[data-theme="chocolate"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(90deg, rgba(0,0,0,0.3) 0 3%, transparent 3%) 0 0 / 25% 100%, linear-gradient(0deg, rgba(0,0,0,0.3) 0 4%, transparent 4%) 0 0 / 100% 33.4%, linear-gradient(135deg, rgba(255,255,255,0.28), rgba(255,255,255,0) 40%), linear-gradient(180deg, #a1887f 0%, #6d4c41 55%, #4e342e 100%);
+}
+@keyframes chocoMelt {
+  0%, 100% { transform: scale(1, 1) translateY(0); transform-origin: 50% 100%; }
+  35% { transform: scale(1.16, 0.84) translateY(2px); transform-origin: 50% 100%; }
+  60% { transform: scale(0.94, 1.1) translateY(-6px); transform-origin: 50% 100%; }
+  80% { transform: scale(1.06, 0.94); transform-origin: 50% 100%; }
+}
+
+/* ---------- 🥐 CROISSANT ---------- */
+body[data-theme="croissant"] {
+  --bg: #fff6e8;
+  --bg-img: repeating-linear-gradient(45deg, rgba(224, 160, 80, 0.08) 0 14px, transparent 14px 28px, rgba(141, 110, 99, 0.1) 28px 42px, transparent 42px 56px);
+  --bg-size: auto;
+  --hb: #e0a050;   --hb-d: #7a4a10;
+  --ring1: #fff0d4; --ring2: #8d6e63; --ring3: #e0a050;
+  --glow: rgba(224, 160, 80, 0.7); --glow2: rgba(255, 240, 212, 0.5);
+  --s1: #fff0d4; --s2: #eec48b; --s3: #e0a050; --s-deep: #7a4a10;
+  --s-border: #ffffff; --s-text: #7a4a10; --s-text-shadow: #f3d09f; --s-shadow: #7a4a10;
+  --item-glow: #fff0d4; --item-glow2: rgba(141, 110, 99, 0.9);
+  --act: #8d6e63; --act2: #e0a050; --act-glow: rgba(141, 110, 99, 0.75);
+  --item-anim: croissantRock 1s ease-in-out infinite;
+}
+body[data-theme="croissant"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-linear-gradient(115deg, transparent 0 14%, rgba(122,74,16,0.28) 14% 17%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #f5c987 0%, #e0a050 55%, #b97522 100%);
+}
+@keyframes croissantRock {
+  0%, 100% { transform: rotate(-16deg) scaleX(1); }
+  50% { transform: rotate(16deg) scaleX(1.15); }
+}
+
+/* ---------- 🍍 PINEAPPLE ---------- */
+body[data-theme="pineapple"] {
+  --bg: #fffbe0;
+  --bg-img: linear-gradient(rgba(255, 213, 79, 0.14) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 213, 79, 0.14) 1px, transparent 1px);
+  --bg-size: 34px 34px;
+  --hb: #ffd54f;   --hb-d: #8a6a00;
+  --ring1: #fff8d0; --ring2: #43a047; --ring3: #ffd54f;
+  --glow: rgba(255, 213, 79, 0.7); --glow2: rgba(255, 248, 208, 0.5);
+  --s1: #fff8d0; --s2: #ffe589; --s3: #ffd54f; --s-deep: #8a6a00;
+  --s-border: #ffffff; --s-text: #8a6a00; --s-text-shadow: #ffea9c; --s-shadow: #8a6a00;
+  --item-glow: #fff8d0; --item-glow2: rgba(67, 160, 71, 0.9);
+  --act: #43a047; --act2: #ffd54f; --act-glow: rgba(67, 160, 71, 0.75);
+  --item-anim: pineappleHop 1.2s ease-in-out infinite;
+}
+body[data-theme="pineapple"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 9% 15% at 36% 0%, #43a047 98%, transparent), radial-gradient(ellipse 9% 18% at 50% 0%, #2e7d32 98%, transparent), radial-gradient(ellipse 9% 15% at 64% 0%, #43a047 98%, transparent), repeating-linear-gradient(45deg, rgba(138,106,0,0.25) 0 2px, transparent 2px 14px), repeating-linear-gradient(-45deg, rgba(138,106,0,0.25) 0 2px, transparent 2px 14px), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffeb99 0%, #ffd54f 55%, #f9b400 100%);
+}
+@keyframes pineappleHop {
+  0%, 100% { transform: translateY(0) rotate(-10deg); transform-origin: 50% 100%; }
+  25% { transform: translateY(-14px) rotate(0); transform-origin: 50% 100%; }
+  50% { transform: translateY(0) rotate(10deg); transform-origin: 50% 100%; }
+  75% { transform: translateY(-10px) rotate(0); transform-origin: 50% 100%; }
+}
+
+/* ---------- 🧀 CHEESE ---------- */
+body[data-theme="cheese"] {
+  --bg: #fff9e0;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(255, 193, 7, 0.15) 4px, transparent 5px),
+            radial-gradient(circle at 45px 45px, rgba(255, 143, 0, 0.18) 3px, transparent 4px);
+  --bg-size: 60px 60px;
+  --hb: #ffc107;   --hb-d: #8a5a00;
+  --ring1: #fff3c4; --ring2: #ff8f00; --ring3: #ffc107;
+  --glow: rgba(255, 193, 7, 0.7); --glow2: rgba(255, 243, 196, 0.5);
+  --s1: #fff3c4; --s2: #ffd85c; --s3: #ffc107; --s-deep: #8a5a00;
+  --s-border: #ffffff; --s-text: #8a5a00; --s-text-shadow: #ffdf78; --s-shadow: #8a5a00;
+  --item-glow: #fff3c4; --item-glow2: rgba(255, 143, 0, 0.9);
+  --act: #ff8f00; --act2: #ffc107; --act-glow: rgba(255, 143, 0, 0.75);
+  --item-anim: cheeseWiggle 0.9s ease-in-out infinite;
+}
+body[data-theme="cheese"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 22% 30%, rgba(190,120,0,0.5) 0 9%, transparent 10%), radial-gradient(circle at 72% 22%, rgba(190,120,0,0.5) 0 7%, transparent 8%), radial-gradient(circle at 80% 68%, rgba(190,120,0,0.5) 0 10%, transparent 11%), radial-gradient(circle at 30% 80%, rgba(190,120,0,0.5) 0 6%, transparent 7%), radial-gradient(circle at 54% 54%, rgba(190,120,0,0.45) 0 5%, transparent 6%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffe57a 0%, #ffc107 55%, #f29900 100%);
+}
+@keyframes cheeseWiggle {
+  0%, 100% { transform: skewX(0) scale(1); }
+  25% { transform: skewX(12deg) scale(1.08, 0.94); }
+  50% { transform: skewX(0) scale(0.94, 1.1) translateY(-6px); }
+  75% { transform: skewX(-12deg) scale(1.08, 0.94); }
+}
+
+/* the score item does its own dance in every new theme */
+body[data-theme="taco"] .team-score .bag,
+body[data-theme="sushi"] .team-score .bag,
+body[data-theme="ramen"] .team-score .bag,
+body[data-theme="apple"] .team-score .bag,
+body[data-theme="avocado"] .team-score .bag,
+body[data-theme="corn"] .team-score .bag,
+body[data-theme="grapes"] .team-score .bag,
+body[data-theme="orange"] .team-score .bag,
+body[data-theme="cherry"] .team-score .bag,
+body[data-theme="popcorn"] .team-score .bag,
+body[data-theme="pancakes"] .team-score .bag,
+body[data-theme="chocolate"] .team-score .bag,
+body[data-theme="croissant"] .team-score .bag,
+body[data-theme="pineapple"] .team-score .bag,
+body[data-theme="cheese"] .team-score .bag { animation: var(--item-anim); }

@@ -213,6 +213,654 @@ const themes = {
     done: ["#ffadd2", "#ffcf99", "#fff07a", "#b8f2a0", "#9fe0ff", "#e0b3ff", "#ff9e9e", "#ffd6a5"]
   }
 };
+// =====================================================
+// 🎨 15 MORE THEMES
+// =====================================================
+// =====================================================
+// 🎨 15 EVEN MORE THEMES
+// =====================================================
+// =====================================================
+// 🎨 15 FOOD THEMES
+// =====================================================
+Object.assign(themes, {
+  taco: {
+    cheers: ["Yum!", "Taco time!", "Spicy!", "TACO TUESDAY!"],
+    title: "🌮 Taco Blends",
+    item: "🌮",
+    one: "taco",
+    many: "tacos",
+    trophy: "🌶️",
+    burst: ["🌮", "🌶️", "🥑"],
+    sparkle: ["🌶️", "✨", "🌮"],
+    glit: ["✨", "🌶️", "✨", "🥑", "✨", "🌮"],
+    superFx: ["🌮", "🌶️", "🥑", "🍅", "🧀", "🎉", "✨"],
+    confetti: ["🌮", "🌶️", "🥑", "🍅", "🧀", "✨"],
+    done: ["#fcdb9f", "#c0d79a", "#face83", "#9dca83", "#dfe7dd", "#ffded5", "#e8f6cd", "#fff0b1"]
+  },
+  sushi: {
+    cheers: ["Yum!", "Sushi time!", "Fresh!", "SUSHI PARTY!"],
+    title: "🍣 Sushi Blends",
+    item: "🍣",
+    one: "sushi",
+    many: "sushi",
+    trophy: "🍱",
+    burst: ["🍣", "🍙", "🐟"],
+    sparkle: ["🍙", "✨", "🍣"],
+    glit: ["✨", "🍙", "✨", "🍣", "✨", "🐟"],
+    superFx: ["🍣", "🍱", "🍙", "🐟", "🥢", "🎉", "✨"],
+    confetti: ["🍣", "🍱", "🍙", "🐟", "🥢", "✨"],
+    done: ["#ffdacc", "#b3b1ae", "#ffc5b0", "#888a8a", "#dfecf6", "#ffe3eb", "#e8fae3", "#fff4c7"]
+  },
+  ramen: {
+    cheers: ["Slurp!", "Noodle time!", "Yummy!", "RAMEN RUSH!"],
+    title: "🍜 Noodle Blends",
+    item: "🍜",
+    one: "bowl",
+    many: "bowls",
+    trophy: "🥢",
+    burst: ["🍜", "🥢", "🍥"],
+    sparkle: ["🍥", "✨", "🍜"],
+    glit: ["✨", "🍥", "✨", "🍜", "✨", "🥢"],
+    superFx: ["🍜", "🥢", "🍥", "🥚", "🔥", "🎉", "✨"],
+    confetti: ["🍜", "🥢", "🍥", "🥚", "🌶️", "✨"],
+    done: ["#ffe4b8", "#f6b2a2", "#ffd89c", "#f18d80", "#dfeaec", "#ffe2e2", "#e8f9da", "#fff3be"]
+  },
+  apple: {
+    cheers: ["Crunch!", "Apple-solutely!", "Fresh!", "APPLE-SOME!"],
+    title: "🍎 Apple Blends",
+    item: "🍎",
+    one: "apple",
+    many: "apples",
+    trophy: "🍏",
+    burst: ["🍎", "🍏", "🍃"],
+    sparkle: ["🍃", "✨", "🍎"],
+    glit: ["✨", "🍃", "✨", "🍎", "✨", "🍏"],
+    superFx: ["🍎", "🍏", "🍃", "🌳", "🍐", "🎉", "✨"],
+    confetti: ["🍎", "🍏", "🍃", "🌳", "🍐", "✨"],
+    done: ["#f8b6b5", "#d1d0a9", "#f39593", "#b7c789", "#dfe0ee", "#ffd8e4", "#e8f0dc", "#ffeac0"]
+  },
+  avocado: {
+    cheers: ["Guac on!", "Smooth!", "Avo-cado it!", "AVO-AWESOME!"],
+    title: "🥑 Avocado Blends",
+    item: "🥑",
+    one: "avocado",
+    many: "avocados",
+    trophy: "🥗",
+    burst: ["🥑", "🍃", "💚"],
+    sparkle: ["🍃", "✨", "🥑"],
+    glit: ["✨", "🍃", "✨", "🥑", "✨", "💚"],
+    superFx: ["🥑", "🥗", "🍃", "🌿", "💚", "🎉", "✨"],
+    confetti: ["🥑", "🥗", "🍃", "🌿", "💚", "✨"],
+    done: ["#cce4ac", "#c7c5aa", "#b6d790", "#b5aa94", "#d1ebe5", "#f2e2dc", "#dcfad4", "#f2f4b8"]
+  },
+  corn: {
+    cheers: ["Pop!", "Corn-tastic!", "Golden!", "CORN CRAZE!"],
+    title: "🌽 Corn Blends",
+    item: "🌽",
+    one: "corn",
+    many: "corn",
+    trophy: "🍿",
+    burst: ["🌽", "🍿", "🌾"],
+    sparkle: ["🌾", "✨", "🌽"],
+    glit: ["✨", "🌾", "✨", "🌽", "✨", "🍿"],
+    superFx: ["🌽", "🍿", "🌾", "🚜", "☀️", "🎉", "✨"],
+    confetti: ["🌽", "🍿", "🌾", "🚜", "☀️", "✨"],
+    done: ["#fef1a0", "#d1e096", "#feea84", "#b7d27c", "#dfeedf", "#ffe5d6", "#e8fcce", "#fff6b2"]
+  },
+  grapes: {
+    cheers: ["Grape job!", "Juicy!", "Purple power!", "GRAPE WIN!"],
+    title: "🍇 Grape Blends",
+    item: "🍇",
+    one: "bunch",
+    many: "bunches",
+    trophy: "🍇",
+    burst: ["🍇", "🍃", "💜"],
+    sparkle: ["💜", "✨", "🍇"],
+    glit: ["✨", "💜", "✨", "🍇", "✨", "🍃"],
+    superFx: ["🍇", "💜", "🍃", "🌿", "🍬", "🎉", "✨"],
+    confetti: ["🍇", "💜", "🍃", "🌿", "🍬", "✨"],
+    done: ["#dab2e4", "#c9d1b8", "#c68cd4", "#b2c893", "#d8e1fb", "#f9d9f0", "#e2f0e8", "#f9eacc"]
+  },
+  orange: {
+    cheers: ["Squeeze!", "Juicy!", "Orange you great!", "ORANGE CRUSH!"],
+    title: "🍊 Orange Blends",
+    item: "🍊",
+    one: "orange",
+    many: "oranges",
+    trophy: "🧃",
+    burst: ["🍊", "🍋", "💦"],
+    sparkle: ["💦", "✨", "🍊"],
+    glit: ["✨", "💦", "✨", "🍊", "✨", "🍋"],
+    superFx: ["🍊", "🍋", "🧃", "💦", "🍃", "🎉", "✨"],
+    confetti: ["🍊", "🍋", "🧃", "💦", "🍃", "✨"],
+    done: ["#fed493", "#d1d896", "#fdc16c", "#b7cd7c", "#dfe7df", "#ffded6", "#e8f6ce", "#fff0b2"]
+  },
+  cherry: {
+    cheers: ["Cherry on top!", "Sweet!", "Cherry good!", "CHERRY BOMB!"],
+    title: "🍒 Cherry Blends",
+    item: "🍒",
+    one: "cherry",
+    many: "cherries",
+    trophy: "🍰",
+    burst: ["🍒", "💖", "🍃"],
+    sparkle: ["💖", "✨", "🍒"],
+    glit: ["✨", "💖", "✨", "🍒", "✨", "🍃"],
+    superFx: ["🍒", "🍰", "💖", "🍃", "🧁", "🎉", "✨"],
+    confetti: ["🍒", "🍰", "💖", "🍃", "🧁", "✨"],
+    done: ["#f5afc9", "#d1d0b0", "#ed87ad", "#b7c78e", "#dfe0f5", "#ffd8ea", "#e8f0e2", "#ffeac6"]
+  },
+  popcorn: {
+    cheers: ["Pop pop!", "Popcorn time!", "Movie night!", "POPCORN PARTY!"],
+    title: "🍿 Popcorn Blends",
+    item: "🍿",
+    one: "bucket",
+    many: "buckets",
+    trophy: "🎬",
+    burst: ["🍿", "🎬", "⭐"],
+    sparkle: ["⭐", "✨", "🍿"],
+    glit: ["✨", "🍿", "✨", "🎬", "✨", "⭐"],
+    superFx: ["🍿", "🎬", "🎞️", "⭐", "🎟️", "🎉", "✨"],
+    confetti: ["🍿", "🎬", "🎞️", "⭐", "🎟️", "✨"],
+    done: ["#fbd0c8", "#ffedb8", "#f8afa8", "#ffe697", "#dfeef7", "#ffe6ec", "#e8fce4", "#fff6c8"]
+  },
+  pancakes: {
+    cheers: ["Flip flip!", "Yummy!", "Syrup time!", "PANCAKE PARTY!"],
+    title: "🥞 Pancake Blends",
+    item: "🥞",
+    one: "stack",
+    many: "stacks",
+    trophy: "🍯",
+    burst: ["🥞", "🍯", "🍓"],
+    sparkle: ["🍯", "✨", "🥞"],
+    glit: ["✨", "🍯", "✨", "🥞", "✨", "🍓"],
+    superFx: ["🥞", "🍯", "🍓", "🍌", "🥛", "🎉", "✨"],
+    confetti: ["🥞", "🍯", "🍓", "🍌", "🥛", "✨"],
+    done: ["#f5dfc0", "#fee09f", "#edd0aa", "#fdd67c", "#dfe9ec", "#ffe1e2", "#e8f8da", "#fff2be"]
+  },
+  chocolate: {
+    cheers: ["Yum!", "Choco-licious!", "Sweet!", "CHOCOLATE CRAZE!"],
+    title: "🍫 Chocolate Blends",
+    item: "🍫",
+    one: "bar",
+    many: "bars",
+    trophy: "🍫",
+    burst: ["🍫", "🍬", "✨"],
+    sparkle: ["🍬", "✨", "🍫"],
+    glit: ["✨", "🍬", "✨", "🍫", "✨", "🍭"],
+    superFx: ["🍫", "🍬", "🍭", "🍩", "🧁", "🎉", "✨"],
+    confetti: ["🍫", "🍬", "🍭", "🍩", "🧁", "✨"],
+    done: ["#d6c5be", "#f5da9d", "#c3aea6", "#f8d579", "#d6e1ec", "#f7dae2", "#e0f0da", "#f7eabe"]
+  },
+  croissant: {
+    cheers: ["Bonjour!", "Magnifique!", "Flaky!", "OUI OUI!"],
+    title: "🥐 Croissant Blends",
+    item: "🥐",
+    one: "croissant",
+    many: "croissants",
+    trophy: "🥖",
+    burst: ["🥐", "🥖", "☕"],
+    sparkle: ["☕", "✨", "🥐"],
+    glit: ["✨", "☕", "✨", "🥐", "✨", "🥖"],
+    superFx: ["🥐", "🥖", "☕", "🧀", "🗼", "🎉", "✨"],
+    confetti: ["🥐", "🥖", "☕", "🧀", "🗼", "✨"],
+    done: ["#f7dcb3", "#d7c2ac", "#f1cc99", "#c0a896", "#dfe9e7", "#ffe0de", "#e8f8d6", "#fff2ba"]
+  },
+  pineapple: {
+    cheers: ["Aloha!", "Tropical!", "Sweet!", "PINEAPPLE PARTY!"],
+    title: "🍍 Pineapple Blends",
+    item: "🍍",
+    one: "pineapple",
+    many: "pineapples",
+    trophy: "🌴",
+    burst: ["🍍", "🌴", "☀️"],
+    sparkle: ["☀️", "✨", "🍍"],
+    glit: ["✨", "☀️", "✨", "🍍", "✨", "🌴"],
+    superFx: ["🍍", "🌴", "☀️", "🥥", "🌺", "🎉", "✨"],
+    confetti: ["🍍", "🌴", "☀️", "🥥", "🌺", "✨"],
+    done: ["#ffefb0", "#bdd9a0", "#ffe896", "#98c885", "#dfede5", "#ffe4dc", "#e8fcd4", "#fff6b8"]
+  },
+  cheese: {
+    cheers: ["Cheese!", "Say cheese!", "Gouda job!", "CHEESY WIN!"],
+    title: "🧀 Cheese Blends",
+    item: "🧀",
+    one: "wedge",
+    many: "wedges",
+    trophy: "🐭",
+    burst: ["🧀", "🐭", "✨"],
+    sparkle: ["🐭", "✨", "🧀"],
+    glit: ["✨", "🐭", "✨", "🧀", "✨", "🐭"],
+    superFx: ["🧀", "🐭", "🍕", "🥪", "⭐", "🎉", "✨"],
+    confetti: ["🧀", "🐭", "🍕", "🥪", "⭐", "✨"],
+    done: ["#ffe695", "#ffd07f", "#ffdc6f", "#ffbc58", "#dfeadf", "#ffe2d6", "#e8f9ce", "#fff3b2"]
+  }
+});
+
+Object.assign(themes, {
+  panda: {
+    cheers: ["Yum bamboo!", "Panda-monium!", "So fluffy!", "PANDA PARTY!"],
+    title: "🐼 Panda Blends",
+    item: "🐼",
+    one: "panda",
+    many: "pandas",
+    trophy: "🎋",
+    burst: ["🐼", "🎋", "💚"],
+    sparkle: ["🎋", "✨", "🐼"],
+    glit: ["✨", "🎋", "✨", "🐼", "✨", "🍃"],
+    superFx: ["🐼", "🎋", "🍃", "🌿", "💚", "🎉", "✨"],
+    confetti: ["🐼", "🎋", "🍃", "🌿", "💚", "✨"],
+    done: ["#d8f0d0", "#e6e6e6", "#ffe8f0", "#d0f0e8", "#f0f0d0", "#e0e8f0", "#ffe0d0", "#d8e8ff"]
+  },
+  frog: {
+    cheers: ["Ribbit!", "Hop hop!", "Splash!", "FROGGY FUN!"],
+    title: "🐸 Frog Blends",
+    item: "🐸",
+    one: "frog",
+    many: "frogs",
+    trophy: "🍀",
+    burst: ["🐸", "💦", "🍀"],
+    sparkle: ["💦", "✨", "🍀"],
+    glit: ["✨", "💦", "✨", "🍀", "✨", "🐸"],
+    superFx: ["🐸", "🍀", "💦", "🌿", "🦋", "🎉", "✨"],
+    confetti: ["🐸", "🍀", "💦", "🌿", "🦋", "✨"],
+    done: ["#c8f0b0", "#e0f5a0", "#b8f0d0", "#fff0a0", "#d0f5c0", "#a8e8c0", "#ffe8a0", "#c0f0e0"]
+  },
+  lion: {
+    cheers: ["Roar!", "Mighty roar!", "King of the jungle!", "LION POWER!"],
+    title: "🦁 Lion Blends",
+    item: "🦁",
+    one: "lion",
+    many: "lions",
+    trophy: "👑",
+    burst: ["🦁", "👑", "⭐"],
+    sparkle: ["⭐", "✨", "👑"],
+    glit: ["✨", "👑", "✨", "⭐", "✨", "🦁"],
+    superFx: ["🦁", "👑", "🌴", "⭐", "🔥", "🎉", "✨"],
+    confetti: ["🦁", "👑", "⭐", "🌴", "🔥", "✨"],
+    done: ["#ffe0a0", "#ffd0a0", "#fff0b0", "#ffc8a0", "#f0e0a0", "#ffd8b0", "#f5e8b0", "#ffe8c0"]
+  },
+  penguin: {
+    cheers: ["Waddle waddle!", "Slide!", "Brrr-illiant!", "PENGUIN PARTY!"],
+    title: "🐧 Penguin Blends",
+    item: "🐧",
+    one: "penguin",
+    many: "penguins",
+    trophy: "🧊",
+    burst: ["🐧", "❄️", "🧊"],
+    sparkle: ["❄️", "✨", "🧊"],
+    glit: ["✨", "❄️", "✨", "🧊", "✨", "🐧"],
+    superFx: ["🐧", "❄️", "🧊", "🐟", "⛄", "🎉", "✨"],
+    confetti: ["🐧", "❄️", "🧊", "🐟", "⛄", "✨"],
+    done: ["#d4efff", "#c8e8ff", "#e0f0ff", "#ffe0c8", "#d0f0f5", "#e8e0ff", "#d8f5ff", "#fff0d0"]
+  },
+  octopus: {
+    cheers: ["Wiggle wiggle!", "Eight arms!", "Splash!", "OCTO-AWESOME!"],
+    title: "🐙 Octopus Blends",
+    item: "🐙",
+    one: "octopus",
+    many: "octopuses",
+    trophy: "🌊",
+    burst: ["🐙", "💦", "🌊"],
+    sparkle: ["💦", "✨", "🌊"],
+    glit: ["✨", "💦", "✨", "🌊", "✨", "🐙"],
+    superFx: ["🐙", "🦑", "🌊", "💦", "🐚", "🎉", "✨"],
+    confetti: ["🐙", "🦑", "🌊", "💦", "🐚", "✨"],
+    done: ["#e8c8f5", "#ffc8e0", "#c8e0ff", "#d8f0e8", "#f5d0f0", "#d0c8ff", "#ffe0f0", "#c8f0f5"]
+  },
+  bunny: {
+    cheers: ["Hop hop!", "Bunny hop!", "So fluffy!", "HOPPY DAY!"],
+    title: "🐰 Bunny Blends",
+    item: "🐰",
+    one: "bunny",
+    many: "bunnies",
+    trophy: "🥕",
+    burst: ["🐰", "🥕", "🌸"],
+    sparkle: ["🌸", "✨", "🥕"],
+    glit: ["✨", "🥕", "✨", "🌸", "✨", "🐰"],
+    superFx: ["🐰", "🥕", "🌸", "🌷", "🐇", "🎉", "✨"],
+    confetti: ["🐰", "🥕", "🌸", "🌷", "🐇", "✨"],
+    done: ["#ffd8e8", "#e8f5d0", "#d8e8ff", "#fff0c8", "#f0d8ff", "#d0f5e0", "#ffe0d0", "#fff8d0"]
+  },
+  donut: {
+    cheers: ["Yum!", "Sweet!", "Sprinkle time!", "DONUT STOP!"],
+    title: "🍩 Donut Blends",
+    item: "🍩",
+    one: "donut",
+    many: "donuts",
+    trophy: "🍩",
+    burst: ["🍩", "🍬", "✨"],
+    sparkle: ["🍬", "✨", "🍩"],
+    glit: ["✨", "🍬", "✨", "🍩", "✨", "🍭"],
+    superFx: ["🍩", "🍬", "🍭", "🧁", "🍫", "🎉", "✨"],
+    confetti: ["🍩", "🍬", "🍭", "🧁", "🍫", "✨"],
+    done: ["#ffc8dc", "#ffe0a8", "#d8f0ff", "#e8d0ff", "#d0f5d8", "#fff0b8", "#ffd0c8", "#c8f0f5"]
+  },
+  cupcake: {
+    cheers: ["Sweet!", "Frosting!", "Yummy!", "CUPCAKE PARTY!"],
+    title: "🧁 Cupcake Blends",
+    item: "🧁",
+    one: "cupcake",
+    many: "cupcakes",
+    trophy: "🎂",
+    burst: ["🧁", "🍒", "✨"],
+    sparkle: ["🍒", "✨", "🧁"],
+    glit: ["✨", "🍒", "✨", "🧁", "✨", "🎂"],
+    superFx: ["🧁", "🎂", "🍒", "🍰", "🎉", "🎈", "✨"],
+    confetti: ["🧁", "🎂", "🍒", "🍰", "🎈", "✨"],
+    done: ["#c8f0f5", "#ffd8e0", "#fff0b8", "#e0d0ff", "#d0f5d8", "#ffe0c8", "#c8e8ff", "#f5d0f0"]
+  },
+  watermelon: {
+    cheers: ["Juicy!", "Splash!", "Melon-tastic!", "WATERMELON WOW!"],
+    title: "🍉 Watermelon Blends",
+    item: "🍉",
+    one: "slice",
+    many: "slices",
+    trophy: "🍉",
+    burst: ["🍉", "💦", "🍃"],
+    sparkle: ["💦", "✨", "🍃"],
+    glit: ["✨", "💦", "✨", "🍉", "✨", "🍃"],
+    superFx: ["🍉", "🍓", "💦", "🍃", "🍹", "🎉", "✨"],
+    confetti: ["🍉", "🍓", "💦", "🍃", "🍹", "✨"],
+    done: ["#ffc8c8", "#d0f5c0", "#ffd8d8", "#e0f5c8", "#ffe0e0", "#c8f0d0", "#ffd0d8", "#e8f5c0"]
+  },
+  candy: {
+    cheers: ["Sweet!", "Lick lick!", "Candy time!", "SUGAR RUSH!"],
+    title: "🍭 Candy Blends",
+    item: "🍭",
+    one: "lollipop",
+    many: "lollipops",
+    trophy: "🍬",
+    burst: ["🍭", "🍬", "✨"],
+    sparkle: ["🍬", "✨", "🍭"],
+    glit: ["✨", "🍬", "✨", "🍭", "✨", "🍬"],
+    superFx: ["🍭", "🍬", "🍫", "🧁", "🍩", "🎉", "✨"],
+    confetti: ["🍭", "🍬", "🍫", "🧁", "🍩", "✨"],
+    done: ["#ffc8b8", "#ffe0b0", "#fff0c0", "#ffd8c8", "#ffe8d0", "#ffd0b0", "#fff0d8", "#ffc0c0"]
+  },
+  basketball: {
+    cheers: ["Swish!", "Bounce bounce!", "Slam dunk!", "BUCKETS!"],
+    title: "🏀 Basketball Blends",
+    item: "🏀",
+    one: "ball",
+    many: "balls",
+    trophy: "🏆",
+    burst: ["🏀", "⭐", "📣"],
+    sparkle: ["⭐", "✨", "🏀"],
+    glit: ["✨", "🏀", "✨", "⭐", "✨", "📣"],
+    superFx: ["🏀", "🏆", "⭐", "📣", "🔥", "🎉", "✨"],
+    confetti: ["🏀", "🏆", "⭐", "📣", "🔥", "✨"],
+    done: ["#ffd8a0", "#ffe0b0", "#ffc8a0", "#fff0c0", "#ffd0a8", "#f5e0b8", "#ffe8c8", "#ffc890"]
+  },
+  racecar: {
+    cheers: ["Vroom!", "Beep beep!", "Zoom zoom!", "CHAMPION RACER!"],
+    title: "🚗 Race Car Blends",
+    item: "🚗",
+    one: "car",
+    many: "cars",
+    trophy: "🏁",
+    burst: ["🚗", "🏁", "💨"],
+    sparkle: ["🏁", "✨", "💨"],
+    glit: ["✨", "🏁", "✨", "💨", "✨", "🚗"],
+    superFx: ["🚗", "🏁", "🏆", "💨", "🔥", "🎉", "✨"],
+    confetti: ["🚗", "🏁", "🏆", "💨", "🔥", "✨"],
+    done: ["#ffc8c8", "#ffe0a0", "#d0e0ff", "#d8f0c8", "#fff0b0", "#ffd0b0", "#e0e0e0", "#c8e8ff"]
+  },
+  sunflower: {
+    cheers: ["Bloom!", "Sunny day!", "So bright!", "SUNSHINE!"],
+    title: "🌻 Sunflower Blends",
+    item: "🌻",
+    one: "sunflower",
+    many: "sunflowers",
+    trophy: "☀️",
+    burst: ["🌻", "☀️", "🌼"],
+    sparkle: ["☀️", "✨", "🌼"],
+    glit: ["✨", "☀️", "✨", "🌼", "✨", "🌻"],
+    superFx: ["🌻", "☀️", "🌼", "🐝", "🌷", "🎉", "✨"],
+    confetti: ["🌻", "☀️", "🌼", "🐝", "🌷", "✨"],
+    done: ["#fff0a0", "#ffe080", "#d8f0b0", "#ffd890", "#fff8b8", "#f0e8a0", "#ffe8a8", "#e8f0b0"]
+  },
+  crown: {
+    cheers: ["Royal!", "Fit for a king!", "Long live the queen!", "ROYAL WIN!"],
+    title: "👑 Crown Blends",
+    item: "👑",
+    one: "crown",
+    many: "crowns",
+    trophy: "🏰",
+    burst: ["👑", "💎", "✨"],
+    sparkle: ["💎", "✨", "👑"],
+    glit: ["✨", "💎", "✨", "👑", "✨", "💎"],
+    superFx: ["👑", "💎", "🏰", "⭐", "🎊", "🎉", "✨"],
+    confetti: ["👑", "💎", "🏰", "⭐", "🎊", "✨"],
+    done: ["#e0d0ff", "#ffe8a0", "#d0d8ff", "#ffd0e8", "#f0e0ff", "#fff0b8", "#d8e0ff", "#e8d8ff"]
+  },
+  guitar: {
+    cheers: ["Rock on!", "Shred!", "Encore!", "ROCK STAR!"],
+    title: "🎸 Rock Star Blends",
+    item: "🎸",
+    one: "guitar",
+    many: "guitars",
+    trophy: "🎤",
+    burst: ["🎸", "🎵", "⭐"],
+    sparkle: ["🎵", "✨", "⭐"],
+    glit: ["✨", "🎵", "✨", "🎸", "✨", "🎶"],
+    superFx: ["🎸", "🎤", "🎵", "🎶", "🔥", "🎉", "✨"],
+    confetti: ["🎸", "🎤", "🎵", "🎶", "⭐", "✨"],
+    done: ["#e0e0e0", "#ffc8d8", "#d8c8ff", "#c8f0ff", "#fff0a8", "#ffd0b8", "#d0f5c8", "#ffc8f0"]
+  }
+});
+
+Object.assign(themes, {
+  rocket: {
+    cheers: ["Blast off!", "Zoom zoom!", "To the moon!", "ROCKET LAUNCH!"],
+    title: "🚀 Rocket Blends",
+    item: "🚀",
+    one: "rocket",
+    many: "rockets",
+    trophy: "🪐",
+    burst: ["🚀", "⭐", "🌙"],
+    sparkle: ["⭐", "✨", "🌙"],
+    glit: ["✨", "⭐", "🌙", "✨", "🪐", "⭐"],
+    superFx: ["🚀", "🌙", "🪐", "⭐", "☄️", "🛸", "✨"],
+    confetti: ["🚀", "⭐", "🌙", "🪐", "☄️", "✨"],
+    done: ["#b3c0ff", "#d0b3ff", "#ffe08a", "#9fe8ff", "#ffb3d9", "#b5f5c8", "#ffc999", "#c9d1ff"]
+  },
+  unicorn: {
+    cheers: ["Magical!", "Sparkle sparkle!", "Gallop gallop!", "MAGIC UNICORN!"],
+    title: "🦄 Unicorn Blends",
+    item: "🦄",
+    one: "unicorn",
+    many: "unicorns",
+    trophy: "👑",
+    burst: ["🦄", "🌈", "✨"],
+    sparkle: ["✨", "💖", "🌈"],
+    glit: ["✨", "💖", "✨", "🌈", "✨", "🦄"],
+    superFx: ["🦄", "🌈", "💖", "✨", "☁️", "🪄", "🎉"],
+    confetti: ["🦄", "🌈", "💖", "✨", "🪄", "☁️"],
+    done: ["#ffc2e6", "#d9c2ff", "#bfe9ff", "#c9ffd9", "#fff1b8", "#ffd1c2", "#e8c2ff", "#b8f1ff"]
+  },
+  puppy: {
+    cheers: ["Woof!", "Woof woof!", "Who's a good dog?", "BEST IN SHOW!"],
+    title: "🐶 Puppy Blends",
+    item: "🐶",
+    one: "puppy",
+    many: "puppies",
+    trophy: "🦴",
+    burst: ["🐶", "🦴", "🐾"],
+    sparkle: ["🐾", "✨", "🦴"],
+    glit: ["✨", "🐾", "✨", "🦴", "✨", "🐾"],
+    superFx: ["🐶", "🦴", "🐾", "🐕", "🎾", "🎉", "✨"],
+    confetti: ["🐶", "🦴", "🐾", "🎾", "🐕", "✨"],
+    done: ["#ffd9b3", "#ffe9a8", "#c8f0c0", "#bfe3ff", "#ffc9c9", "#e6d1ff", "#ffdfa0", "#d4f1e0"]
+  },
+  kitty: {
+    cheers: ["Meow!", "Purr-fect!", "Meow meow!", "PURR-FECT PAWS!"],
+    title: "🐱 Kitty Blends",
+    item: "🐱",
+    one: "kitty",
+    many: "kitties",
+    trophy: "😻",
+    burst: ["🐱", "🐾", "💖"],
+    sparkle: ["🐾", "✨", "💖"],
+    glit: ["✨", "🐾", "✨", "🐟", "✨", "🐾"],
+    superFx: ["🐱", "😻", "🐾", "🐟", "🧶", "🎉", "✨"],
+    confetti: ["🐱", "🐾", "🐟", "🧶", "😻", "✨"],
+    done: ["#d9e0f0", "#ffd1e0", "#fff0b3", "#cfeee0", "#e4d4ff", "#ffe0c7", "#c7e6ff", "#f5d0f0"]
+  },
+  dino: {
+    cheers: ["Roar!", "Stomp stomp!", "Rawr rawr!", "DINO-MIGHTY!"],
+    title: "🦖 Dino Blends",
+    item: "🦖",
+    one: "dino",
+    many: "dinos",
+    trophy: "🦕",
+    burst: ["🦖", "🦴", "🌋"],
+    sparkle: ["🌿", "✨", "🦴"],
+    glit: ["✨", "🌿", "✨", "🦴", "✨", "🥚"],
+    superFx: ["🦖", "🦕", "🌋", "🥚", "🦴", "🌴", "🎉"],
+    confetti: ["🦖", "🦕", "🥚", "🌴", "🌋", "🦴"],
+    done: ["#c8f0b0", "#ffe9a0", "#b8e8d0", "#ffd0a0", "#d4f5a8", "#a8e0c8", "#fff0b0", "#c0e8ff"]
+  },
+  fish: {
+    cheers: ["Splash!", "Glub glub!", "Swim swim!", "BIG FISH!"],
+    title: "🐠 Fish Blends",
+    item: "🐠",
+    one: "fish",
+    many: "fish",
+    trophy: "🐳",
+    burst: ["🐠", "💧", "🌊"],
+    sparkle: ["💧", "✨", "🌊"],
+    glit: ["✨", "💧", "✨", "🐟", "✨", "💧"],
+    superFx: ["🐠", "🐳", "🐙", "💧", "🌊", "🦀", "🎉"],
+    confetti: ["🐠", "🐟", "💧", "🌊", "🐙", "🦀"],
+    done: ["#bfe9ff", "#b8f0e0", "#d0e0ff", "#ffd8c0", "#c8f0ff", "#e0d0ff", "#fff0b8", "#b0f0f0"]
+  },
+  pizza: {
+    cheers: ["Yum!", "Extra cheesy!", "Mamma mia!", "PIZZA PARTY!"],
+    title: "🍕 Pizza Blends",
+    item: "🍕",
+    one: "slice",
+    many: "slices",
+    trophy: "🍕",
+    burst: ["🍕", "🧀", "🍅"],
+    sparkle: ["🧀", "✨", "🍅"],
+    glit: ["✨", "🧀", "✨", "🍅", "✨", "🍄"],
+    superFx: ["🍕", "🧀", "🍅", "🍄", "🌶️", "🎉", "✨"],
+    confetti: ["🍕", "🧀", "🍅", "🍄", "🌶️", "🎉"],
+    done: ["#ffd9a0", "#ffb8a0", "#fff0a0", "#c8f0b0", "#ffc8c8", "#ffe0b0", "#f0d0a0", "#ffd0d0"]
+  },
+  icecream: {
+    cheers: ["Yum yum!", "Lick lick!", "So cool!", "SUNDAE FUNDAY!"],
+    title: "🍦 Ice Cream Blends",
+    item: "🍦",
+    one: "scoop",
+    many: "scoops",
+    trophy: "🍨",
+    burst: ["🍦", "🍓", "🍒"],
+    sparkle: ["🍒", "✨", "🍓"],
+    glit: ["✨", "🍒", "✨", "🍓", "✨", "🍦"],
+    superFx: ["🍦", "🍨", "🍧", "🍒", "🍓", "🎉", "✨"],
+    confetti: ["🍦", "🍨", "🍧", "🍒", "🍓", "🎉"],
+    done: ["#ffd1e8", "#d1f0ff", "#fff3b8", "#d9ffd1", "#e8d1ff", "#ffe0d1", "#d1fff0", "#ffd1d1"]
+  },
+  strawberry: {
+    cheers: ["Berry nice!", "Juicy!", "Berry good!", "BERRY BLAST!"],
+    title: "🍓 Strawberry Blends",
+    item: "🍓",
+    one: "strawberry",
+    many: "strawberries",
+    trophy: "🍰",
+    burst: ["🍓", "🍒", "💖"],
+    sparkle: ["💖", "✨", "🍓"],
+    glit: ["✨", "🍓", "✨", "💖", "✨", "🍃"],
+    superFx: ["🍓", "🍰", "🍒", "🍃", "💖", "🎉", "✨"],
+    confetti: ["🍓", "🍰", "🍒", "🍃", "💖", "✨"],
+    done: ["#ffc2cc", "#ffd9e0", "#d4f5c8", "#ffe0a8", "#ffb8c8", "#e8f5c0", "#ffd0d8", "#f5c8e8"]
+  },
+  soccer: {
+    cheers: ["Kick!", "Goal!", "Great shot!", "GOOOAL!!"],
+    title: "⚽ Soccer Blends",
+    item: "⚽",
+    one: "ball",
+    many: "balls",
+    trophy: "🏆",
+    burst: ["⚽", "🥅", "⭐"],
+    sparkle: ["⭐", "✨", "⚽"],
+    glit: ["✨", "⚽", "✨", "⭐", "✨", "🥅"],
+    superFx: ["⚽", "🥅", "🏆", "⭐", "📣", "🎉", "✨"],
+    confetti: ["⚽", "🥅", "🏆", "⭐", "📣", "🎉"],
+    done: ["#c8f0c0", "#fff0a8", "#b8e8ff", "#ffd0b0", "#e0f0b0", "#d0f5e0", "#ffe0a0", "#c8e0ff"]
+  },
+  balloon: {
+    cheers: ["Pop pop!", "Up we go!", "Float float!", "BALLOON PARTY!"],
+    title: "🎈 Balloon Blends",
+    item: "🎈",
+    one: "balloon",
+    many: "balloons",
+    trophy: "🎪",
+    burst: ["🎈", "🎊", "✨"],
+    sparkle: ["🎊", "✨", "🎈"],
+    glit: ["✨", "🎊", "✨", "🎈", "✨", "🎉"],
+    superFx: ["🎈", "🎊", "🎉", "🎁", "🎂", "🌈", "✨"],
+    confetti: ["🎈", "🎊", "🎉", "🎂", "✨", "🎁"],
+    done: ["#ffc2d1", "#c2e9ff", "#fff0a8", "#c8f5c0", "#e0c8ff", "#ffd8a8", "#b8f0f0", "#ffc8f0"]
+  },
+  star: {
+    cheers: ["Twinkle!", "Shine bright!", "Star power!", "SUPERSTAR!"],
+    title: "⭐ Star Blends",
+    item: "⭐",
+    one: "star",
+    many: "stars",
+    trophy: "🌟",
+    burst: ["⭐", "🌟", "✨"],
+    sparkle: ["✨", "🌟", "💫"],
+    glit: ["✨", "🌟", "✨", "💫", "✨", "⭐"],
+    superFx: ["⭐", "🌟", "💫", "✨", "🌠", "🌙", "🎉"],
+    confetti: ["⭐", "🌟", "💫", "🌠", "✨", "🎉"],
+    done: ["#fff0a0", "#ffe08a", "#d0d8ff", "#ffd8f0", "#c8f5ff", "#e8d8ff", "#ffe8b0", "#d8ffd8"]
+  },
+  bee: {
+    cheers: ["Bzzz!", "Buzz buzz!", "Sweet as honey!", "QUEEN BEE!"],
+    title: "🐝 Bee Blends",
+    item: "🐝",
+    one: "bee",
+    many: "bees",
+    trophy: "🍯",
+    burst: ["🐝", "🍯", "🌼"],
+    sparkle: ["🌼", "✨", "🍯"],
+    glit: ["✨", "🌼", "✨", "🍯", "✨", "🐝"],
+    superFx: ["🐝", "🍯", "🌼", "🌻", "🐞", "🎉", "✨"],
+    confetti: ["🐝", "🍯", "🌼", "🌻", "🌷", "✨"],
+    done: ["#fff0a0", "#ffe08a", "#d8f5b0", "#ffd8a0", "#fff8c0", "#ffe8c0", "#e8f0b0", "#ffecb0"]
+  },
+  butterfly: {
+    cheers: ["Flutter!", "Flap flap!", "So pretty!", "BUTTERFLY BLOOM!"],
+    title: "🦋 Butterfly Blends",
+    item: "🦋",
+    one: "butterfly",
+    many: "butterflies",
+    trophy: "🌺",
+    burst: ["🦋", "🌸", "✨"],
+    sparkle: ["🌸", "✨", "🦋"],
+    glit: ["✨", "🌸", "✨", "🦋", "✨", "🌺"],
+    superFx: ["🦋", "🌸", "🌺", "🌷", "🌼", "🎉", "✨"],
+    confetti: ["🦋", "🌸", "🌺", "🌷", "🌼", "✨"],
+    done: ["#e0ccff", "#ffcce0", "#cce8ff", "#ffe8cc", "#ccf5e0", "#f0ccff", "#fff0cc", "#ccd8ff"]
+  },
+  snow: {
+    cheers: ["Brrr!", "Snow fun!", "Let it snow!", "SNOW DAY!"],
+    title: "❄️ Snowflake Blends",
+    item: "❄️",
+    one: "snowflake",
+    many: "snowflakes",
+    trophy: "⛄",
+    burst: ["❄️", "⛄", "✨"],
+    sparkle: ["❄️", "✨", "💎"],
+    glit: ["✨", "❄️", "✨", "⛄", "✨", "❄️"],
+    superFx: ["❄️", "⛄", "🎿", "🧊", "☃️", "🎉", "✨"],
+    confetti: ["❄️", "⛄", "🧊", "☃️", "🎿", "✨"],
+    done: ["#d4efff", "#e0e8ff", "#d0f5f5", "#f0f8ff", "#e8e0ff", "#cce8ff", "#e0f5ff", "#d8e8ff"]
+  }
+});
+
 Object.assign(themes, {
   gift: {
     cheers: ["Surprise!", "Ooh, presents!", "Gift-tastic!", "BIRTHDAY BONANZA!"],
@@ -315,7 +963,10 @@ const teamName = t => teamColor[t] + " Team";
 // SETUP
 // =====================================================
 const params = new URLSearchParams(window.location.search);
-let chosen = (params.get("sets") || params.get("set") || "").split(",").filter(k => wordSets[k]);
+const setParam = (params.get("sets") || params.get("set") || "").trim();
+let chosen = setParam.toLowerCase() === "all"
+  ? Object.keys(wordSets)                                   // ?sets=all → every sound
+  : setParam.split(",").filter(k => wordSets[k]);
 if (!chosen.length) chosen = Object.keys(wordSets); // fallback: everything
 
 function parseWord(str) {
@@ -326,8 +977,37 @@ function parseWord(str) {
 }
 
 // 💰 reward: 5+ sounds = 7 coins, otherwise a surprise 1–6
-function rewardFor(w) {
-  return w.sounds >= 5 ? 7 : 1 + Math.floor(Math.random() * 6);
+// ⚖️ FAIR-PLAY RULES
+const MAX_GAP = 8;     // nobody may ever trail by more than 8 points
+const HELP_GAP = 6;    // trailing by 6 or more → much better dice
+
+const otherTeam = t => (t === "t1" ? "t2" : "t1");
+const gapFor = t => scores[t] - scores[otherTeam(t)];   // + = ahead, − = behind
+
+// 🌟 a Super Word (5+ sounds) is worth 7 — but ONLY for the team that is behind
+const superFor = (w, t) => w.sounds >= 5 && gapFor(t) < 0;
+
+function pickWeighted(weights) {          // weights[0] is the chance of rolling 1, …
+  const total = weights.reduce((a, b) => a + b, 0);
+  let r = Math.random() * total;
+  for (let i = 0; i < weights.length; i++) {
+    r -= weights[i];
+    if (r < 0) return i + 1;
+  }
+  return weights.length;
+}
+
+function rewardFor(w, t) {
+  const gap = gapFor(t);
+  if (superFor(w, t)) return 7;
+  // the team in front (or tied) can't stretch the lead past 8
+  if (gap >= 0) return 1 + Math.floor(Math.random() * Math.max(1, Math.min(6, MAX_GAP - gap)));
+  // the team behind: big rolls (4, 5, 6) get much more likely the further back they are
+  const behind = -gap;
+  if (behind >= MAX_GAP) return pickWeighted([0, 0, 0, 1, 1, 1]);      // 100 % big
+  if (behind === HELP_GAP + 1) return pickWeighted([1, 1, 1, 5, 5, 5]); // ~83 % big
+  if (behind >= HELP_GAP) return pickWeighted([1, 1, 1, 3, 3, 3]);       // 75 % big
+  return 1 + Math.floor(Math.random() * 6);                              // normal 1–6
 }
 
 function buildDeck() {
@@ -436,6 +1116,7 @@ function fitWord() {
 }
 
 function renderPlaceholder(text) {
+  clearWordHint();
   wordInner.className = "placeholder";
   wordInner.style.fontSize = Math.max(26, baseSize() * 0.45) + "px";
   wordInner.textContent = text;
@@ -470,16 +1151,55 @@ function restart(el, cls) {
   el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls);
 }
 
-const isSuper = w => w.sounds >= 5;
+const isSuper = w => superFor(w, currentTeam);
+
+// show "Super Word!" only while a word is on screen AND this team is behind
+function refreshSuperTag() {
+  let on = false;
+  if (idx >= 0 && deck && deck[idx] && !completed.has(deck[idx].text)) {
+    const plainWord = !["placeholder", "dice", "reward"].some(c => wordInner.classList.contains(c));
+    on = plainWord && isSuper(deck[idx]);
+  }
+  $("superTag").classList.toggle("show", on);
+}
 
 // show the word at deck[i] as the current word (always the word, never the coins)
+// 👇🏻 if nobody taps the word for 6 seconds, a hand hovers over the word box
+let wordHintTimer = null, wordHintEl = null;
+function placeWordHint() {
+  if (!wordHintEl) return;
+  const r = wordBox.getBoundingClientRect();
+  wordHintEl.style.left = (r.left + r.width / 2) + "px";
+  wordHintEl.style.top = Math.max(50, r.top) + "px";
+}
+function clearWordHint() {
+  clearTimeout(wordHintTimer);
+  wordHintTimer = null;
+  if (wordHintEl) { wordHintEl.remove(); wordHintEl = null; }
+}
+function armWordHint() {
+  clearWordHint();
+  wordHintTimer = setTimeout(() => {
+    if (idx < 0 || !deck[idx] || completed.has(deck[idx].text) || spinning) return;
+    if (["placeholder", "dice", "reward"].some(c => wordInner.classList.contains(c))) return;
+    wordHintEl = document.createElement("div");
+    wordHintEl.className = "word-hint";
+    wordHintEl.textContent = "👇🏻";
+    $("fxLayer").appendChild(wordHintEl);
+    placeWordHint();
+  }, 6000);
+}
+window.addEventListener("resize", placeWordHint);
+window.addEventListener("scroll", placeWordHint, true);
+
 function showWord(i) {
   idx = i;
   const w = deck[idx];
   tried.add(w.text);
   wordBox.classList.remove("done", "super");
   renderWord(w);
-  $("superTag").classList.toggle("show", isSuper(w));
+  refreshSuperTag();
+  armWordHint();
   updateInfo();
 }
 
@@ -526,6 +1246,7 @@ function updateTeams() {
     $("score-" + t).textContent = scores[t];
   });
   updateBars();
+  refreshSuperTag();
 }
 
 // 📊 progress bars: who is winning?  (the leader gets a shiny medal)
@@ -543,6 +1264,8 @@ function updateBars() {
   const leader = a === b ? null : (a > b ? "t1" : "t2");
   $("medal-t1").classList.toggle("show", leader === "t1");
   $("medal-t2").classList.toggle("show", leader === "t2");
+  $("smedal-t1").classList.toggle("show", leader === "t1");   // 🥇 beside the points too
+  $("smedal-t2").classList.toggle("show", leader === "t2");
   if (leader && leader !== lastLeader) {
     if (lastLead && leader !== lastLead) setTimeout(() => overtakeFx(leader), 500);  // 🔥 overtook the other team!
     else setTimeout(() => medalPop(leader, false), 450);                             // first lead / got it back
@@ -621,14 +1344,35 @@ function setSpinReady(on) {
 }
 
 function switchTeam() {
-  currentTeam = currentTeam === "t1" ? "t2" : "t1";
+  const next = otherTeam(currentTeam);
+  if (gapFor(next) >= MAX_GAP) {
+    // the other team is already 8 ahead: the team behind goes again so the gap never grows
+    toast("⚖️ Fair play! " + teamName(currentTeam) + " goes again!");
+  } else {
+    currentTeam = next;
+  }
   updateTeams();
+}
+
+// 💬 small message at the top of the screen
+function toast(text) {
+  const el = document.createElement("div");
+  el.className = "toast";
+  el.textContent = text;
+  $("fxLayer").appendChild(el);
+  setTimeout(() => el.remove(), 3000);
 }
 
 // teacher can tap a scoreboard to choose whose turn it is
 document.querySelectorAll(".team").forEach(el => el.addEventListener("click", () => {
   if (spinning) return;
-  currentTeam = el.dataset.team;
+  const t = el.dataset.team;
+  if (gapFor(t) >= MAX_GAP) {
+    toast("⚖️ " + teamName(t) + " is " + MAX_GAP + " ahead — the other team goes first!");
+    restart(el, "shake");
+    return;
+  }
+  currentTeam = t;
   updateTeams();
 }));
 
@@ -693,6 +1437,7 @@ spinBtn.addEventListener("pointerup", () => {
 spinBtn.addEventListener("animationend", () => spinBtn.classList.remove("bounce"));
 
 spinBtn.addEventListener("click", async () => {
+  clearWordHint();
   if (!spinReady || spinning) { if (!spinning) sNo(); return; }
   if (!spinBtn.classList.contains("bounce")) restart(spinBtn, "bounce"); // keyboard / quick taps
   goldSparkles();
@@ -818,14 +1563,15 @@ async function rollDice(coins, special, token) {
 
 wordBox.addEventListener("click", async () => {
   wordBox.classList.remove("pressing");
+  clearWordHint();
   if (spinning || idx < 0) return;
   const w = deck[idx];
   if (completed.has(w.text)) { restart(wordBox, "shake"); return; }
 
-  const coins = rewardFor(w);
+  const team = currentTeam;
+  const coins = rewardFor(w, team);
   const color = pick(theme.done);
   completed.set(w.text, { coins, color });
-  const team = currentTeam;
   const special = coins === 7;
   const token = rollToken;
   spinning = true;            // locks Shuffle / Next / Prev / Skip until the points are added
@@ -1103,6 +1849,7 @@ $("closePopupBtn").addEventListener("click", () => { stopConfetti(); $("endPopup
 // START
 // =====================================================
 function startGame() {
+  clearWordHint();
   rollToken++;
   clearRollFx();
   lastLeader = null;

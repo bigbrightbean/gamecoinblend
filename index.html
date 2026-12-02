@@ -11,7 +11,10 @@
 
   <header>
     <h1>🌀 Spin &amp; Blend Game Menu</h1>
-    <p class="hint">Tap the sounds you want (pick as many as you like), then press <b>Start Game</b>.<br>Tap a heading to select / clear its whole row.</p>
+    <p class="hint">Tap the sounds you want (pick as many as you like), then press <b>Start Game</b>.<br>Want everything? Tap <b>⭐ ALL SOUNDS</b>. Every row and every vowel-pair line has its own <b>ALL</b> button too.</p>
+
+    <!-- ⭐ picks every sound on the page at once -->
+    <button id="allSoundsBtn" class="menu-btn all-btn mega-btn">⭐ ALL SOUNDS</button>
   </header>
 
   <!-- Controlled R Words -->
@@ -22,6 +25,7 @@
     <button class="menu-btn" data-set="controlled_ir">IR</button>
     <button class="menu-btn" data-set="controlled_or">OR</button>
     <button class="menu-btn" data-set="controlled_ur">UR</button>
+    <button class="menu-btn all-btn" data-all="r">ALL</button>
   </div>
 
   <!-- Long Vowels -->
@@ -32,6 +36,7 @@
     <button class="menu-btn" data-set="longvowels_i">I</button>
     <button class="menu-btn" data-set="longvowels_o">O</button>
     <button class="menu-btn" data-set="longvowels_u">U</button>
+    <button class="menu-btn all-btn" data-all="long">ALL</button>
   </div>
 
   <!-- Consonant Blends -->
@@ -40,6 +45,7 @@
     <button class="menu-btn" data-set="consonantblend_l">L Blends</button>
     <button class="menu-btn" data-set="consonantblend_r">R Blends</button>
     <button class="menu-btn" data-set="consonantblend_s">S Blends</button>
+    <button class="menu-btn all-btn" data-all="blends">ALL</button>
   </div>
 
   <!-- Diagraphs -->
@@ -49,17 +55,21 @@
     <button class="menu-btn" data-set="diagraphs_ng">NG</button>
     <button class="menu-btn" data-set="diagraphs_sh">SH</button>
     <button class="menu-btn" data-set="diagraphs_th">TH</button>
+    <button class="menu-btn all-btn" data-all="dg">ALL</button>
   </div>
 
   <!-- Vowel Pairs (one colour + one line per sound) -->
   <div class="banner red" data-group="vp">🌈 Vowel Pairs</div>
   <div class="vp-wrap" data-group="vp">
 
+    <div class="vp-all"><button class="menu-btn all-btn" data-all="vp">ALL VOWEL PAIRS</button></div>
+
     <div class="vp-row c-a">
       <div class="vp-label">Long A</div>
       <button class="menu-btn vp" data-set="vp_ai">AI<small>rain</small></button>
       <button class="menu-btn vp" data-set="vp_ay">AY<small>play</small></button>
       <button class="menu-btn vp" data-set="vp_ey_a">EY<small>they</small></button>
+      <button class="menu-btn vp row-all" data-rowall="1">ALL</button>
     </div>
 
     <div class="vp-row c-e">
@@ -68,12 +78,14 @@
       <button class="menu-btn vp" data-set="vp_ea">EA<small>sea</small></button>
       <button class="menu-btn vp" data-set="vp_ie_e">IE<small>chief</small></button>
       <button class="menu-btn vp" data-set="vp_ey_e">EY<small>key</small></button>
+      <button class="menu-btn vp row-all" data-rowall="1">ALL</button>
     </div>
 
     <div class="vp-row c-i">
       <div class="vp-label">Long I</div>
       <button class="menu-btn vp" data-set="vp_ie_i">IE<small>pie</small></button>
       <button class="menu-btn vp" data-set="vp_igh">IGH<small>night</small></button>
+      <button class="menu-btn vp row-all" data-rowall="1">ALL</button>
     </div>
 
     <div class="vp-row c-o">
@@ -81,6 +93,7 @@
       <button class="menu-btn vp" data-set="vp_oa">OA<small>boat</small></button>
       <button class="menu-btn vp" data-set="vp_ow_o">OW<small>snow</small></button>
       <button class="menu-btn vp" data-set="vp_oe">OE<small>toe</small></button>
+      <button class="menu-btn vp row-all" data-rowall="1">ALL</button>
     </div>
 
     <div class="vp-row c-u">
@@ -89,6 +102,7 @@
       <button class="menu-btn vp" data-set="vp_ew">EW<small>new</small></button>
       <button class="menu-btn vp" data-set="vp_ui">UI<small>fruit</small></button>
       <button class="menu-btn vp" data-set="vp_oo_long">OO<small>moon</small></button>
+      <button class="menu-btn vp row-all" data-rowall="1">ALL</button>
     </div>
 
     <div class="vp-row c-x">
@@ -101,6 +115,7 @@
       <button class="menu-btn vp" data-set="vp_au">AU<small>haul</small></button>
       <button class="menu-btn vp" data-set="vp_aw">AW<small>saw</small></button>
       <button class="menu-btn vp" data-set="vp_ea_short">EA<small>bread</small></button>
+      <button class="menu-btn vp row-all" data-rowall="1">ALL</button>
     </div>
 
   </div>
@@ -116,61 +131,97 @@
   </div>
 
   <script>
-    const buttons = [...document.querySelectorAll('.menu-btn')];
+    const setBtns  = [...document.querySelectorAll('.menu-btn[data-set]')];
+    const allBtns  = [...document.querySelectorAll('.all-btn[data-all]')];
+    const allSounds = document.getElementById('allSoundsBtn');
+    const rowAlls  = [...document.querySelectorAll('.row-all')];
+    const rowBtns  = a => [...a.parentElement.querySelectorAll('.menu-btn[data-set]')];
     const startBtn = document.getElementById('startBtn');
     const STORE = 'spinblend_selected';
 
-    function selected() {
-      return buttons.filter(b => b.classList.contains('selected')).map(b => b.dataset.set);
-    }
+    const groupBtns = g => setBtns.filter(b => b.closest('[data-group]').dataset.group === g);
+    const isOn = b => b.classList.contains('selected');
+    const selected = () => setBtns.filter(isOn).map(b => b.dataset.set);
+
     function refresh() {
       const n = selected().length;
+      // every ALL button lights up when everything it covers is picked
+      allBtns.forEach(a => {
+        const row = groupBtns(a.dataset.all);
+        a.classList.toggle('selected', row.length > 0 && row.every(isOn));
+      });
+      // each vowel-pair row's own ALL button
+      rowAlls.forEach(a => {
+        const row = rowBtns(a);
+        a.classList.toggle('selected', row.length > 0 && row.every(isOn));
+      });
+      allSounds.classList.toggle('selected', setBtns.length > 0 && n === setBtns.length);
       startBtn.disabled = n === 0;
       startBtn.textContent = n === 0 ? '▶ Start Game' : `▶ Start Game (${n} sound${n > 1 ? 's' : ''})`;
       try { localStorage.setItem(STORE, JSON.stringify(selected())); } catch (e) {}
     }
 
-    buttons.forEach(b => b.addEventListener('click', () => {
+    // tap a sound = pick / unpick
+    setBtns.forEach(b => b.addEventListener('click', () => {
       b.classList.toggle('selected');
       refresh();
     }));
 
-    // tap a heading = select all in that section (or clear if all already selected)
+    // tap a row's ALL button = pick the whole row (tap again = clear it)
+    function toggleGroup(g) {
+      const btns = groupBtns(g);
+      const turnOn = !btns.every(isOn);
+      btns.forEach(b => b.classList.toggle('selected', turnOn));
+      refresh();
+    }
+    allBtns.forEach(a => a.addEventListener('click', () => toggleGroup(a.dataset.all)));
+
+    // tap a vowel-pair row's ALL button = pick / clear that whole line
+    rowAlls.forEach(a => a.addEventListener('click', () => {
+      const btns = rowBtns(a);
+      const turnOn = !btns.every(isOn);
+      btns.forEach(b => b.classList.toggle('selected', turnOn));
+      refresh();
+    }));
+
+    // tap a heading = same as that row's ALL button
     document.querySelectorAll('.banner').forEach(banner => {
-      banner.addEventListener('click', () => {
-        const group = document.querySelector(`.menu-container[data-group="${banner.dataset.group}"], .vp-wrap[data-group="${banner.dataset.group}"]`);
-        const btns = [...group.querySelectorAll('.menu-btn')];
-        const allOn = btns.every(b => b.classList.contains('selected'));
-        btns.forEach(b => b.classList.toggle('selected', !allOn));
-        refresh();
-      });
+      banner.addEventListener('click', () => toggleGroup(banner.dataset.group));
     });
 
     // tap a vowel-pair row label = select / clear that sound's line
     document.querySelectorAll('.vp-label').forEach(label => {
       label.addEventListener('click', () => {
-        const btns = [...label.parentElement.querySelectorAll('.menu-btn')];
-        const allOn = btns.every(b => b.classList.contains('selected'));
-        btns.forEach(b => b.classList.toggle('selected', !allOn));
+        const btns = [...label.parentElement.querySelectorAll('.menu-btn[data-set]')];
+        const turnOn = !btns.every(isOn);
+        btns.forEach(b => b.classList.toggle('selected', turnOn));
         refresh();
       });
     });
 
+    // ⭐ ALL SOUNDS = every single sound (tap again = clear everything)
+    allSounds.addEventListener('click', () => {
+      const turnOn = !setBtns.every(isOn);
+      setBtns.forEach(b => b.classList.toggle('selected', turnOn));
+      refresh();
+    });
+
     document.getElementById('clearBtn').addEventListener('click', () => {
-      buttons.forEach(b => b.classList.remove('selected'));
+      setBtns.forEach(b => b.classList.remove('selected'));
       refresh();
     });
 
     startBtn.addEventListener('click', () => {
       const sets = selected();
       if (!sets.length) return;
-      window.location.href = 'game.html?sets=' + sets.join(',');
+      const everything = sets.length === setBtns.length;
+      window.location.href = 'game.html?sets=' + (everything ? 'all' : sets.join(','));
     });
 
     // remember last selection
     try {
       const saved = JSON.parse(localStorage.getItem(STORE) || '[]');
-      buttons.forEach(b => b.classList.toggle('selected', saved.includes(b.dataset.set)));
+      setBtns.forEach(b => b.classList.toggle('selected', saved.includes(b.dataset.set)));
     } catch (e) {}
     refresh();
   </script>
