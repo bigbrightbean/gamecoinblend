@@ -2698,3 +2698,13 @@ body[data-theme="chocolate"] .team-score .bag,
 body[data-theme="croissant"] .team-score .bag,
 body[data-theme="pineapple"] .team-score .bag,
 body[data-theme="cheese"] .team-score .bag { animation: var(--item-anim); }
+
+
+/* tiny version tag at the very bottom */
+#buildTag {
+  text-align: center;
+  font-size: 0.7em;
+  color: #aaa;
+  padding: 6px 0 14px;
+  text-shadow: none;
+}
