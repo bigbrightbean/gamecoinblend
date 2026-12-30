@@ -244,7 +244,7 @@ const setLabels = {
 // =====================================================
 // TEAM COLOURS (header dropdowns)
 // =====================================================
-// 7 rainbow colours: [main, darker shade, text colour]
+// 12 fun colours: [main, darker shade, text colour]
 const teamColors = {
   Red:    ["#ff4b4b", "#c81e1e", "#fff"],
   Orange: ["#ff9a1f", "#d16400", "#fff"],
@@ -252,7 +252,12 @@ const teamColors = {
   Green:  ["#38c95a", "#1c8a37", "#fff"],
   Blue:   ["#2fa8ff", "#0a6cc0", "#fff"],
   Pink:   ["#ff5fa8", "#d11f78", "#fff"],
-  Purple: ["#a259ff", "#6a1fd1", "#fff"]
+  Purple: ["#a259ff", "#6a1fd1", "#fff"],
+  Teal:   ["#14c2b0", "#0a8478", "#fff"],
+  Lime:   ["#a6d90c", "#6f9400", "#2f3d00"],
+  Sky:    ["#5fd0ff", "#1c8fc4", "#053a57"],
+  Coral:  ["#ff7f6b", "#d4452f", "#fff"],
+  Lavender: ["#c7a2ff", "#8a5bd6", "#3b1a73"]
 };
 // always starts as Red vs Blue
 let teamColor = { t1: "Red", t2: "Blue" };
@@ -1033,6 +1038,316 @@ Object.assign(themes, {
     done: ["#ffb6c1", "#ff9ecb", "#ffd1dc", "#b5f5c8", "#a9def9", "#fff3a0", "#ffc3a0", "#e4c1f9"]
   }
 });
+// =====================================================
+// 🎨 10 MORE THEMES
+// =====================================================
+Object.assign(themes, {
+  turtle: {
+    cheers: ["Slow and steady!", "Turtle power!", "Shell yeah!", "TURTLE TIME!"],
+    title: "🐢 Turtle Blends", item: "🐢", one: "turtle", many: "turtles", trophy: "🌊",
+    burst: ["🐢", "🌊", "🌿"],
+    sparkle: ["🌊", "✨", "🐢"],
+    glit: ["✨", "🌊", "✨", "🐢", "✨", "🌿"],
+    superFx: ["🐢", "🌊", "🌿", "🐚", "🌴", "🎉", "✨"],
+    confetti: ["🐢", "🌊", "🌿", "🐚", "🌴", "✨"],
+    done: ["#bce0bd", "#d6edd7", "#ffe8a1", "#fff1c7", "#a0e6ef", "#c6f0f6", "#d4e8bc", "#e5f2d6"]
+  },
+  giraffe: {
+    cheers: ["So tall!", "Reach for it!", "Neck and neck!", "GIRAFFE GLORY!"],
+    title: "🦒 Giraffe Blends", item: "🦒", one: "giraffe", many: "giraffes", trophy: "🌳",
+    burst: ["🦒", "🌳", "🍃"],
+    sparkle: ["🍃", "✨", "🦒"],
+    glit: ["✨", "🍃", "✨", "🦒", "✨", "🌳"],
+    superFx: ["🦒", "🌳", "🍃", "🌼", "☀️", "🎉", "✨"],
+    confetti: ["🦒", "🌳", "🍃", "🌼", "☀️", "✨"],
+    done: ["#ffe8ba", "#fff1d6", "#d6ecb8", "#e6f4d4", "#ffd9a0", "#ffe8c6", "#fff6c4", "#fffadb"]
+  },
+  elephant: {
+    cheers: ["Trumpet time!", "Big splash!", "Never forgets!", "ELEPHANT PARADE!"],
+    title: "🐘 Elephant Blends", item: "🐘", one: "elephant", many: "elephants", trophy: "🥜",
+    burst: ["🐘", "💦", "🥜"],
+    sparkle: ["💦", "✨", "🐘"],
+    glit: ["✨", "💦", "✨", "🐘", "✨", "🥜"],
+    superFx: ["🐘", "💦", "🥜", "🌴", "🎈", "🎉", "✨"],
+    confetti: ["🐘", "💦", "🥜", "🌴", "🎈", "✨"],
+    done: ["#c4ced4", "#dbe2e5", "#faccdc", "#fce0ea", "#dbe2e5", "#e9edef", "#c6ecfd", "#ddf3fe"]
+  },
+  whale: {
+    cheers: ["Splash!", "Whale done!", "Dive in!", "WHALE OF A TIME!"],
+    title: "🐳 Whale Blends", item: "🐳", one: "whale", many: "whales", trophy: "🌊",
+    burst: ["🐳", "🌊", "💦"],
+    sparkle: ["💦", "✨", "🐳"],
+    glit: ["✨", "💦", "✨", "🐳", "✨", "🌊"],
+    superFx: ["🐳", "🌊", "💦", "🐚", "🫧", "🎉", "✨"],
+    confetti: ["🐳", "🌊", "💦", "🐚", "🫧", "✨"],
+    done: ["#acd7fa", "#cde7fc", "#a0e6ef", "#c6f0f6", "#c6b6e4", "#ddd3ef", "#e8f8fe", "#f2faff"]
+  },
+  helicopter: {
+    cheers: ["Up, up and away!", "Whirly whirly!", "Chop chop!", "HELICOPTER HERO!"],
+    title: "🚁 Helicopter Blends", item: "🚁", one: "helicopter", many: "helicopters", trophy: "🏅",
+    burst: ["🚁", "☁️", "✨"],
+    sparkle: ["☁️", "✨", "🚁"],
+    glit: ["✨", "☁️", "✨", "🚁", "✨", "🏅"],
+    superFx: ["🚁", "☁️", "🏅", "🌈", "🎈", "🎉", "✨"],
+    confetti: ["🚁", "☁️", "🏅", "🌈", "🎈", "✨"],
+    done: ["#ffdadd", "#ffe8eb", "#c6ecfd", "#ddf3fe", "#fff8b6", "#fffad3", "#e8e8e8", "#f1f1f1"]
+  },
+  train: {
+    cheers: ["Choo choo!", "All aboard!", "Toot toot!", "FULL STEAM AHEAD!"],
+    title: "🚂 Choo Choo Train Blends", item: "🚂", one: "train", many: "trains", trophy: "🎫",
+    burst: ["🚂", "💨", "⭐"],
+    sparkle: ["💨", "✨", "🚂"],
+    glit: ["✨", "💨", "✨", "🚂", "✨", "🎫"],
+    superFx: ["🚂", "💨", "🎫", "🚉", "🌈", "🎉", "✨"],
+    confetti: ["🚂", "💨", "🎫", "🚉", "🌈", "✨"],
+    done: ["#cce6fc", "#e0f0fd", "#ffe8a1", "#fff1c7", "#ffdadd", "#ffe8eb", "#d6ecd6", "#e6f4e7"]
+  },
+  carrot: {
+    cheers: ["Crunch!", "Yum yum!", "Eat your veggies!", "CARROT CRUNCH!"],
+    title: "🥕 Carrot Blends", item: "🥕", one: "carrot", many: "carrots", trophy: "🐰",
+    burst: ["🥕", "🌱", "✨"],
+    sparkle: ["🌱", "✨", "🥕"],
+    glit: ["✨", "🥕", "✨", "🌱", "✨", "🥕"],
+    superFx: ["🥕", "🌱", "🐰", "🌻", "🥬", "🎉", "✨"],
+    confetti: ["🥕", "🌱", "🐰", "🌻", "🥬", "✨"],
+    done: ["#ffd9a0", "#ffe8c6", "#d4e8bc", "#e5f2d6", "#ffe8c5", "#fff1dc", "#bce0bd", "#d6edd7"]
+  },
+  peach: {
+    cheers: ["Peachy!", "Sweet and juicy!", "Just peachy!", "PEACH PERFECT!"],
+    title: "🍑 Peach Blends", item: "🍑", one: "peach", many: "peaches", trophy: "🌸",
+    burst: ["🍑", "🌸", "✨"],
+    sparkle: ["🌸", "✨", "🍑"],
+    glit: ["✨", "🌸", "✨", "🍑", "✨", "🍃"],
+    superFx: ["🍑", "🌸", "🍃", "🍯", "🎀", "🎉", "✨"],
+    confetti: ["🍑", "🌸", "🍃", "🍯", "🎀", "✨"],
+    done: ["#ffd9cd", "#ffe8e1", "#ffe8c5", "#fff1dc", "#faccdc", "#fce0ea", "#e5f2d6", "#eff7e6"]
+  },
+  kite: {
+    cheers: ["Fly high!", "Catch the wind!", "Whoosh!", "KITE FLIGHT!"],
+    title: "🪁 Kite Blends", item: "🪁", one: "kite", many: "kites", trophy: "🌈",
+    burst: ["🪁", "☁️", "🌈"],
+    sparkle: ["☁️", "✨", "🪁"],
+    glit: ["✨", "☁️", "✨", "🪁", "✨", "🌈"],
+    superFx: ["🪁", "☁️", "🌈", "🌬️", "🎈", "🎉", "✨"],
+    confetti: ["🪁", "☁️", "🌈", "🌬️", "🎈", "✨"],
+    done: ["#c6ecfd", "#ddf3fe", "#fff8b6", "#fffad3", "#ffdadd", "#ffe8eb", "#d6ecd6", "#e6f4e7"]
+  },
+  ladybug: {
+    cheers: ["Lucky spots!", "Bug-tastic!", "Spot on!", "LADYBUG LUCK!"],
+    title: "🐞 Ladybug Blends", item: "🐞", one: "ladybug", many: "ladybugs", trophy: "🌿",
+    burst: ["🐞", "🌿", "✨"],
+    sparkle: ["🌿", "✨", "🐞"],
+    glit: ["✨", "🌿", "✨", "🐞", "✨", "🍀"],
+    superFx: ["🐞", "🌿", "🍀", "🌼", "🦋", "🎉", "✨"],
+    confetti: ["🐞", "🌿", "🍀", "🌼", "🦋", "✨"],
+    done: ["#ffdadd", "#ffe8eb", "#d6ecd6", "#e6f4e7", "#fffad3", "#fffce4", "#e8e8e8", "#f1f1f1"]
+  }
+});
+// =====================================================
+// 🤪 10 FUNNY THINGS TO COLLECT
+// =====================================================
+Object.assign(themes, {
+  sock: {
+    cheers: ["Phew!", "Stinky but yummy!", "Sock-tacular!", "SOCK COLLECTOR!"],
+    title: "🧦 Smelly Sock Blends", item: "🧦", one: "sock", many: "socks", trophy: "🏆",
+    burst: ["🧦", "💨", "🤢"],
+    sparkle: ["💨", "✨", "🧦"],
+    glit: ["✨", "💨", "✨", "🧦", "✨", "💨"],
+    superFx: ["🧦", "💨", "🤢", "👟", "🧺", "🎉", "✨"],
+    confetti: ["🧦", "💨", "🤢", "👟", "🧺", "✨"],
+    done: ["#e8ceed", "#f2e2f4", "#fff8b6", "#fffad3", "#c5f0f5", "#dcf6f9", "#d4e8bc", "#e5f2d6"]
+  },
+  pickle: {
+    cheers: ["Sour power!", "Pickle party!", "Dill-icious!", "PICKLE KING!"],
+    title: "🥒 Pickle Blends", item: "🥒", one: "pickle", many: "pickles", trophy: "🥇",
+    burst: ["🥒", "🫙", "💚"],
+    sparkle: ["💚", "✨", "🥒"],
+    glit: ["✨", "🥒", "✨", "🫙", "✨", "🥒"],
+    superFx: ["🥒", "🫙", "💚", "🧂", "🥪", "🎉", "✨"],
+    confetti: ["🥒", "🫙", "💚", "🧂", "🥪", "✨"],
+    done: ["#e5f2d6", "#eff7e6", "#fffad3", "#fffce4", "#d6ecd6", "#e6f4e7", "#c5e7e4", "#dcf1ef"]
+  },
+  potato: {
+    cheers: ["Spud-tacular!", "Mash it up!", "Hot potato!", "POTATO PARTY!"],
+    title: "🥔 Couch Potato Blends", item: "🥔", one: "potato", many: "potatoes", trophy: "🍟",
+    burst: ["🥔", "🍟", "✨"],
+    sparkle: ["🍟", "✨", "🥔"],
+    glit: ["✨", "🥔", "✨", "🍟", "✨", "🥔"],
+    superFx: ["🥔", "🍟", "🧈", "🧂", "🥣", "🎉", "✨"],
+    confetti: ["🥔", "🍟", "🧈", "🧂", "🥣", "✨"],
+    done: ["#f3e5c7", "#f8efdd", "#ffe8c5", "#fff1dc", "#fff6d3", "#fffae4", "#e1d9d6", "#ede8e6"]
+  },
+  hotdog: {
+    cheers: ["Hot diggity dog!", "Wiener winner!", "Bun-derful!", "HOT DOG HERO!"],
+    title: "🌭 Hot Dog Blends", item: "🌭", one: "hot dog", many: "hot dogs", trophy: "🥇",
+    burst: ["🌭", "🌶️", "💛"],
+    sparkle: ["💛", "✨", "🌭"],
+    glit: ["✨", "🌭", "✨", "💛", "✨", "🌭"],
+    superFx: ["🌭", "🌶️", "💛", "🍅", "🥤", "🎉", "✨"],
+    confetti: ["🌭", "🌶️", "💛", "🍅", "🥤", "✨"],
+    done: ["#ffe2be", "#ffeed8", "#ffdadd", "#ffe8eb", "#fff8b6", "#fffad3", "#ffe8c5", "#fff1dc"]
+  },
+  egg: {
+    cheers: ["Egg-cellent!", "Crack it up!", "Sunny side up!", "EGG-STRAORDINARY!"],
+    title: "🥚 Egg Blends", item: "🥚", one: "egg", many: "eggs", trophy: "🍳",
+    burst: ["🥚", "🍳", "💛"],
+    sparkle: ["💛", "✨", "🥚"],
+    glit: ["✨", "🥚", "✨", "🍳", "✨", "🥚"],
+    superFx: ["🥚", "🍳", "💛", "🥓", "🍞", "🎉", "✨"],
+    confetti: ["🥚", "🍳", "💛", "🥓", "🍞", "✨"],
+    done: ["#fff6c4", "#fffadb", "#ffe8c5", "#fff1dc", "#eef8ee", "#f5faf5", "#fffeed", "#fffef4"]
+  },
+  duck: {
+    cheers: ["Quack quack!", "Splish splash!", "Duck-tastic!", "DUCK PARADE!"],
+    title: "🦆 Rubber Duck Blends", item: "🦆", one: "duck", many: "ducks", trophy: "🛁",
+    burst: ["🦆", "🫧", "💛"],
+    sparkle: ["🫧", "✨", "🦆"],
+    glit: ["✨", "🫧", "✨", "🦆", "✨", "🫧"],
+    superFx: ["🦆", "🫧", "🛁", "💛", "🐥", "🎉", "✨"],
+    confetti: ["🦆", "🫧", "🛁", "💛", "🐥", "✨"],
+    done: ["#fff8b6", "#fffad3", "#c6ecfd", "#ddf3fe", "#ffe8c5", "#fff1dc", "#d6ecd6", "#e6f4e7"]
+  },
+  broccoli: {
+    cheers: ["Tiny trees!", "Eat your greens!", "Broc-star!", "BROCCOLI BOSS!"],
+    title: "🥦 Broccoli Blends", item: "🥦", one: "broccoli", many: "broccolis", trophy: "🌳",
+    burst: ["🥦", "🌳", "💚"],
+    sparkle: ["💚", "✨", "🥦"],
+    glit: ["✨", "🥦", "✨", "🌳", "✨", "🥦"],
+    superFx: ["🥦", "🌳", "💚", "🥗", "🥕", "🎉", "✨"],
+    confetti: ["🥦", "🌳", "💚", "🥗", "🥕", "✨"],
+    done: ["#d6ecd6", "#e6f4e7", "#e5f2d6", "#eff7e6", "#fffad3", "#fffce4", "#c5e7e4", "#dcf1ef"]
+  },
+  snail: {
+    cheers: ["Slow and slimy!", "Snail mail!", "Sluggish but sweet!", "SNAIL RACE!"],
+    title: "🐌 Slow Snail Blends", item: "🐌", one: "snail", many: "snails", trophy: "🏁",
+    burst: ["🐌", "🌿", "💦"],
+    sparkle: ["💦", "✨", "🐌"],
+    glit: ["✨", "🐌", "✨", "🌿", "✨", "🐌"],
+    superFx: ["🐌", "🌿", "💦", "🍄", "🌧️", "🎉", "✨"],
+    confetti: ["🐌", "🌿", "💦", "🍄", "🌧️", "✨"],
+    done: ["#e1d9d6", "#ede8e6", "#d6ecd6", "#e6f4e7", "#ffe8c5", "#fff1dc", "#c6ecfd", "#ddf3fe"]
+  },
+  chicken: {
+    cheers: ["Bok bok!", "Cluck cluck!", "Chicken dance!", "CHICKEN PARTY!"],
+    title: "🐔 Silly Chicken Blends", item: "🐔", one: "chicken", many: "chickens", trophy: "🥚",
+    burst: ["🐔", "🥚", "🪶"],
+    sparkle: ["🪶", "✨", "🐔"],
+    glit: ["✨", "🐔", "✨", "🥚", "✨", "🐔"],
+    superFx: ["🐔", "🥚", "🪶", "🌾", "🐥", "🎉", "✨"],
+    confetti: ["🐔", "🥚", "🪶", "🌾", "🐥", "✨"],
+    done: ["#ffdadd", "#ffe8eb", "#fffad3", "#fffce4", "#ffe8c5", "#fff1dc", "#f8f8f8", "#fafafa"]
+  },
+  spaghetti: {
+    cheers: ["Slurp!", "Noodle-licious!", "Pasta party!", "SPAGHETTI KING!"],
+    title: "🍝 Spaghetti Blends", item: "🍝", one: "spaghetti", many: "spaghettis", trophy: "🧀",
+    burst: ["🍝", "🍅", "🧀"],
+    sparkle: ["🍅", "✨", "🍝"],
+    glit: ["✨", "🍝", "✨", "🧀", "✨", "🍅"],
+    superFx: ["🍝", "🍅", "🧀", "🥖", "🍷", "🎉", "✨"],
+    confetti: ["🍝", "🍅", "🧀", "🥖", "🌿", "✨"],
+    done: ["#ffe8c5", "#fff1dc", "#fff8b6", "#fffad3", "#ffdadd", "#ffe8eb", "#d6ecd6", "#e6f4e7"]
+  },
+  sheep: {
+    cheers: ["Baa-rilliant!", "Fluffy fun!", "Counting sheep!", "SHEEP PARTY!"],
+    title: "🐑 Fluffy Sheep Blends", item: "🐑", one: "sheep", many: "sheep", trophy: "🌾",
+    burst: ["🐑", "☁️", "🌾"],
+    sparkle: ["🌾", "✨", "🐑"],
+    glit: ["✨", "🐑", "✨", "☁️", "✨", "🌾"],
+    superFx: ["🐑", "☁️", "🌾", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🐑", "☁️", "🌾", "🎈", "🎊", "✨"],
+    done: ["#eaf5fe", "#f2f9fe", "#eef8ee", "#f5faf5", "#fffad3", "#fffce4", "#f6ecf8", "#faf3fa"]
+  },
+  crab: {
+    cheers: ["Snip snap!", "Crab dance!", "Pinch me!", "CRAB PARTY!"],
+    title: "🦀 Silly Crab Blends", item: "🦀", one: "crab", many: "crabs", trophy: "🐚",
+    burst: ["🦀", "🐚", "🌊"],
+    sparkle: ["🌊", "✨", "🦀"],
+    glit: ["✨", "🦀", "✨", "🐚", "✨", "🌊"],
+    superFx: ["🦀", "🐚", "🌊", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🦀", "🐚", "🌊", "🎈", "🎊", "✨"],
+    done: ["#ffdadd", "#ffe8eb", "#fff6e8", "#fffaf1", "#c6ecfd", "#ddf3fe", "#ffe8c5", "#fff1dc"]
+  },
+  pretzel: {
+    cheers: ["Twist and shout!", "Salty snack!", "Knot bad!", "PRETZEL KING!"],
+    title: "🥨 Twisty Pretzel Blends", item: "🥨", one: "pretzel", many: "pretzels", trophy: "🧂",
+    burst: ["🥨", "🧂", "🥨"],
+    sparkle: ["🥨", "✨", "🥨"],
+    glit: ["✨", "🥨", "✨", "🧂", "✨", "🥨"],
+    superFx: ["🥨", "🧂", "🥨", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🥨", "🧂", "🥨", "🎈", "🎊", "✨"],
+    done: ["#ffe8c5", "#fff1dc", "#e1d9d6", "#ede8e6", "#fffad3", "#fffce4", "#fff1c6", "#fff6dd"]
+  },
+  cow: {
+    cheers: ["Moo-velous!", "Moo-ve it!", "Udderly great!", "COW PARTY!"],
+    title: "🐮 Moo Cow Blends", item: "🐮", one: "cow", many: "cows", trophy: "🥛",
+    burst: ["🐮", "🥛", "🌾"],
+    sparkle: ["🌾", "✨", "🐮"],
+    glit: ["✨", "🐮", "✨", "🥛", "✨", "🌾"],
+    superFx: ["🐮", "🥛", "🌾", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🐮", "🥛", "🌾", "🎈", "🎊", "✨"],
+    done: ["#eef8ee", "#f5faf5", "#fffad3", "#fffce4", "#eaf5fe", "#f2f9fe", "#f8f8f8", "#fafafa"]
+  },
+  parrot: {
+    cheers: ["Squawk!", "Polly wants more!", "Chatterbox!", "PARROT PARTY!"],
+    title: "🦜 Chatty Parrot Blends", item: "🦜", one: "parrot", many: "parrots", trophy: "🥭",
+    burst: ["🦜", "🪶", "🌴"],
+    sparkle: ["🌴", "✨", "🦜"],
+    glit: ["✨", "🦜", "✨", "🪶", "✨", "🌴"],
+    superFx: ["🦜", "🪶", "🌴", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🦜", "🪶", "🌴", "🎈", "🎊", "✨"],
+    done: ["#d6ecd6", "#e6f4e7", "#fff8b6", "#fffad3", "#ffd9cd", "#ffe8e1", "#c5f0f5", "#dcf6f9"]
+  },
+  pancake: {
+    cheers: ["Flip it!", "Stack attack!", "Syrup time!", "PANCAKE PARTY!"],
+    title: "🥞 Pancake Blends", item: "🥞", one: "pancake", many: "pancakes", trophy: "🍯",
+    burst: ["🥞", "🍯", "🧈"],
+    sparkle: ["🧈", "✨", "🥞"],
+    glit: ["✨", "🥞", "✨", "🍯", "✨", "🧈"],
+    superFx: ["🥞", "🍯", "🧈", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🥞", "🍯", "🧈", "🎈", "🎊", "✨"],
+    done: ["#ffe8c5", "#fff1dc", "#fff6d3", "#fffae4", "#ffd9cd", "#ffe8e1", "#faccdc", "#fce0ea"]
+  },
+  sloth: {
+    cheers: ["So slooow!", "Hang in there!", "Sleepy fun!", "SLOTH PARTY!"],
+    title: "🦥 Sleepy Sloth Blends", item: "🦥", one: "sloth", many: "sloths", trophy: "🌿",
+    burst: ["🦥", "🌿", "💤"],
+    sparkle: ["💤", "✨", "🦥"],
+    glit: ["✨", "🦥", "✨", "🌿", "✨", "💤"],
+    superFx: ["🦥", "🌿", "💤", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🦥", "🌿", "💤", "🎈", "🎊", "✨"],
+    done: ["#e5f2d6", "#eff7e6", "#e1d9d6", "#ede8e6", "#fffad3", "#fffce4", "#d6ecd6", "#e6f4e7"]
+  },
+  hedgehog: {
+    cheers: ["Prickly fun!", "Roll up!", "Hedgehog hooray!", "SPIKY PARTY!"],
+    title: "🦔 Prickly Hedgehog Blends", item: "🦔", one: "hedgehog", many: "hedgehogs", trophy: "🍂",
+    burst: ["🦔", "🍂", "🍎"],
+    sparkle: ["🍎", "✨", "🦔"],
+    glit: ["✨", "🦔", "✨", "🍂", "✨", "🍎"],
+    superFx: ["🦔", "🍂", "🍎", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🦔", "🍂", "🍎", "🎈", "🎊", "✨"],
+    done: ["#e1d9d6", "#ede8e6", "#ffe8c5", "#fff1dc", "#e5f2d6", "#eff7e6", "#fffad3", "#fffce4"]
+  },
+  seal: {
+    cheers: ["Arf arf!", "Clap clap!", "Seal the deal!", "SEAL PARTY!"],
+    title: "🦭 Silly Seal Blends", item: "🦭", one: "seal", many: "seals", trophy: "🐟",
+    burst: ["🦭", "🐟", "🌊"],
+    sparkle: ["🌊", "✨", "🦭"],
+    glit: ["✨", "🦭", "✨", "🐟", "✨", "🌊"],
+    superFx: ["🦭", "🐟", "🌊", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🦭", "🐟", "🌊", "🎈", "🎊", "✨"],
+    done: ["#cce6fc", "#e0f0fd", "#e8f8fe", "#f2faff", "#fffad3", "#fffce4", "#c5f0f5", "#dcf6f9"]
+  },
+  onion: {
+    cheers: ["Boo-hoo!", "Cry for joy!", "Peel it!", "ONION PARTY!"],
+    title: "🧅 Silly Onion Blends", item: "🧅", one: "onion", many: "onions", trophy: "😭",
+    burst: ["🧅", "😭", "💧"],
+    sparkle: ["💧", "✨", "🧅"],
+    glit: ["✨", "🧅", "✨", "😭", "✨", "💧"],
+    superFx: ["🧅", "😭", "💧", "🎈", "🎊", "🎉", "✨"],
+    confetti: ["🧅", "😭", "💧", "🎈", "🎊", "✨"],
+    done: ["#e8ceed", "#f2e2f4", "#faccdc", "#fce0ea", "#fffad3", "#fffce4", "#dcd3ee", "#eae4f5"]
+  }
+});
 let theme = themes.coins;   // always starts as Coins
 const pick = arr => arr[Math.floor(Math.random() * arr.length)];
 
@@ -1272,6 +1587,7 @@ window.addEventListener("resize", placeWordHint);
 window.addEventListener("scroll", placeWordHint, true);
 
 function showWord(i) {
+  planKey = null;
   idx = i;
   const w = deck[idx];
   tried.add(w.text);
@@ -1280,6 +1596,7 @@ function showWord(i) {
   refreshSuperTag();
   armWordHint();
   updateInfo();
+  if (peekOpen) refreshPeek();
 }
 
 // next / previous word that hasn't been read yet
@@ -1316,8 +1633,50 @@ function fillDropdowns() {
       .map(name => `<option value="${name}" ${name === teamColor[t] ? "selected" : ""} ${name === other ? "disabled" : ""}>${name}</option>`)
       .join("");
     sel.onchange = () => { teamColor[t] = sel.value; fillDropdowns(); applyColors(); };
+    // 🎨 the button shows the colour itself (kids can't read the colour word)
+    const sw = $("swatch" + (n + 1));
+    const [c, d] = teamColors[teamColor[t]];
+    sw.style.setProperty("--sw", c);
+    sw.style.setProperty("--sw-dark", d);
+    sw.title = teamColor[t];
+    sw.setAttribute("aria-label", "Team " + (n + 1) + " colour: " + teamColor[t]);
   });
 }
+
+// 🎨 colour picker: a row of coloured blocks (no words needed)
+const colorPop = $("colorPop");
+let popTeam = null;
+function closeColorPop() { colorPop.hidden = true; popTeam = null; }
+function openColorPop(t, btn) {
+  if (popTeam === t && !colorPop.hidden) { closeColorPop(); return; }
+  popTeam = t;
+  const other = teamColor[t === "t1" ? "t2" : "t1"];
+  colorPop.innerHTML = "";
+  Object.keys(teamColors).forEach(name => {
+    const [c, d] = teamColors[name];
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "sw" + (name === teamColor[t] ? " current" : "") + (name === other ? " taken" : "");
+    b.style.setProperty("--sw", c);
+    b.style.setProperty("--sw-dark", d);
+    b.title = name;
+    b.setAttribute("aria-label", name);
+    b.disabled = name === other;
+    b.textContent = name === teamColor[t] ? "✓" : (name === other ? "✕" : "");
+    b.onclick = () => { teamColor[t] = name; fillDropdowns(); applyColors(); closeColorPop(); };
+    colorPop.appendChild(b);
+  });
+  colorPop.hidden = false;
+  const r = btn.getBoundingClientRect();
+  const w = colorPop.offsetWidth;
+  colorPop.style.top = (r.bottom + 8) + "px";
+  colorPop.style.left = Math.max(6, Math.min(window.innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + "px";
+}
+["t1", "t2"].forEach((t, n) => $("swatch" + (n + 1)).addEventListener("click", e => { e.stopPropagation(); openColorPop(t, e.currentTarget); }));
+document.addEventListener("click", e => { if (!colorPop.hidden && !colorPop.contains(e.target)) closeColorPop(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeColorPop(); });
+window.addEventListener("scroll", closeColorPop, true);
+window.addEventListener("resize", closeColorPop);
 
 function updateTeams() {
   ["t1", "t2"].forEach(t => {
@@ -1341,6 +1700,8 @@ function updateBars() {
     $("barname-" + t).textContent = teamName(t) + " · " + scores[t];
   });
   const leader = a === b ? null : (a > b ? "t1" : "t2");
+  $("bar-t1").classList.toggle("leading", leader === "t1");   // ✨ golden lining on the winning bar
+  $("bar-t2").classList.toggle("leading", leader === "t2");
   $("medal-t1").classList.toggle("show", leader === "t1");
   $("medal-t2").classList.toggle("show", leader === "t2");
   $("smedal-t1").classList.toggle("show", leader === "t1");   // 🥇 beside the points too
@@ -1430,8 +1791,65 @@ function switchTeam() {
   } else {
     currentTeam = next;
   }
+  newRoundPlan();
   updateTeams();
 }
+
+
+// =====================================================
+// 🟢 GET IT / MISS / PEEK (moderator buttons for the dice)
+// GET IT = the dice lands on 5 or 6, MISS = 2 or 3.
+// PEEK shows the number this turn will get. Resets every turn.
+// =====================================================
+let forceHigh = false, forceLow = false, peekOpen = false;
+let planKey = null, planNatural = 0, planHigh = 5, planLow = 2;
+
+function currentPlan() {
+  const key = idx + ":" + currentTeam;
+  if (planKey !== key) {                       // new word or new team → roll the natural number again
+    planKey = key;
+    planNatural = rewardFor(deck[idx] || { sounds: 0 }, currentTeam);
+  }
+  if (forceHigh) return planNatural >= 5 ? planNatural : planHigh;
+  if (forceLow)  return (planNatural === 2 || planNatural === 3) ? planNatural : planLow;
+  return planNatural;
+}
+
+function refreshPeek() {
+  if (peekOpen) $("peekBtn").innerHTML = '<span class="peek-num">' + currentPlan() + '</span>';
+  else $("peekBtn").textContent = "PEEK";
+}
+
+function syncGetMissButtons() {
+  $("getItBtn").classList.toggle("active", forceHigh);
+  $("missBtn").classList.toggle("active", forceLow);
+  $("getItBtn").classList.toggle("muted", forceLow);
+  $("missBtn").classList.toggle("muted", forceHigh);
+  $("getItBtn").disabled = forceLow;
+  $("missBtn").disabled = forceHigh;
+}
+
+function newRoundPlan() {
+  forceHigh = false; forceLow = false; peekOpen = false;
+  planKey = null;
+  planHigh = 5 + Math.floor(Math.random() * 2);   // 5 or 6
+  planLow  = 2 + Math.floor(Math.random() * 2);   // 2 or 3
+  syncGetMissButtons();
+  refreshPeek();
+}
+
+$("getItBtn").addEventListener("click", () => {
+  if (spinning || forceLow) return;
+  forceHigh = !forceHigh; syncGetMissButtons(); refreshPeek();
+});
+$("missBtn").addEventListener("click", () => {
+  if (spinning || forceHigh) return;
+  forceLow = !forceLow; syncGetMissButtons(); refreshPeek();
+});
+$("peekBtn").addEventListener("click", () => {
+  if (spinning) return;
+  peekOpen = !peekOpen; refreshPeek();
+});
 
 // 💬 small message at the top of the screen
 function toast(text) {
@@ -1648,7 +2066,7 @@ wordBox.addEventListener("click", async () => {
   if (completed.has(w.text)) { restart(wordBox, "shake"); return; }
 
   const team = currentTeam;
-  const coins = rewardFor(w, team);
+  const coins = currentPlan();
   const color = pick(theme.done);
   completed.set(w.text, { coins, color });
   const special = coins === 7;
@@ -1939,6 +2357,7 @@ function startGame() {
   $("superTag").classList.remove("show");
   renderPlaceholder("Press SPIN 👉");
   setSpinReady(true);
+  newRoundPlan();
   updateTeams();
   updateInfo();
 }

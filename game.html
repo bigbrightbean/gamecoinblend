@@ -18,12 +18,14 @@
       <button id="skipBtn">⏭ Skip Turn</button>
       <button id="mainMenuBtn">Back to Main Menu</button>
 
-      <label class="team-pick" id="pick1">Team 1
-        <select id="color1"></select>
-      </label>
-      <label class="team-pick" id="pick2">Team 2
-        <select id="color2"></select>
-      </label>
+      <div class="team-pick" id="pick1">Team 1
+        <select id="color1" hidden></select>
+        <button type="button" class="swatch-btn" id="swatch1" aria-label="Team 1 colour"></button>
+      </div>
+      <div class="team-pick" id="pick2">Team 2
+        <select id="color2" hidden></select>
+        <button type="button" class="swatch-btn" id="swatch2" aria-label="Team 2 colour"></button>
+      </div>
 
       <label class="theme-pick">Theme
         <select id="themeSel">
@@ -94,6 +96,11 @@
       </span>
 
       <button id="endGameBtn">🏁 End Game</button>
+
+      <!-- 🟢 MODERATOR BUTTONS (dice: GET IT = 5 or 6, MISS = 2 or 3, PEEK = show the number) -->
+      <button id="getItBtn" class="get-it-btn" title="This turn's dice will be 5 or 6">GET<br>IT</button>
+      <button id="missBtn" class="get-it-btn miss-btn" title="This turn's dice will be 2 or 3">MISS</button>
+      <button id="peekBtn" class="peek-btn" title="Tap to peek at the number, tap again to hide">PEEK</button>
     </div>
   </header>
 
@@ -175,6 +182,7 @@
     </div>
   </div>
 
+  <div id="colorPop" hidden></div>
   <div id="buildTag"></div>
   <script src="game.js?v=20261202a"></script>
 </body>

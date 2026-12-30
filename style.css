@@ -2700,6 +2700,615 @@ body[data-theme="pineapple"] .team-score .bag,
 body[data-theme="cheese"] .team-score .bag { animation: var(--item-anim); }
 
 
+/* ---------- 🐢 TURTLE ---------- */
+body[data-theme="turtle"] {
+  --bg: #ecf6ed;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(67,160,71,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(165,214,167,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #43a047;   --hb-d: #307333;
+  --ring1: #ddeede; --ring2: #43a047; --ring3: #a5d6a7;
+  --glow: rgba(67,160,71,0.65); --glow2: rgba(165,214,167,0.5);
+  --s1: #ddeede; --s2: #8ec691; --s3: #43a047; --s-deep: #307333;
+  --s-border: #ffffff; --s-text: #1b401c; --s-text-shadow: #b4d9b5; --s-shadow: #307333;
+  --item-glow: #ddeede; --item-glow2: rgba(67,160,71,0.85);
+  --act: #43a047; --act2: #ffe082; --act-glow: rgba(67,160,71,0.75);
+  --item-anim: cbSway 1s ease-in-out infinite;
+}
+body[data-theme="turtle"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 50%, rgba(27,94,32,0.28) 0 24%, transparent 25%), radial-gradient(circle at 25% 30%, rgba(27,94,32,0.22) 0 10%, transparent 11%), radial-gradient(circle at 75% 30%, rgba(27,94,32,0.22) 0 10%, transparent 11%), radial-gradient(circle at 25% 72%, rgba(27,94,32,0.22) 0 10%, transparent 11%), radial-gradient(circle at 75% 72%, rgba(27,94,32,0.22) 0 10%, transparent 11%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ddeede 0%, #8ec691 55%, #43a047 100%);
+}
+
+/* ---------- 🦒 GIRAFFE ---------- */
+body[data-theme="giraffe"] {
+  --bg: #fef7eb;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(245,179,53,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,224,163,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #f5b335;   --hb-d: #b08126;
+  --ring1: #fdf1db; --ring2: #f5b335; --ring3: #ffe0a3;
+  --glow: rgba(245,179,53,0.65); --glow2: rgba(255,224,163,0.5);
+  --s1: #fdf1db; --s2: #f9d186; --s3: #f5b335; --s-deep: #b08126;
+  --s-border: #ffffff; --s-text: #624815; --s-text-shadow: #fbe1ae; --s-shadow: #b08126;
+  --item-glow: #fdf1db; --item-glow2: rgba(245,179,53,0.85);
+  --act: #f5b335; --act2: #c8e6a0; --act-glow: rgba(245,179,53,0.75);
+  --item-anim: cbSway 1s ease-in-out infinite;
+}
+body[data-theme="giraffe"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 14% 12% at 25% 28%, rgba(121,72,20,0.45) 98%, transparent), radial-gradient(ellipse 16% 13% at 70% 22%, rgba(121,72,20,0.45) 98%, transparent), radial-gradient(ellipse 13% 11% at 52% 58%, rgba(121,72,20,0.45) 98%, transparent), radial-gradient(ellipse 15% 12% at 22% 78%, rgba(121,72,20,0.45) 98%, transparent), radial-gradient(ellipse 14% 12% at 80% 74%, rgba(121,72,20,0.45) 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fdf1db 0%, #f9d186 55%, #f5b335 100%);
+}
+
+/* ---------- 🐘 ELEPHANT ---------- */
+body[data-theme="elephant"] {
+  --bg: #f2f4f5;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(120,144,156,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(176,190,197,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #78909c;   --hb-d: #566870;
+  --ring1: #e7ebed; --ring2: #78909c; --ring3: #b0bec5;
+  --glow: rgba(120,144,156,0.65); --glow2: rgba(176,190,197,0.5);
+  --s1: #e7ebed; --s2: #aebcc4; --s3: #78909c; --s-deep: #566870;
+  --s-border: #ffffff; --s-text: #303a3e; --s-text-shadow: #c9d3d7; --s-shadow: #566870;
+  --item-glow: #e7ebed; --item-glow2: rgba(120,144,156,0.85);
+  --act: #78909c; --act2: #f8bbd0; --act-glow: rgba(120,144,156,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="elephant"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 22% 28% at 16% 42%, rgba(244,143,177,0.55) 98%, transparent), radial-gradient(ellipse 22% 28% at 84% 42%, rgba(244,143,177,0.55) 98%, transparent), radial-gradient(ellipse 10% 26% at 50% 70%, rgba(55,71,79,0.35) 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #e7ebed 0%, #aebcc4 55%, #78909c 100%);
+}
+
+/* ---------- 🐳 WHALE ---------- */
+body[data-theme="whale"] {
+  --bg: #e8f3fc;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(30,136,229,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(144,202,249,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #1e88e5;   --hb-d: #1662a5;
+  --ring1: #d6eafa; --ring2: #1e88e5; --ring3: #90caf9;
+  --glow: rgba(30,136,229,0.65); --glow2: rgba(144,202,249,0.5);
+  --s1: #d6eafa; --s2: #78b8ef; --s3: #1e88e5; --s-deep: #1662a5;
+  --s-border: #ffffff; --s-text: #0c365c; --s-text-shadow: #a5cff5; --s-shadow: #1662a5;
+  --item-glow: #d6eafa; --item-glow2: rgba(30,136,229,0.85);
+  --act: #1e88e5; --act2: #80deea; --act-glow: rgba(30,136,229,0.75);
+  --item-anim: cbSway 1s ease-in-out infinite;
+}
+body[data-theme="whale"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 30% 18% at 50% 78%, rgba(255,255,255,0.6) 98%, transparent), radial-gradient(circle at 70% 36%, rgba(255,255,255,0.55) 0 4%, transparent 5%), radial-gradient(circle at 20% 22%, rgba(255,255,255,0.35) 0 5%, transparent 6%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #d6eafa 0%, #78b8ef 55%, #1e88e5 100%);
+}
+
+/* ---------- 🚁 HELICOPTER ---------- */
+body[data-theme="helicopter"] {
+  --bg: #fdeeee;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(239,83,80,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,205,210,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #ef5350;   --hb-d: #ac3c3a;
+  --ring1: #fce0e0; --ring2: #ef5350; --ring3: #ffcdd2;
+  --glow: rgba(239,83,80,0.65); --glow2: rgba(255,205,210,0.5);
+  --s1: #fce0e0; --s2: #f59896; --s3: #ef5350; --s-deep: #ac3c3a;
+  --s-border: #ffffff; --s-text: #602120; --s-text-shadow: #f9bab9; --s-shadow: #ac3c3a;
+  --item-glow: #fce0e0; --item-glow2: rgba(239,83,80,0.85);
+  --act: #ef5350; --act2: #b3e5fc; --act-glow: rgba(239,83,80,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="helicopter"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(0deg, transparent 46%, rgba(255,255,255,0.7) 47% 53%, transparent 54%), radial-gradient(circle at 50% 50%, rgba(255,255,255,0.7) 0 8%, transparent 9%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fce0e0 0%, #f59896 55%, #ef5350 100%);
+}
+
+/* ---------- 🚂 CHOO CHOO TRAIN ---------- */
+body[data-theme="train"] {
+  --bg: #e8f3fc;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(30,136,229,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(187,222,251,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #1e88e5;   --hb-d: #1662a5;
+  --ring1: #d6eafa; --ring2: #1e88e5; --ring3: #bbdefb;
+  --glow: rgba(30,136,229,0.65); --glow2: rgba(187,222,251,0.5);
+  --s1: #d6eafa; --s2: #78b8ef; --s3: #1e88e5; --s-deep: #1662a5;
+  --s-border: #ffffff; --s-text: #0c365c; --s-text-shadow: #a5cff5; --s-shadow: #1662a5;
+  --item-glow: #d6eafa; --item-glow2: rgba(30,136,229,0.85);
+  --act: #1e88e5; --act2: #ffe082; --act-glow: rgba(30,136,229,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="train"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 25% 80%, rgba(38,50,56,0.45) 0 9%, transparent 10%), radial-gradient(circle at 50% 80%, rgba(38,50,56,0.45) 0 9%, transparent 10%), radial-gradient(circle at 75% 80%, rgba(38,50,56,0.45) 0 9%, transparent 10%), linear-gradient(0deg, transparent 62%, rgba(255,214,0,0.55) 63% 70%, transparent 71%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #d6eafa 0%, #78b8ef 55%, #1e88e5 100%);
+}
+
+/* ---------- 🥕 CARROT ---------- */
+body[data-theme="carrot"] {
+  --bg: #fff4e6;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(251,140,0,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,204,128,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #fb8c00;   --hb-d: #b56500;
+  --ring1: #feead1; --ring2: #fb8c00; --ring3: #ffcc80;
+  --glow: rgba(251,140,0,0.65); --glow2: rgba(255,204,128,0.5);
+  --s1: #feead1; --s2: #fdba66; --s3: #fb8c00; --s-deep: #b56500;
+  --s-border: #ffffff; --s-text: #643800; --s-text-shadow: #fdd199; --s-shadow: #b56500;
+  --item-glow: #feead1; --item-glow2: rgba(251,140,0,0.85);
+  --act: #fb8c00; --act2: #c5e1a5; --act-glow: rgba(251,140,0,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="carrot"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-linear-gradient(0deg, transparent 0 10%, rgba(191,87,0,0.28) 10% 12%), radial-gradient(ellipse 30% 16% at 50% 6%, rgba(67,160,71,0.7) 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #feead1 0%, #fdba66 55%, #fb8c00 100%);
+}
+
+/* ---------- 🍑 PEACH ---------- */
+body[data-theme="peach"] {
+  --bg: #fff3f0;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(255,138,101,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,204,188,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #ff8a65;   --hb-d: #b86349;
+  --ring1: #ffeae3; --ring2: #ff8a65; --ring3: #ffccbc;
+  --glow: rgba(255,138,101,0.65); --glow2: rgba(255,204,188,0.5);
+  --s1: #ffeae3; --s2: #ffb9a3; --s3: #ff8a65; --s-deep: #b86349;
+  --s-border: #ffffff; --s-text: #663728; --s-text-shadow: #ffd0c1; --s-shadow: #b86349;
+  --item-glow: #ffeae3; --item-glow2: rgba(255,138,101,0.85);
+  --act: #ff8a65; --act2: #ffe0b2; --act-glow: rgba(255,138,101,0.75);
+  --item-anim: cbSway 1s ease-in-out infinite;
+}
+body[data-theme="peach"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 60% 100% at 50% 50%, transparent 62%, rgba(183,28,28,0.18) 63%), radial-gradient(ellipse 14% 10% at 56% 8%, rgba(67,160,71,0.7) 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ffeae3 0%, #ffb9a3 55%, #ff8a65 100%);
+}
+
+/* ---------- 🪁 KITE ---------- */
+body[data-theme="kite"] {
+  --bg: #eaf8fe;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(41,182,246,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(179,229,252,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #29b6f6;   --hb-d: #1e83b1;
+  --ring1: #d8f2fd; --ring2: #29b6f6; --ring3: #b3e5fc;
+  --glow: rgba(41,182,246,0.65); --glow2: rgba(179,229,252,0.5);
+  --s1: #d8f2fd; --s2: #7fd3fa; --s3: #29b6f6; --s-deep: #1e83b1;
+  --s-border: #ffffff; --s-text: #104962; --s-text-shadow: #a9e2fb; --s-shadow: #1e83b1;
+  --item-glow: #d8f2fd; --item-glow2: rgba(41,182,246,0.85);
+  --act: #29b6f6; --act2: #fff59d; --act-glow: rgba(41,182,246,0.75);
+  --item-anim: cbFloat 1s ease-in-out infinite;
+}
+body[data-theme="kite"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(45deg, transparent 48%, rgba(255,255,255,0.8) 49% 51%, transparent 52%), linear-gradient(-45deg, transparent 48%, rgba(255,255,255,0.8) 49% 51%, transparent 52%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #d8f2fd 0%, #7fd3fa 55%, #29b6f6 100%);
+}
+
+/* ---------- 🐞 LADYBUG ---------- */
+body[data-theme="ladybug"] {
+  --bg: #fcebeb;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(229,57,53,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,205,210,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #e53935;   --hb-d: #a52926;
+  --ring1: #fadbdb; --ring2: #e53935; --ring3: #ffcdd2;
+  --glow: rgba(229,57,53,0.65); --glow2: rgba(255,205,210,0.5);
+  --s1: #fadbdb; --s2: #ef8886; --s3: #e53935; --s-deep: #a52926;
+  --s-border: #ffffff; --s-text: #5c1715; --s-text-shadow: #f5b0ae; --s-shadow: #a52926;
+  --item-glow: #fadbdb; --item-glow2: rgba(229,57,53,0.85);
+  --act: #e53935; --act2: #c8e6c9; --act-glow: rgba(229,57,53,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="ladybug"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 30% 32%, rgba(33,33,33,0.7) 0 8%, transparent 9%), radial-gradient(circle at 70% 32%, rgba(33,33,33,0.7) 0 8%, transparent 9%), radial-gradient(circle at 34% 70%, rgba(33,33,33,0.7) 0 8%, transparent 9%), radial-gradient(circle at 68% 68%, rgba(33,33,33,0.7) 0 8%, transparent 9%), linear-gradient(90deg, transparent 48%, rgba(33,33,33,0.55) 49% 51%, transparent 52%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fadbdb 0%, #ef8886 55%, #e53935 100%);
+}
+
+/* the score item dances in the new themes too */
+body[data-theme="turtle"] .team-score .bag,
+body[data-theme="giraffe"] .team-score .bag,
+body[data-theme="elephant"] .team-score .bag,
+body[data-theme="whale"] .team-score .bag,
+body[data-theme="helicopter"] .team-score .bag,
+body[data-theme="train"] .team-score .bag,
+body[data-theme="carrot"] .team-score .bag,
+body[data-theme="peach"] .team-score .bag,
+body[data-theme="kite"] .team-score .bag,
+body[data-theme="ladybug"] .team-score .bag { animation: var(--item-anim); }
+@keyframes cbSway   { 0%,100% { transform: rotate(0) scale(1); } 25% { transform: rotate(-12deg) scale(1.08); } 75% { transform: rotate(12deg) scale(1.08); } }
+@keyframes cbHop    { 0%,100% { transform: translateY(0) scale(1,1); } 20% { transform: translateY(2px) scale(1.15,0.88); } 45% { transform: translateY(-14px) scale(0.92,1.12); } 70% { transform: translateY(0) scale(1.1,0.9); } }
+@keyframes cbWobble { 0%,100% { transform: skewX(0) scale(1); } 25% { transform: skewX(10deg) scale(1.06,0.95); } 75% { transform: skewX(-10deg) scale(1.06,0.95); } }
+@keyframes cbFloat  { 0%,100% { transform: translate(0,0) rotate(-6deg); } 50% { transform: translate(6px,-8px) rotate(8deg); } }
+
+/* ---------- 🧦 SMELLY SOCK ---------- */
+body[data-theme="sock"] {
+  --bg: #f7edf8;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(171,71,188,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(225,190,231,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #ab47bc;   --hb-d: #7b3387;
+  --ring1: #f0def3; --ring2: #ab47bc; --ring3: #e1bee7;
+  --glow: rgba(171,71,188,0.65); --glow2: rgba(225,190,231,0.5);
+  --s1: #f0def3; --s2: #cd91d7; --s3: #ab47bc; --s-deep: #7b3387;
+  --s-border: #ffffff; --s-text: #441c4b; --s-text-shadow: #ddb5e4; --s-shadow: #7b3387;
+  --item-glow: #f0def3; --item-glow2: rgba(171,71,188,0.85);
+  --act: #ab47bc; --act2: #fff59d; --act-glow: rgba(171,71,188,0.75);
+  --item-anim: goofy 1s ease-in-out infinite;
+}
+body[data-theme="sock"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-linear-gradient(0deg, rgba(255,255,255,0.45) 0 8%, transparent 8% 16%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #f0def3 0%, #cd91d7 55%, #ab47bc 100%);
+}
+
+/* ---------- 🥒 PICKLE ---------- */
+body[data-theme="pickle"] {
+  --bg: #f2f7ec;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(124,179,66,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(220,237,200,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #7cb342;   --hb-d: #598130;
+  --ring1: #e7f1dd; --ring2: #7cb342; --ring3: #dcedc8;
+  --glow: rgba(124,179,66,0.65); --glow2: rgba(220,237,200,0.5);
+  --s1: #e7f1dd; --s2: #b0d18e; --s3: #7cb342; --s-deep: #598130;
+  --s-border: #ffffff; --s-text: #32481a; --s-text-shadow: #cbe1b3; --s-shadow: #598130;
+  --item-glow: #e7f1dd; --item-glow2: rgba(124,179,66,0.85);
+  --act: #7cb342; --act2: #fff9c4; --act-glow: rgba(124,179,66,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="pickle"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 25% 30%, rgba(56,100,20,0.4) 0 4%, transparent 5%), radial-gradient(circle at 70% 25%, rgba(56,100,20,0.4) 0 4%, transparent 5%), radial-gradient(circle at 45% 60%, rgba(56,100,20,0.4) 0 4%, transparent 5%), radial-gradient(circle at 78% 72%, rgba(56,100,20,0.4) 0 4%, transparent 5%), radial-gradient(circle at 22% 80%, rgba(56,100,20,0.4) 0 4%, transparent 5%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #e7f1dd 0%, #b0d18e 55%, #7cb342 100%);
+}
+
+/* ---------- 🥔 COUCH POTATO ---------- */
+body[data-theme="potato"] {
+  --bg: #faf6f0;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(200,161,101,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(239,220,180,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #c8a165;   --hb-d: #907449;
+  --ring1: #f5eee3; --ring2: #c8a165; --ring3: #efdcb4;
+  --glow: rgba(200,161,101,0.65); --glow2: rgba(239,220,180,0.5);
+  --s1: #f5eee3; --s2: #dec7a3; --s3: #c8a165; --s-deep: #907449;
+  --s-border: #ffffff; --s-text: #504028; --s-text-shadow: #e9d9c1; --s-shadow: #907449;
+  --item-glow: #f5eee3; --item-glow2: rgba(200,161,101,0.85);
+  --act: #c8a165; --act2: #ffe0b2; --act-glow: rgba(200,161,101,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="potato"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 30% 35%, rgba(110,75,30,0.35) 0 5%, transparent 6%), radial-gradient(circle at 65% 28%, rgba(110,75,30,0.35) 0 4%, transparent 5%), radial-gradient(circle at 55% 65%, rgba(110,75,30,0.35) 0 6%, transparent 7%), radial-gradient(circle at 25% 72%, rgba(110,75,30,0.35) 0 4%, transparent 5%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #f5eee3 0%, #dec7a3 55%, #c8a165 100%);
+}
+
+/* ---------- 🌭 HOT DOG ---------- */
+body[data-theme="hotdog"] {
+  --bg: #fdf3ea;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(232,131,42,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,217,168,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #e8832a;   --hb-d: #a75e1e;
+  --ring1: #fbe9d9; --ring2: #e8832a; --ring3: #ffd9a8;
+  --glow: rgba(232,131,42,0.65); --glow2: rgba(255,217,168,0.5);
+  --s1: #fbe9d9; --s2: #f1b57f; --s3: #e8832a; --s-deep: #a75e1e;
+  --s-border: #ffffff; --s-text: #5d3411; --s-text-shadow: #f6cdaa; --s-shadow: #a75e1e;
+  --item-glow: #fbe9d9; --item-glow2: rgba(232,131,42,0.85);
+  --act: #e8832a; --act2: #ffcdd2; --act-glow: rgba(232,131,42,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="hotdog"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(90deg, transparent 20%, rgba(200,40,30,0.55) 21% 79%, transparent 80%), linear-gradient(0deg, transparent 40%, rgba(255,214,0,0.7) 41% 47%, transparent 48%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fbe9d9 0%, #f1b57f 55%, #e8832a 100%);
+}
+
+/* ---------- 🥚 EGG ---------- */
+body[data-theme="egg"] {
+  --bg: #fefaec;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(245,200,66,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,243,176,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #f5c842;   --hb-d: #b09030;
+  --ring1: #fdf5dd; --ring2: #f5c842; --ring3: #fff3b0;
+  --glow: rgba(245,200,66,0.65); --glow2: rgba(255,243,176,0.5);
+  --s1: #fdf5dd; --s2: #f9de8e; --s3: #f5c842; --s-deep: #b09030;
+  --s-border: #ffffff; --s-text: #62501a; --s-text-shadow: #fbe9b3; --s-shadow: #b09030;
+  --item-glow: #fdf5dd; --item-glow2: rgba(245,200,66,0.85);
+  --act: #f5c842; --act2: #ffe0b2; --act-glow: rgba(245,200,66,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="egg"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 50% 52%, rgba(255,255,255,0.8) 0 32%, transparent 33%), radial-gradient(circle at 50% 52%, rgba(255,170,0,0.9) 0 15%, transparent 16%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fdf5dd 0%, #f9de8e 55%, #f5c842 100%);
+}
+
+/* ---------- 🦆 RUBBER DUCK ---------- */
+body[data-theme="duck"] {
+  --bg: #fff9ea;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(251,192,45,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,245,157,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #fbc02d;   --hb-d: #b58a20;
+  --ring1: #fef4d9; --ring2: #fbc02d; --ring3: #fff59d;
+  --glow: rgba(251,192,45,0.65); --glow2: rgba(255,245,157,0.5);
+  --s1: #fef4d9; --s2: #fdd981; --s3: #fbc02d; --s-deep: #b58a20;
+  --s-border: #ffffff; --s-text: #644d12; --s-text-shadow: #fde6ab; --s-shadow: #b58a20;
+  --item-glow: #fef4d9; --item-glow2: rgba(251,192,45,0.85);
+  --act: #fbc02d; --act2: #b3e5fc; --act-glow: rgba(251,192,45,0.75);
+  --item-anim: cbSway 1s ease-in-out infinite;
+}
+body[data-theme="duck"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 62% 38%, rgba(33,33,33,0.8) 0 4%, transparent 5%), radial-gradient(ellipse 18% 10% at 74% 50%, rgba(255,112,67,0.9) 98%, transparent), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fef4d9 0%, #fdd981 55%, #fbc02d 100%);
+}
+
+/* ---------- 🥦 BROCCOLI ---------- */
+body[data-theme="broccoli"] {
+  --bg: #ecf6ed;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(67,160,71,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(200,230,201,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #43a047;   --hb-d: #307333;
+  --ring1: #ddeede; --ring2: #43a047; --ring3: #c8e6c9;
+  --glow: rgba(67,160,71,0.65); --glow2: rgba(200,230,201,0.5);
+  --s1: #ddeede; --s2: #8ec691; --s3: #43a047; --s-deep: #307333;
+  --s-border: #ffffff; --s-text: #1b401c; --s-text-shadow: #b4d9b5; --s-shadow: #307333;
+  --item-glow: #ddeede; --item-glow2: rgba(67,160,71,0.85);
+  --act: #43a047; --act2: #dcedc8; --act-glow: rgba(67,160,71,0.75);
+  --item-anim: cbSway 1s ease-in-out infinite;
+}
+body[data-theme="broccoli"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 30% 30%, rgba(27,94,32,0.3) 0 14%, transparent 15%), radial-gradient(circle at 55% 24%, rgba(27,94,32,0.3) 0 15%, transparent 16%), radial-gradient(circle at 74% 34%, rgba(27,94,32,0.3) 0 13%, transparent 14%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ddeede 0%, #8ec691 55%, #43a047 100%);
+}
+
+/* ---------- 🐌 SLOW SNAIL ---------- */
+body[data-theme="snail"] {
+  --bg: #f4f0ef;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(141,110,99,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(215,204,200,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #8d6e63;   --hb-d: #664f47;
+  --ring1: #eae5e3; --ring2: #8d6e63; --ring3: #d7ccc8;
+  --glow: rgba(141,110,99,0.65); --glow2: rgba(215,204,200,0.5);
+  --s1: #eae5e3; --s2: #bba8a1; --s3: #8d6e63; --s-deep: #664f47;
+  --s-border: #ffffff; --s-text: #382c28; --s-text-shadow: #d1c5c1; --s-shadow: #664f47;
+  --item-glow: #eae5e3; --item-glow2: rgba(141,110,99,0.85);
+  --act: #8d6e63; --act2: #c8e6c9; --act-glow: rgba(141,110,99,0.75);
+  --item-anim: cbFloat 1s ease-in-out infinite;
+}
+body[data-theme="snail"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-radial-gradient(circle at 50% 50%, rgba(93,64,55,0.3) 0 4%, transparent 4% 9%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #eae5e3 0%, #bba8a1 55%, #8d6e63 100%);
+}
+
+/* ---------- 🐔 SILLY CHICKEN ---------- */
+body[data-theme="chicken"] {
+  --bg: #fdeeee;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(239,83,80,0.16) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,205,210,0.35) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #ef5350;   --hb-d: #ac3c3a;
+  --ring1: #fce0e0; --ring2: #ef5350; --ring3: #ffcdd2;
+  --glow: rgba(239,83,80,0.65); --glow2: rgba(255,205,210,0.5);
+  --s1: #fce0e0; --s2: #f59896; --s3: #ef5350; --s-deep: #ac3c3a;
+  --s-border: #ffffff; --s-text: #602120; --s-text-shadow: #f9bab9; --s-shadow: #ac3c3a;
+  --item-glow: #fce0e0; --item-glow2: rgba(239,83,80,0.85);
+  --act: #ef5350; --act2: #fff9c4; --act-glow: rgba(239,83,80,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="chicken"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 36% 8%, rgba(229,57,53,0.9) 0 7%, transparent 8%), radial-gradient(circle at 50% 6%, rgba(229,57,53,0.9) 0 8%, transparent 9%), radial-gradient(circle at 64% 8%, rgba(229,57,53,0.9) 0 7%, transparent 8%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fce0e0 0%, #f59896 55%, #ef5350 100%);
+}
+
+
+/* ---------- 🍝 SPAGHETTI ---------- */
+body[data-theme="spaghetti"] {
+  --bg: #fff3e8;
+  --bg-img: repeating-linear-gradient(45deg, rgba(220,60,40,0.12) 0 10px, transparent 10px 20px), repeating-linear-gradient(-45deg, rgba(255,255,255,0.7) 0 10px, transparent 10px 20px);
+  --bg-size: 28px 28px;
+  --hb: #ef6c3c;   --hb-d: #ac4e2b;
+  --ring1: #fce5dc; --ring2: #ef6c3c; --ring3: #fdd835;
+  --glow: rgba(239,108,60,0.65); --glow2: rgba(253,216,53,0.5);
+  --s1: #fce5dc; --s2: #f5a78a; --s3: #ef6c3c; --s-deep: #ac4e2b;
+  --s-border: #ffffff; --s-text: #602b18; --s-text-shadow: #f9c4b1; --s-shadow: #ac4e2b;
+  --item-glow: #fce5dc; --item-glow2: rgba(239,108,60,0.85);
+  --act: #ef6c3c; --act2: #fdd835; --act-glow: rgba(239,108,60,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="spaghetti"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-linear-gradient(80deg, rgba(255,235,150,0.75) 0 3%, transparent 3% 9%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fce5dc 0%, #f5a78a 55%, #ef6c3c 100%);
+}
+body[data-theme="spaghetti"] .team-score .bag { animation: var(--item-anim); }
+
+
+/* ---------- 🐑 FLUFFY SHEEP ---------- */
+body[data-theme="sheep"] {
+  --bg: #f4f6f7;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(144,164,174,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(227,242,253,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #90a4ae;   --hb-d: #68767d;
+  --ring1: #ebeff0; --ring2: #90a4ae; --ring3: #e3f2fd;
+  --glow: rgba(144,164,174,0.65); --glow2: rgba(227,242,253,0.5);
+  --s1: #ebeff0; --s2: #bcc8ce; --s3: #90a4ae; --s-deep: #68767d;
+  --s-border: #ffffff; --s-text: #3a4246; --s-text-shadow: #d3dbdf; --s-shadow: #68767d;
+  --item-glow: #ebeff0; --item-glow2: rgba(144,164,174,0.85);
+  --act: #90a4ae; --act2: #e8f5e9; --act-glow: rgba(144,164,174,0.75);
+  --item-anim: cbSway 1s ease-in-out infinite;
+}
+body[data-theme="sheep"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 30% 40%, rgba(255,255,255,0.8) 0 14%, transparent 15%), radial-gradient(circle at 60% 35%, rgba(255,255,255,0.8) 0 16%, transparent 17%), radial-gradient(circle at 48% 62%, rgba(255,255,255,0.8) 0 15%, transparent 16%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #ebeff0 0%, #bcc8ce 55%, #90a4ae 100%);
+}
+body[data-theme="sheep"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🦀 SILLY CRAB ---------- */
+body[data-theme="crab"] {
+  --bg: #fcebeb;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(229,57,53,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,205,210,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #e53935;   --hb-d: #a52926;
+  --ring1: #fadbdb; --ring2: #e53935; --ring3: #ffcdd2;
+  --glow: rgba(229,57,53,0.65); --glow2: rgba(255,205,210,0.5);
+  --s1: #fadbdb; --s2: #ef8886; --s3: #e53935; --s-deep: #a52926;
+  --s-border: #ffffff; --s-text: #5c1715; --s-text-shadow: #f5b0ae; --s-shadow: #a52926;
+  --item-glow: #fadbdb; --item-glow2: rgba(229,57,53,0.85);
+  --act: #e53935; --act2: #fff3e0; --act-glow: rgba(229,57,53,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="crab"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 20% 80%, rgba(255,255,255,0.6) 0 6%, transparent 7%), radial-gradient(circle at 75% 70%, rgba(255,255,255,0.6) 0 5%, transparent 6%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #fadbdb 0%, #ef8886 55%, #e53935 100%);
+}
+body[data-theme="crab"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🥨 TWISTY PRETZEL ---------- */
+body[data-theme="pretzel"] {
+  --bg: #f8f2ec;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(185,128,63,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,224,178,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #b9803f;   --hb-d: #855c2d;
+  --ring1: #f2e8dc; --ring2: #b9803f; --ring3: #ffe0b2;
+  --glow: rgba(185,128,63,0.65); --glow2: rgba(255,224,178,0.5);
+  --s1: #f2e8dc; --s2: #d5b38c; --s3: #b9803f; --s-deep: #855c2d;
+  --s-border: #ffffff; --s-text: #4a3319; --s-text-shadow: #e3ccb2; --s-shadow: #855c2d;
+  --item-glow: #f2e8dc; --item-glow2: rgba(185,128,63,0.85);
+  --act: #b9803f; --act2: #d7ccc8; --act-glow: rgba(185,128,63,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="pretzel"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(circle at 25% 30%, rgba(255,255,255,0.8) 0 3%, transparent 4%), radial-gradient(circle at 70% 55%, rgba(255,255,255,0.8) 0 3%, transparent 4%), radial-gradient(circle at 40% 78%, rgba(255,255,255,0.8) 0 3%, transparent 4%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #f2e8dc 0%, #d5b38c 55%, #b9803f 100%);
+}
+body[data-theme="pretzel"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🐮 MOO COW ---------- */
+body[data-theme="cow"] {
+  --bg: #f0f2f3;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(109,123,138,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(232,245,233,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #6d7b8a;   --hb-d: #4e5963;
+  --ring1: #e5e7ea; --ring2: #6d7b8a; --ring3: #e8f5e9;
+  --glow: rgba(109,123,138,0.65); --glow2: rgba(232,245,233,0.5);
+  --s1: #e5e7ea; --s2: #a7b0b9; --s3: #6d7b8a; --s-deep: #4e5963;
+  --s-border: #ffffff; --s-text: #2c3137; --s-text-shadow: #c5cad0; --s-shadow: #4e5963;
+  --item-glow: #e5e7ea; --item-glow2: rgba(109,123,138,0.85);
+  --act: #6d7b8a; --act2: #fff9c4; --act-glow: rgba(109,123,138,0.75);
+  --item-anim: cbSway 1s ease-in-out infinite;
+}
+body[data-theme="cow"] #spinWrap:not(.off) #spinBtn {
+  background: radial-gradient(ellipse 22% 16% at 25% 30%, rgba(40,40,40,0.8), transparent 70%), radial-gradient(ellipse 20% 18% at 70% 50%, rgba(40,40,40,0.8), transparent 70%), radial-gradient(ellipse 18% 14% at 35% 78%, rgba(40,40,40,0.8), transparent 70%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #e5e7ea 0%, #a7b0b9 55%, #6d7b8a 100%);
+}
+body[data-theme="cow"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🦜 CHATTY PARROT ---------- */
+body[data-theme="parrot"] {
+  --bg: #e9f6f5;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(38,166,154,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(200,230,201,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #26a69a;   --hb-d: #1b786f;
+  --ring1: #d8efed; --ring2: #26a69a; --ring3: #c8e6c9;
+  --glow: rgba(38,166,154,0.65); --glow2: rgba(200,230,201,0.5);
+  --s1: #d8efed; --s2: #7dcac2; --s3: #26a69a; --s-deep: #1b786f;
+  --s-border: #ffffff; --s-text: #0f423e; --s-text-shadow: #a8dbd7; --s-shadow: #1b786f;
+  --item-glow: #d8efed; --item-glow2: rgba(38,166,154,0.85);
+  --act: #26a69a; --act2: #fff59d; --act-glow: rgba(38,166,154,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="parrot"] #spinWrap:not(.off) #spinBtn {
+  background: linear-gradient(135deg, rgba(229,57,53,0.35) 0 25%, rgba(253,216,53,0.35) 25% 50%, rgba(67,160,71,0.35) 50% 75%, rgba(30,136,229,0.35) 75%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #d8efed 0%, #7dcac2 55%, #26a69a 100%);
+}
+body[data-theme="parrot"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🥞 PANCAKE ---------- */
+body[data-theme="pancake"] {
+  --bg: #fbf4eb;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(217,149,59,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(255,224,178,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #d9953b;   --hb-d: #9c6b2a;
+  --ring1: #f8ecdc; --ring2: #d9953b; --ring3: #ffe0b2;
+  --glow: rgba(217,149,59,0.65); --glow2: rgba(255,224,178,0.5);
+  --s1: #f8ecdc; --s2: #e8bf89; --s3: #d9953b; --s-deep: #9c6b2a;
+  --s-border: #ffffff; --s-text: #573c18; --s-text-shadow: #f0d5b1; --s-shadow: #9c6b2a;
+  --item-glow: #f8ecdc; --item-glow2: rgba(217,149,59,0.85);
+  --act: #d9953b; --act2: #fff3c4; --act-glow: rgba(217,149,59,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="pancake"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-linear-gradient(0deg, rgba(120,70,20,0.3) 0 8%, rgba(255,230,160,0.55) 8% 16%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #f8ecdc 0%, #e8bf89 55%, #d9953b 100%);
+}
+body[data-theme="pancake"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🦥 SLEEPY SLOTH ---------- */
+body[data-theme="sloth"] {
+  --bg: #f4f5ef;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(141,154,91,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(220,237,200,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #8d9a5b;   --hb-d: #666f42;
+  --ring1: #eaede1; --ring2: #8d9a5b; --ring3: #dcedc8;
+  --glow: rgba(141,154,91,0.65); --glow2: rgba(220,237,200,0.5);
+  --s1: #eaede1; --s2: #bbc29d; --s3: #8d9a5b; --s-deep: #666f42;
+  --s-border: #ffffff; --s-text: #383e24; --s-text-shadow: #d1d7bd; --s-shadow: #666f42;
+  --item-glow: #eaede1; --item-glow2: rgba(141,154,91,0.85);
+  --act: #8d9a5b; --act2: #d7ccc8; --act-glow: rgba(141,154,91,0.75);
+  --item-anim: cbFloat 1s ease-in-out infinite;
+}
+body[data-theme="sloth"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-linear-gradient(90deg, rgba(76,100,30,0.25) 0 4%, transparent 4% 14%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #eaede1 0%, #bbc29d 55%, #8d9a5b 100%);
+}
+body[data-theme="sloth"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🦔 PRICKLY HEDGEHOG ---------- */
+body[data-theme="hedgehog"] {
+  --bg: #f6f3f2;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(161,136,127,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(215,204,200,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #a1887f;   --hb-d: #74625b;
+  --ring1: #eeeae8; --ring2: #a1887f; --ring3: #d7ccc8;
+  --glow: rgba(161,136,127,0.65); --glow2: rgba(215,204,200,0.5);
+  --s1: #eeeae8; --s2: #c7b8b2; --s3: #a1887f; --s-deep: #74625b;
+  --s-border: #ffffff; --s-text: #403633; --s-text-shadow: #d9cfcc; --s-shadow: #74625b;
+  --item-glow: #eeeae8; --item-glow2: rgba(161,136,127,0.85);
+  --act: #a1887f; --act2: #ffe0b2; --act-glow: rgba(161,136,127,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="hedgehog"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-linear-gradient(45deg, rgba(93,64,55,0.35) 0 3%, transparent 3% 10%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #eeeae8 0%, #c7b8b2 55%, #a1887f 100%);
+}
+body[data-theme="hedgehog"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🦭 SILLY SEAL ---------- */
+body[data-theme="seal"] {
+  --bg: #eff5fb;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(92,155,214,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(187,222,251,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #5c9bd6;   --hb-d: #42709a;
+  --ring1: #e2edf8; --ring2: #5c9bd6; --ring3: #bbdefb;
+  --glow: rgba(92,155,214,0.65); --glow2: rgba(187,222,251,0.5);
+  --s1: #e2edf8; --s2: #9dc3e6; --s3: #5c9bd6; --s-deep: #42709a;
+  --s-border: #ffffff; --s-text: #253e56; --s-text-shadow: #bed7ef; --s-shadow: #42709a;
+  --item-glow: #e2edf8; --item-glow2: rgba(92,155,214,0.85);
+  --act: #5c9bd6; --act2: #e1f5fe; --act-glow: rgba(92,155,214,0.75);
+  --item-anim: cbHop 1s ease-in-out infinite;
+}
+body[data-theme="seal"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-linear-gradient(0deg, rgba(255,255,255,0.5) 0 6%, transparent 6% 14%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #e2edf8 0%, #9dc3e6 55%, #5c9bd6 100%);
+}
+body[data-theme="seal"] .team-score .bag { animation: var(--item-anim); }
+
+/* ---------- 🧅 SILLY ONION ---------- */
+body[data-theme="onion"] {
+  --bg: #f7f0fa;
+  --bg-img: radial-gradient(circle at 15px 15px, rgba(171,107,209,0.18) 5px, transparent 6px),
+            radial-gradient(circle at 45px 45px, rgba(225,190,231,0.5) 4px, transparent 5px);
+  --bg-size: 60px 60px;
+  --hb: #ab6bd1;   --hb-d: #7b4d96;
+  --ring1: #f0e4f7; --ring2: #ab6bd1; --ring3: #e1bee7;
+  --glow: rgba(171,107,209,0.65); --glow2: rgba(225,190,231,0.5);
+  --s1: #f0e4f7; --s2: #cda6e3; --s3: #ab6bd1; --s-deep: #7b4d96;
+  --s-border: #ffffff; --s-text: #442b54; --s-text-shadow: #ddc4ed; --s-shadow: #7b4d96;
+  --item-glow: #f0e4f7; --item-glow2: rgba(171,107,209,0.85);
+  --act: #ab6bd1; --act2: #f8bbd0; --act-glow: rgba(171,107,209,0.75);
+  --item-anim: cbWobble 1s ease-in-out infinite;
+}
+body[data-theme="onion"] #spinWrap:not(.off) #spinBtn {
+  background: repeating-radial-gradient(ellipse at 50% 100%, rgba(255,255,255,0.55) 0 5%, transparent 5% 12%), radial-gradient(ellipse 70% 30% at 50% 12%, rgba(255,255,255,0.7), rgba(255,255,255,0) 70%), linear-gradient(180deg, #f0e4f7 0%, #cda6e3 55%, #ab6bd1 100%);
+}
+body[data-theme="onion"] .team-score .bag { animation: var(--item-anim); }
+
+/* funny themes: the score item dances */
+body[data-theme="sock"] .team-score .bag,
+body[data-theme="pickle"] .team-score .bag,
+body[data-theme="potato"] .team-score .bag,
+body[data-theme="hotdog"] .team-score .bag,
+body[data-theme="egg"] .team-score .bag,
+body[data-theme="duck"] .team-score .bag,
+body[data-theme="broccoli"] .team-score .bag,
+body[data-theme="snail"] .team-score .bag,
+body[data-theme="chicken"] .team-score .bag { animation: var(--item-anim); }
+
 /* tiny version tag at the very bottom */
 #buildTag {
   text-align: center;
@@ -2707,4 +3316,119 @@ body[data-theme="cheese"] .team-score .bag { animation: var(--item-anim); }
   color: #aaa;
   padding: 6px 0 14px;
   text-shadow: none;
+}
+
+
+/* ===================================================== */
+/* 🎨 colour blocks instead of colour words              */
+/* ===================================================== */
+.team-pick .swatch-btn {
+  --sw: #ff4b4b; --sw-dark: #c81e1e;
+  position: relative;
+  width: 54px; height: 30px;
+  margin: 0; padding: 0;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  background: var(--sw);
+  box-shadow: 0 3px var(--sw-dark), 0 0 0 1px rgba(0,0,0,0.12);
+  cursor: pointer;
+}
+.button-row .team-pick .swatch-btn { background: var(--sw); box-shadow: 0 3px var(--sw-dark), 0 0 0 1px rgba(0,0,0,0.12); padding: 0; margin: 0; }
+.team-pick .swatch-btn::after {
+  content: "";
+  position: absolute; right: 5px; top: 50%;
+  margin-top: -3px;
+  border-left: 5px solid transparent; border-right: 5px solid transparent;
+  border-top: 7px solid #fff;
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,0.5));
+}
+#colorPop {
+  position: fixed; z-index: 100;
+  display: flex; gap: 8px; flex-wrap: wrap;
+  max-width: 92vw;
+  padding: 10px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+#colorPop[hidden] { display: none; }
+#colorPop .sw {
+  width: 46px; height: 46px;
+  border: 4px solid #fff;
+  border-radius: 12px;
+  background: var(--sw);
+  box-shadow: 0 4px var(--sw-dark), 0 0 0 1px rgba(0,0,0,0.12);
+  color: #fff; font-size: 1.4em; font-weight: bold; line-height: 1;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+  cursor: pointer; padding: 0;
+}
+#colorPop .sw.current { outline: 4px solid #222; outline-offset: 2px; }
+#colorPop .sw.taken { opacity: 0.35; cursor: not-allowed; }
+
+/* ===================================================== */
+/* 🟢 GET IT / MISS / PEEK                               */
+/* ===================================================== */
+.button-row .get-it-btn,
+.button-row .peek-btn {
+  width: 44px; height: 40px; padding: 0;
+  font-size: 0.72em; line-height: 1.05;
+  display: inline-flex; align-items: center; justify-content: center; text-align: center;
+}
+.button-row .get-it-btn.active { background: #14692a; box-shadow: 0 5px #0b3f19; color: #fff; }
+.button-row .get-it-btn.muted { background: #e3e6e8; box-shadow: 0 5px #c3c8cc; color: #9aa1a6; cursor: not-allowed; }
+.button-row .peek-btn { background: #6c5ce7; box-shadow: 0 5px #4b3fb0; color: #fff; }
+.button-row .peek-btn .peek-num { font-size: 2em; line-height: 1; }
+
+/* ===================================================== */
+/* ✨ GOLDEN SHINY LINING on the bar of the team in front */
+/* ===================================================== */
+.bar.leading {
+  box-shadow: inset 0 3px 6px rgba(0,0,0,0.18), 0 0 14px 3px rgba(255, 215, 0, 0.75), 0 0 28px 6px rgba(255, 215, 0, 0.35);
+}
+.bar::before {
+  content: "";
+  position: absolute;
+  inset: -7px;
+  border-radius: 26px;
+  padding: 4px;
+  background: linear-gradient(110deg, #b8860b, #ffd700 18%, #fff6b0 30%, var(--team) 44%, #ffd700 58%, #fff6b0 72%, #b8860b 86%, #ffd700);
+  background-size: 300% 100%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transform: scale(0.97);
+  transition: opacity 0.5s, transform 0.5s;
+  pointer-events: none;
+  z-index: 4;
+}
+.bar.leading::before {
+  opacity: 1;
+  transform: scale(1);
+  animation: goldLining 2.4s linear infinite;
+}
+@keyframes goldLining { to { background-position: 300% 0; } }
+/* a golden gleam sweeping along the filled part of the leading bar */
+.bar.leading .bar-run::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 244, 170, 0.75) 50%, transparent 65%);
+  background-size: 250% 100%;
+  animation: goldGleam 1.8s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes goldGleam { 0% { background-position: 150% 0; } 100% { background-position: -50% 0; } }
+.button-row .get-it-btn, .button-row .peek-btn { height: 40px; box-sizing: border-box; overflow: hidden; }
+
+
+/* 🔎 bigger, easier-to-press colour blocks */
+.team-pick .swatch-btn, .button-row .team-pick .swatch-btn { width: 68px; height: 38px; border-radius: 12px; }
+.team-pick .swatch-btn::after { right: 8px; margin-top: -4px; border-left-width: 7px; border-right-width: 7px; border-top-width: 9px; }
+#colorPop { gap: 12px; padding: 16px; border-radius: 20px; max-width: calc(6 * 66px + 5 * 12px + 32px); justify-content: center; }
+#colorPop .sw { width: 66px; height: 66px; border-radius: 16px; border-width: 5px; font-size: 2em; box-shadow: 0 5px var(--sw-dark), 0 0 0 1px rgba(0,0,0,0.12); }
+@media (max-width: 600px) {
+  #colorPop { gap: 8px; padding: 12px; max-width: 94vw; }
+  #colorPop .sw { width: 52px; height: 52px; }
 }
